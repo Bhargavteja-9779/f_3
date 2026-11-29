@@ -1,19 +1,26 @@
 {
-  "phase": "P1_topic",
-  "step": "2.1_landscape",
+  "phase": "P4_literature",
+  "step": "4.1_matrix",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
     "0.1",
     "0.2",
     "0.3",
-    "1.1"
+    "1.1",
+    "2.1",
+    "3.1",
+    "3.2"
   ],
-  "next_action": "E.1/E.2: collect landscape agent output (literature/candidates.md), kill test E.3, apply sibling rule",
+  "next_action": "E.4 literature matrix (>=40 papers) on conformal prediction, G\u00d7E genomic prediction, enviromics; E.5 novelty map",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
-  "topic": null,
-  "method": null,
-  "datasets": null,
+  "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
+  "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
+  "datasets": [
+    "Genomes to Fields maize G\u00d7E 2014-2021 (Zenodo 7830071 bundle, CC-BY-4.0)",
+    "SoyNAM (CRAN)",
+    "BGLR wheat / BMTME (CRAN) - candidates; NASA POWER weather"
+  ],
   "review_round": 0,
   "open_fatal": 0,
   "open_major": 0,
@@ -26,5 +33,5 @@
   "session_seq": 1,
   "working_branch": "claude/modest-wright-slrnku",
   "last_commit": null,
-  "updated_utc": "2026-11-29T21:47:52Z"
+  "updated_utc": "2026-11-29T21:50:23Z"
 }
