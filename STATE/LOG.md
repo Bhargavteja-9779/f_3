@@ -1,3 +1,4 @@
 # LOG (append-only, UTC)
 - 2026-11-29T21:23Z C.0: no remote branches, no state.json anywhere -> brand-new project.
 - 2026-11-29T21:23Z C.1: bootstrap files created.
+- 2026-11-29T21:38Z D.1-D.4: 32 candidates, 20 Q1 sampled (n=38-77 OR each), 13 pass <=70d; Plant Science top (4.75). D.6 guidelines extracted. Siblings f_1,f_2,f_4 read: no topics yet.
