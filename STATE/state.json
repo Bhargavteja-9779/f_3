@@ -10,9 +10,11 @@
     "1.1",
     "2.1",
     "3.1",
-    "3.2"
+    "3.2",
+    "6.1",
+    "7.1"
   ],
-  "next_action": "Wait for E.4/E.5 literature agent; write data/DATASETS.md, splits + leakage audit, PREREGISTRATION.md",
+  "next_action": "Implement conformal methods + base learners (no test access), then write PREREGISTRATION.md once E.4/E.5 return",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -32,5 +34,5 @@
   "session_seq": 1,
   "working_branch": "claude/modest-wright-slrnku",
   "last_commit": null,
-  "updated_utc": "2026-11-29T21:59:21Z"
+  "updated_utc": "2026-11-29T22:00:40Z"
 }
