@@ -1,0 +1,25 @@
+section,n,median,q25,q75,le50,le70
+Plant Biophysics and Modeling,3,42.0,41.5,61.0,66.7,66.7
+Aquatic Photosynthetic Organisms,5,45.0,32.0,70.0,60.0,80.0
+Functional and Applied Plant Genomics,53,49.0,32.0,69.0,50.9,75.5
+Plant Proteomics and Protein Structural Biology,1,52.0,52.0,52.0,0.0,100.0
+Technical Advances in Plant Science,70,52.5,40.5,75.0,48.6,70.0
+Plant Metabolism and Chemodiversity,82,52.5,43.0,77.0,43.9,68.3
+Functional Plant Ecology,97,53.0,39.0,82.0,45.4,63.9
+Crop and Product Physiology,119,53.0,39.5,71.5,48.7,71.4
+Plant Biotechnology,35,55.0,43.5,73.0,34.3,71.4
+"Plant Genetics, Epigenetics and Chromosome Biology",26,55.5,42.25,70.25,46.2,73.1
+Plant Nutrition,75,57.0,42.0,84.5,38.7,66.7
+Sustainable and Intelligent Phytoprotection,162,57.0,42.25,80.0,36.4,66.7
+Plant Systematics and Evolution,36,57.5,42.0,81.25,41.7,69.4
+Plant Pathogen Interactions,91,58.0,43.0,86.0,37.4,67.0
+Plant Systems and Synthetic Biology,6,61.0,37.0,86.5,50.0,50.0
+Plant Breeding,109,62.0,44.0,84.0,35.8,60.6
+Plant Development and EvoDevo,13,62.0,35.0,76.0,38.5,69.2
+Plant Bioinformatics,53,62.0,44.0,91.0,37.7,60.4
+Plant Symbiotic Interactions,51,62.0,46.5,89.5,31.4,54.9
+Plant Abiotic Stress,181,64.0,45.0,83.0,33.1,60.8
+Plant Membrane Traffic and Transport,2,66.5,61.75,71.25,0.0,50.0
+Plant Physiology,64,68.0,47.5,103.5,26.6,50.0
+Plant Cell Biology,7,73.0,65.5,117.0,0.0,42.9
+Photosynthesis and Photobiology,9,83.0,61.0,94.0,22.2,44.4

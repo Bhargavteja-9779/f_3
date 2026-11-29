@@ -1,15 +1,16 @@
 {
-  "phase": "P0_journal_selection",
-  "step": "0.3_section_timeline",
+  "phase": "P1_topic",
+  "step": "2.1_landscape",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
     "0.1",
     "0.2",
+    "0.3",
     "1.1"
   ],
-  "next_action": "Finish 12-month Plant Science section-level timeline sample; write selected_journal.md; tag journal-selected",
-  "target_journal": null,
+  "next_action": "E.1/E.2: collect landscape agent output (literature/candidates.md), kill test E.3, apply sibling rule",
+  "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": null,
   "method": null,
   "datasets": null,
@@ -25,5 +26,5 @@
   "session_seq": 1,
   "working_branch": "claude/modest-wright-slrnku",
   "last_commit": null,
-  "updated_utc": "2026-11-29T21:38:02Z"
+  "updated_utc": "2026-11-29T21:47:52Z"
 }
