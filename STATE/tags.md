@@ -3,3 +3,4 @@ Tag pushes are refused by the session git proxy (HTTP 403). Tags exist locally; 
 | tag | commit | date |
 |---|---|---|
 | journal-selected | b9849ea | 2026-11-29 |
+| prereg-v1 | 0130f09 | 2026-11-30 |
