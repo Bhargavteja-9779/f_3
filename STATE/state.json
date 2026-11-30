@@ -1,6 +1,6 @@
 {
   "phase": "P9_experiments",
-  "step": "9.1_dev_runs",
+  "step": "9.2_amendment_and_release",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -15,9 +15,11 @@
     "7.1",
     "4.1",
     "4.2",
-    "5.1"
+    "5.1",
+    "4.3",
+    "9.1"
   ],
-  "next_action": "Run E1 dev_g2f full (5 seeds), then release runs E2 (G2F forward) and E3 (SoyNAM LOEO) once with frozen code",
+  "next_action": "Write Amendment 1 (check-informed intervals) in PREREGISTRATION.md, then run release E2 (G2F forward) + E3 (SoyNAM LOEO) + amendment release runs",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -30,12 +32,12 @@
   "open_major": 0,
   "open_moderate": 0,
   "novelty_iteration": 0,
-  "benchmark_score": null,
-  "benchmark_gate_passed": false,
+  "benchmark_score": 41,
+  "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
   "session_seq": 2,
   "working_branch": "claude/modest-wright-slrnku",
   "last_commit": null,
-  "updated_utc": "2026-11-30T04:44:59Z"
+  "updated_utc": "2026-11-30T08:40:05Z"
 }

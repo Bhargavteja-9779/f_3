@@ -1,0 +1,11 @@
+alpha: 0.1
+config_hash: aeb9226707
+dataset: g2f
+delta: 0.1
+design: dev_folds
+experiment: dev_g2f
+learner: main_ridge
+quick: false
+seed: 1
+target: absolute
+version: 0.1.0

@@ -1,17 +1,56 @@
 **Paired Wilcoxon signed-rank tests over test environments**
 
-| Experiment   | Learner   | Target   | Family                | A        | B          | Metric         |   n env |   Median diff (A-B) |   HL estimate | HL 95% CI          |      p |   p (Holm) |
-|:-------------|:----------|:---------|:----------------------|:---------|:-----------|:---------------|--------:|--------------------:|--------------:|:-------------------|-------:|-----------:|
-| dev_g2f      | rn_ridge  | absolute | coverage_vs_env_level | E-CVplus | R-SCP      | coverage       |      65 |               0.131 |         0.143 | [0.116, 0.178]     | 0      |     0      |
-| dev_g2f      | rn_ridge  | absolute | coverage_vs_env_level | E-CVplus | R-CVplus   | coverage       |      65 |               0.131 |         0.147 | [0.120, 0.180]     | 0      |     0      |
-| dev_g2f      | rn_ridge  | absolute | coverage_vs_env_level | E-CVplus | R-CQR      | coverage       |      65 |               0.141 |         0.182 | [0.122, 0.231]     | 0      |     0      |
-| dev_g2f      | rn_ridge  | absolute | coverage_vs_env_level | E-CVplus | QGBM       | coverage       |      65 |               0.228 |         0.263 | [0.208, 0.307]     | 0      |     0      |
-| dev_g2f      | rn_ridge  | absolute | coverage_vs_env_level | E-CVplus | LMM-SEP    | coverage       |      65 |               0.006 |         0.017 | [0.005, 0.054]     | 0.0025 |     0.0025 |
-| dev_g2f      | rn_ridge  | absolute | coverage_vs_env_level | E-CVplus | BayesRidge | coverage       |      65 |               0.163 |         0.168 | [0.138, 0.206]     | 0      |     0      |
-| dev_g2f      | rn_ridge  | absolute | coverage_vs_env_level | E-CVplus | Param2L    | coverage       |      65 |               0.012 |         0.021 | [0.013, 0.031]     | 0      |     0      |
-| dev_g2f      | rn_ridge  | absolute | coverage_vs_env_level | E-TOL-CV | LMM-SEP    | coverage       |      65 |               0.036 |         0.06  | [0.029, 0.100]     | 0      |     0      |
-| dev_g2f      | rn_ridge  | absolute | enviromic_efficiency  | E-TOL-CV | EN-TOL-CV  | interval_score |      65 |              -7.091 |        -7.549 | [-10.565, -4.768]  | 0      |     0      |
-| dev_g2f      | rn_ridge  | absolute | enviromic_efficiency  | E-TOL-CV | EW-TOL-CV  | interval_score |      65 |              -4.699 |        -4.838 | [-5.990, -3.845]   | 0      |     0      |
-| dev_g2f      | rn_ridge  | absolute | enviromic_efficiency  | E-TOL-CV | EWN-TOL-CV | interval_score |      65 |             -12.023 |       -14.241 | [-17.939, -10.686] | 0      |     0      |
-| dev_g2f      | rn_ridge  | absolute | vs_lmm_interval_score | E-TOL-CV | LMM-SEP    | interval_score |      65 |              26.062 |        14.933 | [3.066, 27.537]    | 0.0252 |     0.0504 |
-| dev_g2f      | rn_ridge  | absolute | vs_lmm_interval_score | E-CVplus | LMM-SEP    | interval_score |      65 |               0.326 |        -2.519 | [-14.243, 2.005]   | 0.3938 |     0.3938 |
+| Experiment   | Learner    | Target   | Family                | A        | B          | Metric         |   n env |   Median diff (A-B) |   HL estimate | HL 95% CI          |      p |   p (Holm) |
+|:-------------|:-----------|:---------|:----------------------|:---------|:-----------|:---------------|--------:|--------------------:|--------------:|:-------------------|-------:|-----------:|
+| dev_g2f      | lgbm       | absolute | coverage_vs_env_level | E-CVplus | R-SCP      | coverage       |      65 |               0.257 |         0.267 | [0.221, 0.309]     | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | coverage_vs_env_level | E-CVplus | R-CVplus   | coverage       |      65 |               0.235 |         0.249 | [0.205, 0.291]     | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | coverage_vs_env_level | E-CVplus | R-CQR      | coverage       |      65 |               0.127 |         0.169 | [0.122, 0.218]     | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | coverage_vs_env_level | E-CVplus | QGBM       | coverage       |      65 |               0.237 |         0.257 | [0.199, 0.305]     | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | coverage_vs_env_level | E-CVplus | LMM-SEP    | coverage       |      65 |               0.025 |         0.04  | [0.020, 0.076]     | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | coverage_vs_env_level | E-CVplus | BayesRidge | coverage       |      65 |               0.177 |         0.173 | [0.142, 0.206]     | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | coverage_vs_env_level | E-CVplus | Param2L    | coverage       |      65 |               0.011 |         0.024 | [0.013, 0.041]     | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | coverage_vs_env_level | E-TOL-CV | LMM-SEP    | coverage       |      65 |               0.035 |         0.07  | [0.029, 0.103]     | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | enviromic_efficiency  | E-TOL-CV | EN-TOL-CV  | interval_score |      65 |             -12.728 |       -17.079 | [-22.994, -10.457] | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | enviromic_efficiency  | E-TOL-CV | EW-TOL-CV  | interval_score |      65 |              -4.358 |        -5.303 | [-7.009, -3.395]   | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | enviromic_efficiency  | E-TOL-CV | EWN-TOL-CV | interval_score |      65 |             -18.184 |       -21.603 | [-29.035, -12.923] | 0      |     0      |
+| dev_g2f      | lgbm       | absolute | vs_lmm_interval_score | E-TOL-CV | LMM-SEP    | interval_score |      65 |              38.004 |        27.656 | [11.717, 38.758]   | 0.0015 |     0.003  |
+| dev_g2f      | lgbm       | absolute | vs_lmm_interval_score | E-CVplus | LMM-SEP    | interval_score |      65 |              11.348 |         5.888 | [-5.195, 13.079]   | 0.2156 |     0.2156 |
+| dev_g2f      | main_ridge | absolute | coverage_vs_env_level | E-CVplus | R-SCP      | coverage       |      65 |               0.09  |         0.115 | [0.085, 0.144]     | 0      |     0      |
+| dev_g2f      | main_ridge | absolute | coverage_vs_env_level | E-CVplus | R-CVplus   | coverage       |      65 |               0.097 |         0.115 | [0.088, 0.147]     | 0      |     0      |
+| dev_g2f      | main_ridge | absolute | coverage_vs_env_level | E-CVplus | R-CQR      | coverage       |      65 |               0.11  |         0.171 | [0.120, 0.216]     | 0      |     0      |
+| dev_g2f      | main_ridge | absolute | coverage_vs_env_level | E-CVplus | QGBM       | coverage       |      65 |               0.217 |         0.254 | [0.202, 0.306]     | 0      |     0      |
+| dev_g2f      | main_ridge | absolute | coverage_vs_env_level | E-CVplus | LMM-SEP    | coverage       |      65 |               0.011 |         0.022 | [0.010, 0.056]     | 0.0001 |     0.0001 |
+| dev_g2f      | main_ridge | absolute | coverage_vs_env_level | E-CVplus | BayesRidge | coverage       |      65 |               0.36  |         0.376 | [0.321, 0.439]     | 0      |     0      |
+| dev_g2f      | main_ridge | absolute | coverage_vs_env_level | E-CVplus | Param2L    | coverage       |      65 |               0.014 |         0.018 | [0.012, 0.026]     | 0      |     0      |
+| dev_g2f      | main_ridge | absolute | coverage_vs_env_level | E-TOL-CV | LMM-SEP    | coverage       |      65 |               0.038 |         0.061 | [0.031, 0.105]     | 0      |     0      |
+| dev_g2f      | main_ridge | absolute | enviromic_efficiency  | E-TOL-CV | EN-TOL-CV  | interval_score |      65 |              -9.245 |        -8.925 | [-12.675, -5.312]  | 0      |     0      |
+| dev_g2f      | main_ridge | absolute | enviromic_efficiency  | E-TOL-CV | EW-TOL-CV  | interval_score |      65 |              -5.492 |        -5.86  | [-7.499, -4.498]   | 0      |     0      |
+| dev_g2f      | main_ridge | absolute | enviromic_efficiency  | E-TOL-CV | EWN-TOL-CV | interval_score |      65 |             -14.04  |       -13.921 | [-18.161, -9.970]  | 0      |     0      |
+| dev_g2f      | main_ridge | absolute | vs_lmm_interval_score | E-TOL-CV | LMM-SEP    | interval_score |      65 |              29.487 |        17.928 | [3.573, 29.813]    | 0.0182 |     0.0363 |
+| dev_g2f      | main_ridge | absolute | vs_lmm_interval_score | E-CVplus | LMM-SEP    | interval_score |      65 |               5.105 |         0.03  | [-10.610, 5.545]   | 0.9922 |     0.9922 |
+| dev_g2f      | rn_ridge   | absolute | coverage_vs_env_level | E-CVplus | R-SCP      | coverage       |      65 |               0.131 |         0.142 | [0.118, 0.171]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | absolute | coverage_vs_env_level | E-CVplus | R-CVplus   | coverage       |      65 |               0.135 |         0.147 | [0.121, 0.175]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | absolute | coverage_vs_env_level | E-CVplus | R-CQR      | coverage       |      65 |               0.141 |         0.177 | [0.128, 0.221]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | absolute | coverage_vs_env_level | E-CVplus | QGBM       | coverage       |      65 |               0.225 |         0.26  | [0.208, 0.304]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | absolute | coverage_vs_env_level | E-CVplus | LMM-SEP    | coverage       |      65 |               0.008 |         0.021 | [0.008, 0.059]     | 0.0003 |     0.0003 |
+| dev_g2f      | rn_ridge   | absolute | coverage_vs_env_level | E-CVplus | BayesRidge | coverage       |      65 |               0.163 |         0.163 | [0.135, 0.197]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | absolute | coverage_vs_env_level | E-CVplus | Param2L    | coverage       |      65 |               0.013 |         0.018 | [0.012, 0.026]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | absolute | coverage_vs_env_level | E-TOL-CV | LMM-SEP    | coverage       |      65 |               0.037 |         0.067 | [0.032, 0.101]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | absolute | enviromic_efficiency  | E-TOL-CV | EN-TOL-CV  | interval_score |      65 |              -8.618 |        -8.333 | [-11.390, -5.557]  | 0      |     0      |
+| dev_g2f      | rn_ridge   | absolute | enviromic_efficiency  | E-TOL-CV | EW-TOL-CV  | interval_score |      65 |              -4.577 |        -4.732 | [-5.766, -3.796]   | 0      |     0      |
+| dev_g2f      | rn_ridge   | absolute | enviromic_efficiency  | E-TOL-CV | EWN-TOL-CV | interval_score |      65 |             -13.365 |       -14.33  | [-18.138, -11.199] | 0      |     0      |
+| dev_g2f      | rn_ridge   | absolute | vs_lmm_interval_score | E-TOL-CV | LMM-SEP    | interval_score |      65 |              25.576 |        16.489 | [1.105, 27.349]    | 0.0261 |     0.0521 |
+| dev_g2f      | rn_ridge   | absolute | vs_lmm_interval_score | E-CVplus | LMM-SEP    | interval_score |      65 |               1.71  |        -2.876 | [-13.453, 3.041]   | 0.5071 |     0.5071 |
+| dev_g2f      | rn_ridge   | centred  | coverage_vs_env_level | E-CVplus | R-SCP      | coverage       |      65 |               0.038 |         0.038 | [0.033, 0.044]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | centred  | coverage_vs_env_level | E-CVplus | R-CVplus   | coverage       |      65 |               0.036 |         0.039 | [0.033, 0.045]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | centred  | coverage_vs_env_level | E-CVplus | R-CQR      | coverage       |      65 |               0.03  |         0.03  | [0.022, 0.038]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | centred  | coverage_vs_env_level | E-CVplus | QGBM       | coverage       |      65 |               0.091 |         0.096 | [0.082, 0.111]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | centred  | coverage_vs_env_level | E-CVplus | LMM-SEP    | coverage       |      65 |               0.032 |         0.033 | [0.027, 0.041]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | centred  | coverage_vs_env_level | E-CVplus | BayesRidge | coverage       |      65 |               0.03  |         0.034 | [0.027, 0.042]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | centred  | coverage_vs_env_level | E-CVplus | Param2L    | coverage       |      65 |               0.012 |         0.012 | [0.010, 0.015]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | centred  | coverage_vs_env_level | E-TOL-CV | LMM-SEP    | coverage       |      65 |               0.068 |         0.071 | [0.061, 0.081]     | 0      |     0      |
+| dev_g2f      | rn_ridge   | centred  | enviromic_efficiency  | E-TOL-CV | EN-TOL-CV  | interval_score |      65 |              -3.034 |        -3.14  | [-4.352, -2.158]   | 0      |     0      |
+| dev_g2f      | rn_ridge   | centred  | enviromic_efficiency  | E-TOL-CV | EW-TOL-CV  | interval_score |      65 |              -0.368 |        -0.521 | [-1.111, -0.113]   | 0.0109 |     0.0109 |
+| dev_g2f      | rn_ridge   | centred  | enviromic_efficiency  | E-TOL-CV | EWN-TOL-CV | interval_score |      65 |              -3.35  |        -4.124 | [-7.078, -2.411]   | 0      |     0      |
+| dev_g2f      | rn_ridge   | centred  | vs_lmm_interval_score | E-TOL-CV | LMM-SEP    | interval_score |      65 |              12.091 |         9.095 | [4.358, 13.285]    | 0.0008 |     0.0015 |
+| dev_g2f      | rn_ridge   | centred  | vs_lmm_interval_score | E-CVplus | LMM-SEP    | interval_score |      65 |               0.91  |        -0.981 | [-3.432, 1.312]    | 0.4011 |     0.4011 |

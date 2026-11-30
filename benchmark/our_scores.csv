@@ -1,0 +1,2 @@
+version,scorer,novelty,gap,datasets,baselines,ablation,statistics,robustness,interpretability,reproducibility,significance,clarity,notes
+v1_planned,self (author; harsh; pre-manuscript),3,4,4,4,4,5,4,3,5,3,3,"Core conformal machinery exists in statistics (Dunn 2023; Lee 2026; Duchi 2024); novelty = breeding protocol + per-environment guarantee evaluation + check-informed variant; enviromic weighting is a null so far. Clarity scored at the reference median because no manuscript exists yet."

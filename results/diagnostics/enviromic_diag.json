@@ -1,0 +1,14 @@
+{
+ "n_env": 65,
+ "share_of_mse_from_env_bias": 0.4590780738187803,
+ "spearman_pred_vs_actual_env_rmse": -0.03435314685314685,
+ "cv_env_rmse": 0.3564680166378265,
+ "weights_full_training_set": {
+  "n_cal": 64,
+  "ess_median": 52.06827652646415,
+  "bandwidth_multiple_median": 0.75
+ },
+ "weights_15_cal_envs": {
+  "ess_median": 14.999870880974393
+ }
+}
