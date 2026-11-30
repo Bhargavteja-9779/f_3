@@ -18,6 +18,15 @@ PROPOSED = ["E-SCP", "E-CVplus", "E-CQR", "E-TOL", "E-TOL-CV", "EN-SCP", "EN-TOL
             "EWN-SCP", "EWN-TOL", "EN-TOL-CV", "EW-TOL-CV", "EWN-TOL-CV"]
 
 
+# Learner-independent baselines (LMM-SEP, quantile-boosting family) depend only on the data split, target and seed.
+# They are cached within a process so that running several base learners does not refit them (identical results).
+_CACHE = {}
+
+
+def _key(kind, train_envs, test_envs, target, seed, alpha, delta):
+    return (kind, tuple(np.sort(train_envs)), tuple(np.sort(test_envs)), target, seed, alpha, delta)
+
+
 def _fit_predict(learner, params, seed, X, y, tr, te_list):
     m = M.make(learner, params, seed).fit(X[tr], y[tr])
     return m, [m.predict(X[t]) for t in te_list]
@@ -80,7 +89,10 @@ def run_split(data, gpc, train_envs, test_envs, learner, seed, alpha=0.1, delta=
     iv["BayesRidge"] = (mu_b - z * sd_b, mu_b + z * sd_b)
 
     # LMM-SEP: REML multi-block mixed model (G + GxEC + ENV random, EC fixed); new-environment SEP interval
-    if "LMM-SEP" in (methods or BASELINES):
+    lkey = _key("lmm", train_envs, test_envs, target, seed, alpha, delta)
+    if "LMM-SEP" in (methods or BASELINES) and lkey in _CACHE:
+        iv["LMM-SEP"], out["info"]["lmm_var_components"], out["point_lmm"] = _CACHE[lkey]
+    elif "LMM-SEP" in (methods or BASELINES):
         Xrn = design(gpc, ecz, g_all, e_all, "rn"); ng, ne = gpc.shape[1], ecz.shape[1]
         envs_tr_u = np.unique(etr); eloc = {e: i for i, e in enumerate(envs_tr_u)}
         Ztr = np.hstack([Xrn[tri][:, :ng], Xrn[tri][:, ng + ne:], np.eye(len(envs_tr_u))[[eloc[e] for e in etr]]])
@@ -95,6 +107,7 @@ def run_split(data, gpc, train_envs, test_envs, learner, seed, alpha=0.1, delta=
                                                  s2GE=float(lmm.s2b_[1]), s2ENV=float(lmm.s2b_[2]),
                                                  converged=lmm.reml_converged_)
         out["point_lmm"] = point_metrics(yte, mu_l, ete)
+        _CACHE[lkey] = (iv["LMM-SEP"], out["info"]["lmm_var_components"], out["point_lmm"])
 
     # E-CVplus: environment-level CV+ with environment-balanced weights
     lo, hi = C.cv_plus(Pte, fold, r_oof, w_env_bal, alpha)
@@ -184,16 +197,21 @@ def run_split(data, gpc, train_envs, test_envs, learner, seed, alpha=0.1, delta=
         lo_m = M.LGBModel(seed=seed, objective="quantile", alpha=alpha / 2, **qp).fit(Xq_tr[mask], ytr[mask])
         hi_m = M.LGBModel(seed=seed, objective="quantile", alpha=1 - alpha / 2, **qp).fit(Xq_tr[mask], ytr[mask])
         return lo_m, hi_m
-    lo_m, hi_m = qfit(np.ones(len(ytr), bool))
-    iv["QGBM"] = (lo_m.predict(Xq_te), hi_m.predict(Xq_te))
-    lo_m, hi_m = qfit(~rcal)
-    s = np.maximum(lo_m.predict(Xq_tr[rcal]) - ytr[rcal], ytr[rcal] - hi_m.predict(Xq_tr[rcal]))
-    thr = C.split_conformal_threshold(s, alpha)
-    iv["R-CQR"] = (lo_m.predict(Xq_te) - thr, hi_m.predict(Xq_te) + thr)
-    lo_m, hi_m = qfit(prop)
-    s = np.maximum(lo_m.predict(Xq_tr[cal]) - ytr[cal], ytr[cal] - hi_m.predict(Xq_tr[cal]))
-    thr = C.env_pooled_threshold(s, e_cal, alpha)
-    iv["E-CQR"] = (lo_m.predict(Xq_te) - thr, hi_m.predict(Xq_te) + thr)
+    qkey = _key("quantile", train_envs, test_envs, target, seed, alpha, delta)
+    if qkey in _CACHE:
+        iv["QGBM"], iv["R-CQR"], iv["E-CQR"] = _CACHE[qkey]
+    else:
+        lo_m, hi_m = qfit(np.ones(len(ytr), bool))
+        iv["QGBM"] = (lo_m.predict(Xq_te), hi_m.predict(Xq_te))
+        lo_m, hi_m = qfit(~rcal)
+        s = np.maximum(lo_m.predict(Xq_tr[rcal]) - ytr[rcal], ytr[rcal] - hi_m.predict(Xq_tr[rcal]))
+        thr = C.split_conformal_threshold(s, alpha)
+        iv["R-CQR"] = (lo_m.predict(Xq_te) - thr, hi_m.predict(Xq_te) + thr)
+        lo_m, hi_m = qfit(prop)
+        s = np.maximum(lo_m.predict(Xq_tr[cal]) - ytr[cal], ytr[cal] - hi_m.predict(Xq_tr[cal]))
+        thr = C.env_pooled_threshold(s, e_cal, alpha)
+        iv["E-CQR"] = (lo_m.predict(Xq_te) - thr, hi_m.predict(Xq_te) + thr)
+        _CACHE[qkey] = (iv["QGBM"], iv["R-CQR"], iv["E-CQR"])
 
     # ---- evaluate
     keep = methods or (BASELINES + PROPOSED)
