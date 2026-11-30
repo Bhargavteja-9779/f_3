@@ -1,0 +1,122 @@
+# Pre-registration — environment-level conformal prediction intervals for genomic prediction in untested environments
+
+Registered: 2026-11-30 (Git commit timestamp is the proof). Tag: `prereg-v1` (tags cannot be pushed through the
+session proxy; the tag commit is recorded in STATE/tags.md).
+Status of data access at registration: only ONE development fold of G2F (dev fold 0 of seed 0, environments from
+2014–2016) has been evaluated, as a code smoke test (STATE/LOG.md). The locked G2F 2017 test environments and the
+entire external SoyNAM dataset have not been used for any model fit or evaluation.
+
+## 1. Hypothesis
+When genomic predictions are made for an untested environment (location-year), prediction errors are dominated by
+environment-level deviations that are shared by all plots of that environment. Intervals calibrated as if plots were
+exchangeable (row-level conformal, CV+, CQR, quantile boosting) or built from model-based variances (REML mixed model
+SEPs, Bayesian ridge) will under-cover new environments. Calibrating at the environment level (environments as the
+exchangeable units) restores nominal marginal coverage, and the tolerance construction delivers a per-environment
+guarantee: with probability ≥ 1−δ, within-environment coverage ≥ 1−α. Enviromic information (weather covariates)
+used for score normalisation and/or similarity weighting reduces interval size without losing this guarantee.
+
+## 2. Research questions → experiments
+- RQ1 (validity, marginal): Do standard interval methods reach 90% coverage in untested environments, and does
+  environment-level calibration restore it? → E1, E2, E3; metric `coverage_env_mean`.
+- RQ2 (validity, per environment): What fraction of untested environments receives ≥ 90% coverage, and does the
+  tolerance method achieve ≥ 1−δ = 90% of environments? → E1–E3; metric `env_guarantee_rate`.
+- RQ3 (efficiency): Do enviromic normalisation (N), weighting (W) or both (WN) reduce the interval score/width of the
+  tolerance method? → E1–E3; metric `interval_score_env_mean`, `width_env_mean`; ablation table.
+- RQ4 (generality): Do conclusions hold across base learners (reaction-norm ridge, main-effects ridge, LightGBM),
+  targets (absolute yield; within-environment centred yield), and species/programmes (maize G2F; soybean SoyNAM)? → E1–E3.
+- RQ5 (practical meaning and limits): How do validity and width depend on the number of calibration environments,
+  α and δ, and on enviromic distance of the test environment? Does weighting with permuted EC (negative control)
+  help? → E4–E6.
+
+## 3. Data and splits (fixed; files committed in data/splits/)
+- D1 G2F 2014–2017 maize hybrids (Zenodo 6366736): 84 environments. Development = 65 environments (2014–2016).
+  Locked test = 19 environments (all 2017 trials). Trials sharing a site-year (2015 MOH1/MOH2, 2015 NEH1/NEH4) are one group.
+- D2 SoyNAM (CRAN SoyNAM 1.6.1, QA objects): 18 environments with yield; external, never used for decisions.
+- Preprocessing as in data/DATASETS.md (label-free, fixed).
+
+## 4. Experiments
+- E1 `dev_g2f` (development/validation): random untested environments; 5-fold environment-grouped CV over the 65
+  development environments, seeds 0–4 (fold assignments in g2f_splits.json). Used for development diagnostics and
+  reported as cross-validation results.
+- E2 `release_g2f_forward` (locked test, primary): train on all 2014–2016 environments, predict all 2017 environments
+  (new year; 18/19 sites seen in earlier years). Seeds 0–9.
+- E3 `release_soynam_loeo` (external): leave-one-environment-out over 18 environments. Seeds 0–4 (compute budget;
+  ridge learners only — LightGBM excluded on SoyNAM for compute, decided before any SoyNAM result).
+- E4 calibration-size curve (G2F development): E-TOL-CV and E-CVplus with the number of training environments
+  sub-sampled to {10, 20, 30, 40, all}; seeds 0–4.
+- E5 sensitivity: α ∈ {0.05, 0.10, 0.20}, δ ∈ {0.05, 0.10, 0.20} on E2 and E3 (seed 0–4), primary learner.
+- E6 negative control: EW-TOL-CV with environmental covariates randomly permuted across environments (seeds 0–4) on E1–E3.
+- E7 CV00 subset: in E2, the test plots of hybrids never observed in 2014–2016 are reported separately; in SoyNAM, an
+  additional leave-one-environment-out × leave-family-group-out design (5 family groups, seed 0–4) reported as secondary.
+- E8 decision analysis: proportion of test environments in which a hybrid/line's interval lower bound exceeds the
+  environment's median prediction (selection with error control), comparing methods. Descriptive.
+
+## 5. Methods compared (implemented in src/gxecp; α = 0.10, δ = 0.10)
+Base learners (point predictors): `rn_ridge` (ridge on genotype PCs + EC + PC×EC; reaction-norm analogue; primary),
+`main_ridge` (genotype PCs + EC), `lgbm` (LightGBM on 50 genotype PCs + EC). Genotype PCs: 100 from the centred
+marker matrix (label-free). Hyper-parameters tuned by inner 5-fold environment-grouped CV on training environments
+only, budget 8 configurations per learner (grids in models.py), criterion RMSE.
+
+Baselines (interval methods):
+1. LMM-SEP — REML multi-block mixed model (random genotype-PC, PC×EC and environment effects; fixed intercept + 5 EC
+   PCs); interval = BLUP ± z·sqrt(PEV + σ²_ENV + σ²_e). Strongest model-based competitor.
+2. BayesRidge — Bayesian linear regression predictive interval (iid residual).
+3. Param2L — Gaussian interval with environment and within-environment residual variances from environment-out-of-fold residuals.
+4. QGBM — quantile LightGBM (α/2, 1−α/2), uncalibrated.
+5. R-SCP — row-level split conformal (30% random rows for calibration).
+6. R-CVplus — row-level 5-fold CV+.
+7. R-CQR — conformalized quantile regression (LightGBM quantiles), row-level calibration.
+
+Environment-level family (proposed protocol and variants):
+8. E-SCP — environment-level split conformal, pooled CDF with equal environment weights (30% of training environment groups for calibration).
+9. E-CVplus — environment-level CV+ (5 environment-grouped folds, environment-balanced weights).
+10. E-CQR — CQR with environment-level calibration.
+11. E-TOL — tolerance threshold (split; exact (1−δ, 1−α) per-environment guarantee for exchangeable environments).
+12. E-TOL-CV — tolerance threshold from environment-out-of-fold residuals (uses all training environments).
+13–18. EN-/EW-/EWN- × {SCP, TOL} (split): N = score normalised by predicted environment residual scale (ridge on log
+    environment RMSE vs 5 whitened EC PCs, fitted on proper-training environments only); W = calibration environments
+    weighted by Gaussian similarity of EC PCs with the minimum-mass bandwidth rule (smallest multiple of the median
+    inter-environment distance giving total calibration weight ≥ 2(1−δ)/δ); WN = both.
+19–21. EN-/EW-/EWN-TOL-CV — the same with out-of-fold residuals (scale model fitted without the fold's environments).
+Primary proposed configurations: E-CVplus (marginal target) and E-TOL-CV (per-environment target); full enviromic
+variant EWN-TOL-CV.
+
+## 6. Metrics (environment = unit of analysis)
+Per test environment: coverage, mean width, mean interval (Winkler) score. Summaries: `coverage_env_mean`
+(primary for RQ1), `env_guarantee_rate` = fraction of test environments with coverage ≥ 1−α (primary for RQ2),
+`interval_score_env_mean` (primary for RQ3), `width_env_mean`, `coverage_env_min`, `frac_infinite`; point accuracy
+(RMSE, mean within-environment Pearson r) of base learners and the LMM.
+
+## 7. Statistical analysis
+- Per-environment metrics are averaged over seeds first (seed = calibration/fold randomness), giving one value per
+  test environment. 95% CIs by environment-block bootstrap (B = 5000, percentile).
+- RQ1: a method is "valid" if the 95% CI of `coverage_env_mean` contains or exceeds 0.90; "under-covering" if the CI
+  upper limit < 0.90.
+- RQ2: `env_guarantee_rate` with exact Clopper–Pearson 95% CI over test environments; target ≥ 0.90.
+- Paired comparisons over test environments: Wilcoxon signed-rank tests on per-environment coverage
+  (E-CVplus vs each row-level/model-based baseline; E-TOL-CV vs LMM-SEP) and on per-environment interval score
+  (E-TOL-CV vs EN-/EW-/EWN-TOL-CV). Holm correction within each family; effect size = median paired difference with
+  Hodges–Lehmann 95% CI. Two-sided α = 0.05.
+- Primary analysis: learner rn_ridge, target absolute, α = δ = 0.10, experiments E2 (locked test) and E3 (external).
+  E1 and other learners/targets are secondary.
+
+## 8. Failure criteria (what would count against the hypothesis)
+- H1 fails if, in E2 or E3, row-level conformal (R-SCP/R-CVplus) and LMM-SEP are valid by the RQ1 rule, or if
+  E-CVplus/E-SCP is under-covering by that rule.
+- H2 fails if the E-TOL-CV `env_guarantee_rate` Clopper–Pearson upper limit is < 0.90 in E2 or E3.
+- H3 fails (reported as a null result) if none of EN/EW/EWN-TOL-CV reduces interval score versus E-TOL-CV after Holm
+  correction, or if any of them lowers `env_guarantee_rate` below 0.90 (CI upper limit < 0.90).
+- Interval methods that are valid but uninformatively wide (width ≥ 2× the SD of yield across test plots) will be
+  reported as such.
+
+## 9. Stopping rules and test-set lock
+- Development and any method change use E1/E4 (development environments) only.
+- E2 and E3 are run once with the frozen code at the commit that follows this registration (`run_all.py --release`).
+  Every access is logged in results/test_access_log.csv; the number of accesses is reported in the manuscript.
+- If a bug is found after a release run, the fix and the re-run are reported as a deviation with both results.
+
+## 10. Seeds
+G2F: 0–9 (E2), 0–4 (E1, E4–E6). SoyNAM: 0–4. No other seeds will be run or reported.
+
+## Deviations
+(none yet)

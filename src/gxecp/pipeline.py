@@ -5,6 +5,7 @@ from scipy.stats import norm
 from . import models as M
 from . import conformal as C
 from .features import ECScaler, design
+from .lmm import LMMREML
 from .evaluation import per_env_metrics, summarise, point_metrics
 
 K_ENV = 5          # environment-grouped folds for CV+ / out-of-fold residuals / tuning
@@ -12,7 +13,7 @@ CAL_FRAC = 0.30    # fraction of training environment groups used for calibratio
 ROW_CAL_FRAC = 0.30
 K_ROW = 5
 
-BASELINES = ["BayesRidge", "Param2L", "QGBM", "R-SCP", "R-CVplus", "R-CQR"]
+BASELINES = ["LMM-SEP", "BayesRidge", "Param2L", "QGBM", "R-SCP", "R-CVplus", "R-CQR"]
 PROPOSED = ["E-SCP", "E-CVplus", "E-CQR", "E-TOL", "E-TOL-CV", "EN-SCP", "EN-TOL", "EW-SCP", "EW-TOL",
             "EWN-SCP", "EWN-TOL", "EN-TOL-CV", "EW-TOL-CV", "EWN-TOL-CV"]
 
@@ -77,6 +78,23 @@ def run_split(data, gpc, train_envs, test_envs, learner, seed, alpha=0.1, delta=
     Xb = Xte if learner != "lgbm" else design(gpc, ecz, g_all, e_all, "rn")[tei]
     mu_b, sd_b = br.predict(Xb, return_std=True)
     iv["BayesRidge"] = (mu_b - z * sd_b, mu_b + z * sd_b)
+
+    # LMM-SEP: REML multi-block mixed model (G + GxEC + ENV random, EC fixed); new-environment SEP interval
+    if "LMM-SEP" in (methods or BASELINES):
+        Xrn = design(gpc, ecz, g_all, e_all, "rn"); ng, ne = gpc.shape[1], ecz.shape[1]
+        envs_tr_u = np.unique(etr); eloc = {e: i for i, e in enumerate(envs_tr_u)}
+        Ztr = np.hstack([Xrn[tri][:, :ng], Xrn[tri][:, ng + ne:], np.eye(len(envs_tr_u))[[eloc[e] for e in etr]]])
+        Zte = np.hstack([Xrn[tei][:, :ng], Xrn[tei][:, ng + ne:], np.zeros((len(tei), len(envs_tr_u)))])
+        boc = np.r_[np.zeros(ng, int), np.ones(Xrn.shape[1] - ng - ne, int), np.full(len(envs_tr_u), 2)]
+        # fixed effects: intercept + n_ec_pc whitened EC principal components (all 56 EC would saturate env means)
+        Ftr = np.hstack([np.ones((len(tri), 1)), zpc[etr]]); Fte = np.hstack([np.ones((len(tei), 1)), zpc[ete]])
+        lmm = LMMREML().fit(Ftr, Ztr, boc, ytr)
+        mu_l, v_l = lmm.predict(Fte, Zte, return_var=True, new_env_block=2)
+        iv["LMM-SEP"] = (mu_l - z * np.sqrt(v_l), mu_l + z * np.sqrt(v_l))
+        out["info"]["lmm_var_components"] = dict(s2e=float(lmm.s2e_), s2G=float(lmm.s2b_[0]),
+                                                 s2GE=float(lmm.s2b_[1]), s2ENV=float(lmm.s2b_[2]),
+                                                 converged=lmm.reml_converged_)
+        out["point_lmm"] = point_metrics(yte, mu_l, ete)
 
     # E-CVplus: environment-level CV+ with environment-balanced weights
     lo, hi = C.cv_plus(Pte, fold, r_oof, w_env_bal, alpha)
