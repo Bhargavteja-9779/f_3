@@ -6,11 +6,12 @@ import numpy as np, pandas as pd
 from gxecp.utils import ROOT
 
 RES, TAB = ROOT / "results", ROOT / "tables"
-ORDER = ["LMM-SEP", "BayesRidge", "Param2L", "QGBM", "R-SCP", "R-CVplus", "R-CQR",
+ORDER = ["CHK-E-CVplus", "CHK-E-TOL-CV", "CHK-R-CVplus", "CHK-LMM", "E-TOL-CV (k=0)", "LMM-SEP (k=0)", "LMM-SEP", "BayesRidge", "Param2L", "QGBM", "R-SCP", "R-CVplus", "R-CQR",
          "E-SCP", "E-CVplus", "E-CQR", "E-TOL", "E-TOL-CV", "EN-SCP", "EN-TOL", "EW-SCP", "EW-TOL", "EWN-SCP",
          "EWN-TOL", "EN-TOL-CV", "EW-TOL-CV", "EWN-TOL-CV"]
-GROUP = {m: ("Model-based" if m in ("LMM-SEP", "BayesRidge", "Param2L") else
-             "Row-level" if m in ("QGBM", "R-SCP", "R-CVplus", "R-CQR") else "Environment-level") for m in ORDER}
+GROUP = {m: ("Model-based" if m in ("LMM-SEP", "BayesRidge", "Param2L", "CHK-LMM", "LMM-SEP (k=0)") else
+             "Row-level" if m in ("QGBM", "R-SCP", "R-CVplus", "R-CQR", "CHK-R-CVplus") else "Environment-level")
+         for m in ORDER}
 
 
 def f(x, d=3):
@@ -52,6 +53,7 @@ def main():
                 df = main_table(M, exp, lr, tg)
                 save(df, f"table_{exp}_{lr}_{tg}", f"{exp}: learner {lr}, target {tg}, alpha = 0.10, delta = 0.10")
     # learner/target robustness: key methods only
+    M = {k: v for k, v in M.items()}
     key = ["LMM-SEP", "R-CVplus", "R-CQR", "E-CVplus", "E-TOL-CV", "EWN-TOL-CV"]
     rows = []
     for exp in M:

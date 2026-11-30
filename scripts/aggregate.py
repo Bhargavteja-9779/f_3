@@ -17,6 +17,15 @@ def load_raw():
         if not (pd.io.common.file_exists(fn.replace("metrics.json", "DONE"))):
             continue
         m = json.load(open(fn)); c = m["config"]
+        if m["folds"] and "by_k" in m["folds"][0]:   # Amendment 1 reveal runs
+            for f in m["folds"]:
+                for k, meths in f["by_k"].items():
+                    for meth, v in meths.items():
+                        for env, pe in v["per_env"].items():
+                            rows.append(dict(experiment=f"{c['experiment']}_k{k}", learner=c["learner"],
+                                             target=c["target"], seed=m["seed"], fold=f["fold"], method=meth,
+                                             env=env, **pe))
+            continue
         for f in m["folds"]:
             info.append(dict(experiment=c["experiment"], learner=c["learner"], target=c["target"], seed=m["seed"],
                              fold=f["fold"], **{k: v for k, v in f["point"].items()},
@@ -96,6 +105,16 @@ def paired(pe, exp, lr, tg, a, b, metric):
 def statistics(pe):
     st = {}
     for (exp, lr, tg), _ in pe.groupby(["experiment", "learner", "target"]):
+        if "_reveal_k" in exp:
+            fam = [paired(pe, exp, lr, tg, "CHK-E-TOL-CV", "E-TOL-CV (k=0)", "interval_score"),
+                   paired(pe, exp, lr, tg, "CHK-E-TOL-CV", "CHK-LMM", "interval_score"),
+                   paired(pe, exp, lr, tg, "CHK-E-TOL-CV", "CHK-LMM", "coverage")]
+            ps = [f["p"] for f in fam if f.get("p") is not None]; adj = holm(ps) if ps else []; j = 0
+            for f in fam:
+                if f.get("p") is not None:
+                    f["p_holm"] = adj[j]; j += 1
+            st.setdefault(exp, {}).setdefault(lr, {})[tg] = {"check_informed": fam}
+            continue
         fam1 = [paired(pe, exp, lr, tg, "E-CVplus", b, "coverage") for b in
                 ["R-SCP", "R-CVplus", "R-CQR", "QGBM", "LMM-SEP", "BayesRidge", "Param2L"]]
         fam1.append(paired(pe, exp, lr, tg, "E-TOL-CV", "LMM-SEP", "coverage"))
