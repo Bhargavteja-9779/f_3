@@ -7055,3 +7055,459 @@ release_g2f_forward,rn_ridge,centred,R-SCP,80,0.9346534653465346,82.488461605678
 release_g2f_forward,rn_ridge,centred,R-SCP,81,0.7983333333333333,82.4884616056786,168.02819376401231,60,10
 release_g2f_forward,rn_ridge,centred,R-SCP,82,0.7865168539325843,82.4884616056786,170.00517328123215,89,10
 release_g2f_forward,rn_ridge,centred,R-SCP,83,0.9170731707317075,82.48846160567861,116.90062281811981,82,10
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,65,0.9859154929577465,131.43225649838658,131.4375538205626,71,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,66,0.984375,131.43225649838655,134.09026542363048,64,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,67,1.0,131.43225649838658,131.43225649838658,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,68,0.875,131.43225649838658,183.02270673475883,48,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,69,0.6363636363636364,131.43225649838666,355.04818633333593,22,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,70,0.8125,131.43225649838655,207.8597912212038,16,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,71,0.9848484848484849,131.43225649838655,136.61580250701567,66,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,72,0.7653061224489796,131.43225649838655,213.35602414023435,98,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,73,0.9838709677419355,131.43225649838658,133.32178964697002,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,74,1.0,131.43225649838658,131.43225649838658,94,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,75,0.9090909090909091,131.43225649838658,161.43254707716088,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,76,0.9642857142857143,131.43225649838655,142.35470897619197,56,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,77,0.9767441860465116,131.4322564983866,137.994149718059,43,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,78,1.0,131.4322564983866,131.4322564983866,20,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,79,0.9902912621359223,131.43225649838658,136.19161712746885,103,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,80,0.98,131.43225649838655,138.0324259316158,100,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,81,0.7796610169491526,131.43225649838658,274.30703363450743,59,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,82,0.9659090909090909,131.43225649838658,152.3575568785541,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,83,0.9629629629629629,131.43225649838655,150.20515755691568,81,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,65,1.0,171.33993810758298,171.33993810758298,71,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,66,1.0,171.33993810758295,171.33993810758295,64,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,67,1.0,171.339938107583,171.339938107583,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,68,0.9375,171.33993810758295,187.51330192087653,48,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,69,0.7272727272727273,171.33993810758292,274.6225537303351,22,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,70,0.9375,171.33993810758295,177.76833511981067,16,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,71,1.0,171.33993810758295,171.33993810758295,66,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,72,0.9081632653061225,171.33993810758292,194.00217369651585,98,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,73,1.0,171.339938107583,171.339938107583,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,74,1.0,171.33993810758295,171.33993810758295,94,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,75,0.9545454545454546,171.33993810758295,176.7307798219755,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,76,0.9821428571428571,171.33993810758298,174.83795629589986,56,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,77,1.0,171.33993810758298,171.33993810758298,43,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,78,1.0,171.33993810758292,171.33993810758292,20,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,79,0.9902912621359223,171.33993810758295,172.2247665415976,103,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,80,1.0,171.33993810758292,171.33993810758292,100,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,81,0.8305084745762712,171.33993810758298,242.18971633412076,59,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,82,0.9659090909090909,171.33993810758295,178.66034703006991,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,83,0.9876543209876543,171.33993810758292,179.0250362141816,81,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,65,0.8450704225352113,106.88798262597014,131.22183870583063,71,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,66,0.96875,110.07317217129003,113.90026776112913,64,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,67,1.0,118.71385674793368,118.71385674793368,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,68,0.9375,103.9228584524654,119.34480922623787,48,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,69,0.6363636363636364,108.17275781858858,286.58180977798577,22,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,70,1.0,107.03667155687009,107.03667155687009,16,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,71,0.9393939393939394,110.90977324373317,117.77253423605107,66,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,72,0.8775510204081632,109.3986131419059,153.985553701496,98,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,73,0.8387096774193549,108.99307547857374,142.40859830700066,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,74,0.9787234042553191,107.89718053522986,113.17283362967117,94,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,75,0.6818181818181818,107.13355580712165,229.28255568567002,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,76,0.9464285714285714,109.30297007204523,118.58711110359408,56,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,77,0.9302325581395349,106.30932368313287,122.56128844615817,43,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,78,0.95,108.19995924562083,117.51507054888143,20,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,79,0.9902912621359223,133.463772067867,135.5102655109933,103,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,80,0.96,107.60525735897082,120.83729835687045,100,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,81,0.8305084745762712,105.71247587340305,190.03149119713612,59,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,82,0.9204545454545454,167.74955747905932,199.30408318838818,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-LMM,83,0.9259259259259259,108.35156292777003,125.58783937421302,81,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,65,0.9436619718309859,116.4386817355947,119.86089112075129,71,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,66,0.96875,116.43868173559473,123.59112433594365,64,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,67,1.0,116.4386817355947,116.4386817355947,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,68,0.8333333333333334,116.4386817355947,190.91386162594233,48,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,69,0.36363636363636365,116.43868173559473,423.14161815310615,22,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,70,0.8125,116.43868173559471,220.97916913864668,16,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,71,0.9848484848484849,116.43868173559471,123.89398149616197,66,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,72,0.6632653061224489,116.43868173559471,240.12701189707462,98,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,73,0.967741935483871,116.4386817355947,121.06473492454137,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,74,0.9893617021276596,116.43868173559477,117.71899730818566,94,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,75,0.8522727272727273,116.43868173559473,165.81848170793722,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,76,0.9464285714285714,116.43868173559473,135.07245414328068,56,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,77,0.9767441860465116,116.4386817355947,126.48745280707918,43,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,78,0.8,116.43868173559471,137.22261161509482,20,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,79,0.9611650485436893,116.43868173559474,123.90625382021675,103,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,80,0.97,116.43868173559473,127.38862203191023,100,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,81,0.7288135593220338,116.43868173559468,294.3611971966294,59,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,82,0.9318181818181818,116.43868173559471,144.35994637046272,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,83,0.9506172839506173,116.43868173559473,141.31324873550346,81,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),65,1.0,173.45734606925063,173.45734606925063,71,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),66,0.5625,173.4573460692507,311.474486558877,64,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),67,1.0,173.45734606925063,173.45734606925063,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),68,1.0,173.4573460692507,173.4573460692507,48,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),69,0.8636363636363636,173.45734606925078,181.08731047404788,22,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),70,1.0,173.45734606925072,173.45734606925072,16,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),71,0.8333333333333334,173.45734606925066,215.19402439843145,66,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),72,1.0,173.45734606925072,173.45734606925072,98,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),73,0.4838709677419355,173.45734606925063,387.59211758679527,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),74,0.9680851063829787,173.45734606925063,180.3013848997938,94,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),75,1.0,173.4573460692507,173.4573460692507,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),76,1.0,173.4573460692507,173.4573460692507,56,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),77,0.9767441860465116,173.45734606925072,182.8436408638092,43,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),78,1.0,173.45734606925075,173.45734606925075,20,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),79,1.0,173.45734606925078,173.45734606925078,103,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),80,0.98,173.45734606925075,180.43813791007622,100,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),81,0.9830508474576272,173.45734606925066,176.3194494545016,59,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),82,0.22727272727272727,173.4573460692507,794.2295581821411,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),83,0.9753086419753086,173.4573460692507,178.575130997237,81,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),65,0.9859154929577465,134.6846933863001,135.46421959565345,71,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),66,0.796875,137.22662643351464,177.54068141386307,64,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),67,0.5483870967741935,144.25651602434357,269.0394809363812,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),68,0.8541666666666666,132.3424380033541,175.52103589369185,48,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),69,0.7272727272727273,135.7090022112124,237.18253803433626,22,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),70,1.0,134.80341922701675,134.80341922701675,16,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),71,0.8787878787878788,137.90002269920103,162.79451730494355,66,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),72,0.9897959183673469,136.6863192691567,138.01185637689272,98,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),73,0.3387096774193548,136.36165120503534,392.2309404256878,62,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),74,0.9574468085106383,135.48878475221198,146.35406120645575,94,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),75,0.9659090909090909,134.87876857173225,141.90790001449759,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),76,1.0,136.609685848223,136.609685848223,56,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),77,0.9767441860465116,134.2249774123891,135.16130813186754,43,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),78,1.0,135.7289555759706,135.7289555759706,20,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),79,0.9611650485436893,156.6419815378197,166.17908690036367,103,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),80,0.93,135.25683995770544,161.0628892407003,100,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),81,0.9491525423728814,133.75234867006844,146.76255179406303,59,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),82,0.9431818181818182,186.75358707466958,202.16051762001263,88,1
+release_g2f_forward_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),83,0.9382716049382716,135.85021371876113,150.18493641286415,81,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,65,0.9032258064516129,101.15128070384587,119.44695709181114,62,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,66,0.9636363636363636,101.1512807038459,109.30452619596923,55,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,67,1.0,101.1512807038459,101.1512807038459,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,68,0.9487179487179487,101.15128070384583,131.759019941428,39,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,69,0.9230769230769231,101.15128070384587,151.44019341847985,13,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,70,1.0,101.15128070384584,101.15128070384584,7,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,71,0.9824561403508771,101.15128070384586,114.8133526481185,57,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,72,0.9325842696629213,101.15128070384583,109.20100125207499,89,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,73,0.9622641509433962,101.15128070384586,112.60080853016768,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,74,0.9529411764705882,101.1512807038458,105.89362922807905,85,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,75,0.9493670886075949,101.15128070384587,113.06351208827328,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,76,0.9361702127659575,101.1512807038459,106.09715485293341,47,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,77,0.9705882352941176,101.15128070384583,116.40515477578501,34,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,78,1.0,101.15128070384586,101.15128070384586,11,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,79,0.9680851063829787,101.1512807038458,103.18519280744867,94,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,80,0.9560439560439561,101.15128070384581,118.838582125052,91,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,81,0.84,101.15128070384588,149.53902597965933,50,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,82,0.8860759493670886,101.15128070384587,134.8133587448726,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,83,0.9305555555555556,101.15128070384587,139.76240692053221,72,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,65,0.9516129032258065,122.22925503101338,126.6449315905241,62,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,66,0.9818181818181818,122.22925503101335,124.13115800181481,55,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,67,1.0,122.22925503101337,122.22925503101337,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,68,0.9487179487179487,122.22925503101335,142.02777666491977,39,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,69,0.9230769230769231,122.22925503101344,156.30434134013393,13,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,70,1.0,122.22925503101341,122.22925503101341,7,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,71,0.9824561403508771,122.2292550310134,132.19343674244962,57,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,72,1.0,122.22925503101344,122.22925503101344,89,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,73,0.9811320754716981,122.22925503101337,126.31061159910011,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,74,0.9882352941176471,122.22925503101345,123.88047937866241,85,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,75,0.9746835443037974,122.22925503101345,124.82620862045755,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,76,1.0,122.22925503101334,122.22925503101334,47,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,77,0.9705882352941176,122.2292550310134,131.28372488907974,34,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,78,1.0,122.22925503101342,122.22925503101342,11,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,79,1.0,122.22925503101347,122.22925503101347,94,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,80,0.967032967032967,122.22925503101344,132.35595600640323,91,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,81,0.94,122.22925503101338,149.27339802823428,50,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,82,0.9620253164556962,122.22925503101345,139.3489835186094,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,83,0.9444444444444444,122.22925503101341,146.99615774178926,72,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,65,0.8064516129032258,89.93885416923948,132.51824196278693,62,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,66,0.9454545454545454,93.56130658443524,108.85055824033992,55,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,67,1.0,103.99731955648178,103.99731955648178,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,68,0.8974358974358975,86.21912894172122,115.6532639430921,39,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,69,0.9230769230769231,91.53535863479163,118.2738718168206,13,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,70,1.0,89.66247746668577,89.66247746668577,7,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,71,0.9824561403508771,94.65142691162383,107.64117595868643,57,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,72,0.9213483146067416,92.69388925598248,108.881062253457,89,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,73,0.9245283018867925,92.28044788201188,104.84601205005987,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,74,0.9529411764705882,91.03998719870295,96.76006254429491,85,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,75,0.8734177215189873,90.0875709321845,127.5473156689937,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,76,0.9361702127659575,92.79539277463637,102.69337615747916,47,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,77,0.8823529411764706,89.18998363147224,116.37643752267434,34,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,78,0.8181818181818182,91.2512690864492,106.24413371716068,11,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,79,0.9893617021276596,119.7189679185828,122.78040266667728,94,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,80,0.9340659340659341,90.78574022520743,115.47728157329968,91,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,81,0.78,88.43367242699175,163.3451677970328,50,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,82,0.9240506329113924,157.7639662195627,191.27884585772196,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-LMM,83,0.9166666666666666,91.57128159643571,116.54915786600469,72,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,65,0.8225806451612904,88.04760833235838,125.21772403192547,62,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,66,0.9454545454545454,88.04760833235837,102.91924116138185,55,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,67,1.0,88.04760833235838,88.04760833235838,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,68,0.8717948717948718,88.04760833235837,131.50302639034012,39,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,69,0.9230769230769231,88.04760833235838,148.41626902505962,13,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,70,0.8571428571428571,88.0476083323584,88.97069139050966,7,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,71,0.9824561403508771,88.04760833235838,104.00857016636567,57,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,72,0.9213483146067416,88.04760833235837,105.94058038233464,89,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,73,0.9433962264150944,88.04760833235835,105.81520425041595,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,74,0.9411764705882353,88.04760833235837,99.18666166308003,85,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,75,0.9240506329113924,88.04760833235837,109.18910330225656,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,76,0.8936170212765957,88.04760833235838,104.15025512071047,47,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,77,0.9411764705882353,88.04760833235838,110.24386674129644,34,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,78,0.7272727272727273,88.04760833235837,93.33741332076701,11,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,79,0.9042553191489362,88.04760833235837,98.59861451086225,94,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,80,0.9120879120879121,88.04760833235837,113.83145903392004,91,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,81,0.78,88.04760833235838,161.06389151456096,50,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,82,0.8227848101265823,88.04760833235837,141.43563224264346,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,83,0.9027777777777778,88.04760833235838,137.73756166848665,72,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),65,1.0,173.45734606925063,173.45734606925063,62,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),66,0.5454545454545454,173.4573460692506,308.4492042074853,55,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),67,1.0,173.45734606925066,173.45734606925066,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),68,1.0,173.45734606925075,173.45734606925075,39,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),69,1.0,173.45734606925072,173.45734606925072,13,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),70,1.0,173.4573460692507,173.4573460692507,7,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),71,0.8596491228070176,173.4573460692507,207.92806404683324,57,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),72,1.0,173.45734606925066,173.45734606925066,89,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),73,0.5094339622641509,173.45734606925063,366.1895730486325,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),74,0.9647058823529412,173.45734606925063,181.0260478347924,85,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),75,1.0,173.45734606925063,173.45734606925063,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),76,1.0,173.45734606925075,173.45734606925075,47,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),77,1.0,173.45734606925072,173.45734606925072,34,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),78,1.0,173.4573460692507,173.4573460692507,11,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),79,1.0,173.45734606925063,173.45734606925063,94,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),80,0.978021978021978,173.45734606925066,181.12854589433363,91,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),81,0.98,173.45734606925066,176.83462806384682,50,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),82,0.22784810126582278,173.45734606925063,792.8716043240452,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),83,0.9722222222222222,173.4573460692507,179.2148541132353,72,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),65,0.9838709677419355,134.76131819900098,135.65400143874433,62,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),66,0.8181818181818182,137.20595732143286,174.26824954000924,55,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),67,0.5471698113207547,144.53711151855637,274.5006059601714,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),68,0.8717948717948718,132.30457923192662,163.61531895889462,39,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),69,0.8461538461538461,135.83795444258266,153.53032054923432,13,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),70,1.0,134.57743043162506,134.57743043162506,7,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),71,0.8771929824561403,137.95517458792833,161.94191747825306,57,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),72,0.9775280898876404,136.615952561498,138.29690306549386,89,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),73,0.33962264150943394,136.3353482522819,370.65412676574647,53,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),74,0.9529411764705882,135.50231072787204,147.51802821844748,85,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),75,0.9620253164556962,134.85857399256645,142.6884925617227,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),76,1.0,136.6842246139531,136.6842246139531,47,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),77,0.9705882352941176,134.26036243136713,135.44454540011924,34,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),78,1.0,135.6421635796741,135.6421635796741,11,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),79,0.9680851063829787,156.2669136660109,165.05787624543584,94,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),80,0.9340659340659341,135.33278273518593,163.66750152092067,91,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),81,0.94,133.7584219972381,149.11046168355173,50,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),82,0.9493670886075949,187.07900837540072,200.750495900676,79,1
+release_g2f_forward_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),83,0.9583333333333334,135.85806650067462,145.1335008793519,72,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,65,0.8260869565217391,107.79413748639098,169.39591703623339,69,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,66,0.9516129032258065,107.79413748639102,116.90747674254163,62,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,67,1.0,107.79413748639102,107.79413748639102,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,68,0.7608695652173914,107.794137486391,167.9281871159012,46,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,69,0.85,107.79413748639097,172.96234870673655,20,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,70,1.0,107.79413748639101,107.79413748639101,14,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,71,0.96875,107.79413748639095,124.28749464329329,64,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,72,0.9583333333333334,107.79413748639102,119.44651757132378,96,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,73,0.9666666666666667,107.794137486391,110.10508836915787,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,74,0.9456521739130435,107.79413748639102,111.96910000066264,92,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,75,0.9534883720930233,107.79413748639104,114.25044888272602,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,76,0.9814814814814815,107.79413748639102,113.29492397058021,54,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,77,0.9512195121951219,107.794137486391,121.35206998941489,41,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,78,1.0,107.79413748639098,107.79413748639098,18,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,79,0.9801980198019802,107.79413748639098,114.06488429692035,101,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,80,0.9591836734693877,107.79413748639102,120.44951297756086,98,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,81,0.8771929824561403,107.79413748639101,139.15930197973782,57,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,82,0.8837209302325582,107.79413748639101,160.54219538854676,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,83,0.9493670886075949,107.794137486391,142.82171179083312,79,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,65,0.855072463768116,126.1567260973396,158.67305209996263,69,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,66,0.9838709677419355,126.15672609733971,129.03561298496592,62,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,67,1.0,126.15672609733971,126.15672609733971,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,68,0.8695652173913043,126.15672609733966,150.60401380380256,46,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,69,0.85,126.1567260973397,163.78105440126222,20,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,70,1.0,126.15672609733971,126.15672609733971,14,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,71,0.984375,126.15672609733966,137.21132174698994,64,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,72,0.96875,126.15672609733973,132.03467407899242,96,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,73,1.0,126.15672609733969,126.15672609733969,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,74,0.9891304347826086,126.15672609733966,126.67487498630247,92,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,75,0.9767441860465116,126.15672609733966,126.93062491417666,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,76,0.9814814814814815,126.15672609733971,128.25703320913098,54,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,77,0.975609756097561,126.1567260973397,130.83192320428745,41,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,78,1.0,126.15672609733969,126.15672609733969,18,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,79,0.9900990099009901,126.15672609733966,129.37879308247028,101,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,80,0.9795918367346939,126.1567260973397,133.96823172329746,98,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,81,0.9298245614035088,126.15672609733971,140.79006780619488,57,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,82,0.9186046511627907,126.15672609733964,162.36307063298523,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,83,0.9493670886075949,126.15672609733959,151.88678718104822,79,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,65,0.7971014492753623,96.1000834655081,165.38744449514775,69,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,66,0.967741935483871,99.60100912776898,111.28899007140815,62,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,67,1.0,108.9860498152843,108.9860498152843,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,68,0.717391304347826,92.67574054323792,177.6722409919796,46,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,69,0.8,97.76252684846183,138.79104379348232,20,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,70,1.0,96.00818746797519,96.00818746797519,14,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,71,0.96875,100.45123502374011,113.98043766271414,64,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,72,0.9375,98.843962802063,110.1233556201356,96,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,73,0.85,98.43279956287806,125.56969816717964,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,74,0.9782608695652174,97.18313034703597,101.73291241667266,92,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,75,0.9418604651162791,96.29659205966229,116.24233580326828,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,76,0.9629629629629629,98.72261293852674,103.35612971584129,54,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,77,0.926829268292683,95.43214540504403,115.76140230956725,41,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,78,0.9444444444444444,97.4651331334129,100.27875070055097,18,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,79,0.9900990099009901,124.68342960372642,128.83884531410453,101,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,80,0.9285714285714286,96.83248964688563,116.0098126201874,98,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,81,0.7368421052631579,94.68878939803508,143.24213932398504,57,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,82,0.9186046511627907,160.78669384367458,197.85088252774835,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-LMM,83,0.9240506329113924,97.6746696985743,119.6079744030435,79,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,65,0.7681159420289855,94.6940144515943,180.91489488946524,69,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,66,0.9516129032258065,94.69401445159424,110.14612291813035,62,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,67,1.0,94.69401445159426,94.69401445159426,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,68,0.6521739130434783,94.69401445159427,189.90715727047396,46,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,69,0.75,94.69401445159428,182.1330917280049,20,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,70,0.8571428571428571,94.69401445159428,107.22099765367825,14,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,71,0.96875,94.69401445159428,115.28116005687058,64,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,72,0.9270833333333334,94.69401445159428,113.9093309062021,96,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,73,0.9333333333333333,94.69401445159426,105.39720726623342,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,74,0.9021739130434783,94.69401445159427,108.08255329412587,92,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,75,0.9302325581395349,94.69401445159426,107.38273414337415,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,76,0.9814814814814815,94.69401445159423,102.62074964593096,54,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,77,0.9512195121951219,94.69401445159428,114.64225087403118,41,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,78,0.8333333333333334,94.69401445159428,105.35242593899717,18,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,79,0.9207920792079208,94.69401445159426,106.14055701169664,101,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,80,0.9489795918367347,94.69401445159427,113.72923083198178,98,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,81,0.8070175438596491,94.69401445159427,147.40148425487246,57,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,82,0.8255813953488372,94.69401445159427,165.58373552939912,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,83,0.8860759493670886,94.69401445159424,139.3801510612076,79,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),65,1.0,173.45734606925063,173.45734606925063,69,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),66,0.5645161290322581,173.45734606925063,307.84216070301517,62,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),67,1.0,173.45734606925063,173.45734606925063,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),68,1.0,173.45734606925072,173.45734606925072,46,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),69,0.85,173.45734606925075,181.8503069145276,20,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),70,1.0,173.45734606925072,173.45734606925072,14,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),71,0.84375,173.4573460692507,210.56614157997183,64,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),72,1.0,173.4573460692507,173.4573460692507,96,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),73,0.4666666666666667,173.45734606925063,390.9346254934296,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),74,0.967391304347826,173.45734606925066,180.45016835263164,92,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),75,1.0,173.45734606925063,173.45734606925063,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),76,1.0,173.45734606925066,173.45734606925066,54,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),77,0.975609756097561,173.45734606925072,183.30150890256817,41,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),78,1.0,173.45734606925075,173.45734606925075,18,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),79,1.0,173.45734606925075,173.45734606925075,101,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),80,0.9795918367346939,173.45734606925072,180.5806030496849,98,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),81,0.9824561403508771,173.4573460692507,176.41987413468587,57,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),82,0.23255813953488372,173.45734606925063,788.353649590075,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),83,0.9746835443037974,173.45734606925063,178.70469517262902,79,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),65,0.9855072463768116,134.72675760242956,135.52887877437286,69,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),66,0.8064516129032258,137.24646572070927,175.24193009357015,62,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),67,0.5333333333333333,144.21246857439172,269.9490213996417,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),68,0.8478260869565217,132.30345689478781,177.35938512818373,46,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),69,0.7,135.92173661857447,247.54262602401073,20,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),70,1.0,134.66252255912633,134.66252255912633,14,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),71,0.890625,137.86694676550343,158.59406841292986,64,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),72,0.9791666666666666,136.69837279584468,138.25675399225747,96,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),73,0.31666666666666665,136.40081170757895,396.01671015221035,60,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),74,0.9565217391304348,135.50424109506912,146.60571921136167,92,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),75,0.9651162790697675,134.86540039163927,142.05800000749213,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),76,1.0,136.61048056380957,136.61048056380957,54,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),77,0.975609756097561,134.24943880304056,135.23144419176185,41,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),78,1.0,135.70487260023603,135.70487260023603,18,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),79,0.9603960396039604,156.4449741318768,166.17093306595626,101,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),80,0.9285714285714286,135.2537291843551,161.58643253434983,98,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),81,0.9473684210526315,133.72133702572327,147.18803850494575,57,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),82,0.9534883720930233,186.54183691052853,200.5060103845077,86,1
+release_g2f_forward_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),83,0.9367088607594937,135.85610599649885,150.55373306260446,79,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,65,0.8208955223880597,104.60902954348705,168.68700883798587,67,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,66,0.9833333333333333,104.60902954348704,106.05052699286058,60,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,67,1.0,104.60902954348705,104.60902954348705,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,68,0.8636363636363636,104.60902954348704,145.22096452852458,44,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,69,0.7222222222222222,104.60902954348704,169.35230301471333,18,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,70,0.8333333333333334,104.60902954348707,142.18527706447284,12,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,71,0.967741935483871,104.60902954348704,116.70496275188027,62,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,72,0.9574468085106383,104.60902954348711,115.39513912418613,94,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,73,0.9310344827586207,104.60902954348705,126.1795375261177,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,74,0.9111111111111111,104.60902954348708,121.06091632044554,90,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,75,0.9523809523809523,104.6090295434871,110.9778870765859,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,76,0.9807692307692307,104.60902954348704,113.3645072348588,52,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,77,0.9230769230769231,104.60902954348704,121.31725843682757,39,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,78,1.0,104.60902954348708,104.60902954348708,16,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,79,0.9393939393939394,104.60902954348708,113.14122298631716,99,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,80,0.9375,104.60902954348705,124.57112682594716,96,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,81,0.8727272727272727,104.60902954348704,141.31077517689073,55,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,82,0.9047619047619048,104.6090295434871,146.70785186418055,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,83,0.935064935064935,104.60902954348704,138.090359368327,77,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,65,0.8805970149253731,130.26266257365543,154.251061088347,67,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,66,1.0,130.26266257365543,130.26266257365543,60,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,67,1.0,130.26266257365543,130.26266257365543,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,68,0.9318181818181818,130.26266257365543,149.79072358290148,44,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,69,0.9444444444444444,130.26266257365538,136.3935308475924,18,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,70,0.9166666666666666,130.26266257365543,138.21460550024088,12,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,71,0.9838709677419355,130.26266257365543,138.03314931276412,62,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,72,0.9787234042553191,130.26266257365546,131.82768548766813,94,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,73,0.9655172413793104,130.2626625736554,137.88532693437827,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,74,0.9666666666666667,130.26266257365543,134.84529894997073,90,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,75,1.0,130.26266257365546,130.26266257365546,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,76,0.9807692307692307,130.26266257365543,134.08474929768713,52,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,77,0.9743589743589743,130.26266257365546,138.47218317555948,39,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,78,1.0,130.2626625736554,130.2626625736554,16,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,79,0.9797979797979798,130.26266257365546,132.12099516070774,99,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,80,0.96875,130.26266257365543,138.78324311937087,96,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,81,0.9636363636363636,130.26266257365546,145.79199001601236,55,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,82,0.9642857142857143,130.26266257365543,154.30375793290247,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,83,0.948051948051948,130.26266257365546,149.24812612521626,77,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,65,0.7910447761194029,92.74314250911199,157.1397233561756,67,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,66,0.9333333333333333,96.42024421217909,105.02881921702844,60,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,67,1.0,105.98777658839042,105.98777658839042,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,68,0.8863636363636364,89.29419427015618,120.93821706617884,44,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,69,0.7777777777777778,93.86429206985018,146.68315409964703,18,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,70,0.8333333333333334,93.08471329065452,126.50045082827255,12,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,71,0.9838709677419355,97.28812463678896,107.97848703208253,62,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,72,0.9042553191489362,95.5714274298146,120.09883958334873,94,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,73,0.9482758620689655,95.13557576124707,113.02785012537589,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,74,0.9333333333333333,93.91237299996392,107.81885903949507,90,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,75,0.9285714285714286,93.01448192200174,115.80444727201872,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,76,0.9230769230769231,95.43699904364381,102.84539710279672,52,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,77,0.9230769230769231,91.94588735814888,115.62158730153743,39,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,78,0.9375,93.97141972067499,115.69375745976852,16,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,79,0.9595959595959596,122.43223989560265,133.3881027605925,99,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,80,0.9270833333333334,93.47729259520607,121.47532707213658,96,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,81,0.8,91.33671941012744,150.39702832859757,55,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,82,0.9166666666666666,159.25061077541122,197.5006446246445,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-LMM,83,0.922077922077922,94.50026315555009,117.0462577296788,77,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,65,0.7761194029850746,93.08004097888393,179.0170232730764,67,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,66,0.9666666666666667,93.08004097888391,96.76702687808657,60,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,67,1.0,93.08004097888393,93.08004097888393,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,68,0.8636363636363636,93.08004097888394,149.4133240065621,44,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,69,0.5555555555555556,93.08004097888394,200.0332085151217,18,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,70,0.8333333333333334,93.08004097888396,149.87126944087493,12,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,71,0.967741935483871,93.08004097888399,108.89500275650401,62,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,72,0.8829787234042553,93.08004097888399,111.68518199416378,94,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,73,0.8793103448275862,93.08004097888399,124.55448092925482,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,74,0.8888888888888888,93.08004097888396,120.59862282126811,90,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,75,0.9523809523809523,93.08004097888393,104.9388930665557,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,76,0.9807692307692307,93.0800409788839,104.05263185575626,52,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,77,0.9230769230769231,93.08004097888394,118.65672261422681,39,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,78,0.9375,93.08004097888394,94.9844368397668,16,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,79,0.9090909090909091,93.08004097888397,110.55667573707328,99,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,80,0.90625,93.08004097888396,123.40310080851896,96,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,81,0.8181818181818182,93.08004097888389,147.69731812391896,55,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,82,0.8571428571428571,93.08004097888393,148.07097964231707,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,83,0.922077922077922,93.08004097888394,134.94878086351713,77,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),65,1.0,173.45734606925066,173.45734606925066,67,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),66,0.5333333333333333,173.45734606925063,322.8581932953531,60,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),67,1.0,173.45734606925066,173.45734606925066,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),68,1.0,173.45734606925072,173.45734606925072,44,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),69,0.8333333333333334,173.45734606925075,182.78285811955837,18,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),70,1.0,173.4573460692507,173.4573460692507,12,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),71,0.8387096774193549,173.45734606925063,215.55568194330112,62,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),72,1.0,173.45734606925063,173.45734606925063,94,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),73,0.5,173.45734606925066,372.98722682942304,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),74,0.9666666666666667,173.45734606925066,180.60556440337342,90,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),75,1.0,173.45734606925066,173.45734606925066,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),76,1.0,173.4573460692507,173.4573460692507,52,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),77,0.9743589743589743,173.45734606925075,183.80633776581524,39,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),78,1.0,173.45734606925072,173.45734606925072,16,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),79,1.0,173.45734606925075,173.45734606925075,99,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),80,0.9791666666666666,173.4573460692507,180.72900423677723,96,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),81,0.9818181818181818,173.4573460692506,176.5276024279744,55,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),82,0.2261904761904762,173.45734606925066,788.8324384509714,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),83,0.974025974025974,173.45734606925063,178.84098995453496,77,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),65,0.9850746268656716,134.69561702760484,135.52168211512856,67,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),66,0.7833333333333333,137.25412988644683,180.25578853215185,60,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),67,0.5689655172413793,144.14775022803292,267.93991092983975,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),68,0.8636363636363636,132.34179391322084,173.18174221170534,44,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),69,0.6666666666666666,135.4725497510372,259.4957602015219,18,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),70,1.0,134.9331332257881,134.9331332257881,12,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),71,0.8870967741935484,137.8674994945207,161.23074904405618,62,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),72,0.9787234042553191,136.6594003976648,138.25093864080978,94,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),73,0.3620689655172414,136.35439120674366,369.42565494052945,58,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),74,0.9555555555555556,135.50635286174338,146.8545304917313,90,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),75,0.9642857142857143,134.88082043491255,142.2446724225714,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),76,1.0,136.5651987351713,136.5651987351713,52,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),77,0.9743589743589743,134.14541999019212,135.17778462961707,39,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),78,1.0,135.54511368404252,135.54511368404252,16,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),79,0.9595959595959596,156.67462469102932,166.59706764397907,99,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),80,0.9270833333333334,135.20567379273606,162.086975129189,96,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),81,0.9454545454545454,133.72844039799568,147.6848401128263,55,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),82,0.9404761904761905,186.90648390556674,203.0470778102118,84,1
+release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),83,0.935064935064935,135.91337607075897,150.9927596840362,77,1

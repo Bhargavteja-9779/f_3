@@ -103,3 +103,15 @@ release_g2f_forward,rn_ridge,centred,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,int
 release_g2f_forward,rn_ridge,centred,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,19,-3.871,-4.174,"[-6.637, -1.278]",0.0024,0.0072
 release_g2f_forward,rn_ridge,centred,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,19,11.909,8.238,"[-1.575, 14.270]",0.1042,0.2083
 release_g2f_forward,rn_ridge,centred,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,19,0.319,-0.675,"[-7.021, 2.518]",0.7680,0.7680
+release_g2f_forward_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-2.117,-2.878,"[-68.431, 5.969]",0.4413,0.4413
+release_g2f_forward_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,52.158,46.946,"[22.146, 53.769]",0.0003,0.0010
+release_g2f_forward_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.040,0.045,"[0.024, 0.081]",0.0045,0.0090
+release_g2f_forward_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-51.228,-51.228,"[-116.545, -41.723]",0.0000,0.0000
+release_g2f_forward_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,16.879,16.043,"[6.524, 22.677]",0.0071,0.0071
+release_g2f_forward_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.038,0.051,"[0.030, 0.085]",0.0007,0.0013
+release_g2f_forward_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-46.612,-46.951,"[-111.443, -36.887]",0.0000,0.0000
+release_g2f_forward_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,17.747,13.540,"[2.071, 21.484]",0.0323,0.0323
+release_g2f_forward_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.031,0.034,"[0.019, 0.078]",0.0007,0.0013
+release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-43.195,-43.195,"[-117.113, -37.305]",0.0000,0.0000
+release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,17.308,14.821,"[7.376, 23.330]",0.0062,0.0062
+release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.051,0.054,"[0.037, 0.075]",0.0003,0.0006
