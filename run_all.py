@@ -18,6 +18,7 @@ from gxecp import __version__
 from gxecp.data import g2f, soynam
 from gxecp.features import GenotypePCs
 from gxecp.pipeline import run_split
+from gxecp.pipeline_reveal import run_split_reveal
 from gxecp.utils import ROOT, SPLITS, config_hash, env_info, seed_everything
 
 RUNS = ROOT / "results" / "runs"
@@ -37,6 +38,13 @@ EXPERIMENTS = {
     "release_soynam_loeo": dict(dataset="soynam", design="loeo", seeds=list(range(5)),
                                 units=[("rn_ridge", "absolute"), ("rn_ridge", "centred"), ("main_ridge", "absolute")],
                                 release=True),
+    # Amendment 1: check-informed intervals (k revealed entries per new trial)
+    "dev_g2f_reveal": dict(dataset="g2f", design="dev_folds", seeds=list(range(5)), units=[("rn_ridge", "absolute")],
+                           release=False, reveal=True),
+    "release_g2f_forward_reveal": dict(dataset="g2f", design="forward", seeds=list(range(10)),
+                                       units=[("rn_ridge", "absolute")], release=True, reveal=True),
+    "release_soynam_loeo_reveal": dict(dataset="soynam", design="loeo", seeds=list(range(5)),
+                                       units=[("rn_ridge", "absolute")], release=True, reveal=True),
 }
 
 
@@ -102,15 +110,22 @@ def run_unit(exp, cfg, d, sp, envs, env_group, gpc, learner, target, seed, quick
     t0 = time.time()
     for k, (train, test) in enumerate(splits_for(cfg["design"], sp, envs, seed, quick)):
         t = time.time()
-        o = run_split(d, gpc, np.array(train), np.array(test), learner, seed, alpha=ALPHA, delta=DELTA,
-                      target=target, env_group=env_group)
-        p = pd.DataFrame(o.pop("predictions")); p["fold"] = k; preds.append(p)
+        if cfg.get("reveal"):
+            o = run_split_reveal(d, gpc, np.array(train), np.array(test), learner, seed, alpha=ALPHA, delta=DELTA,
+                                 target=target, env_group=env_group)
+        else:
+            o = run_split(d, gpc, np.array(train), np.array(test), learner, seed, alpha=ALPHA, delta=DELTA,
+                          target=target, env_group=env_group)
+            p = pd.DataFrame(o.pop("predictions")); p["fold"] = k; preds.append(p)
         o["fold"] = k; o["test_envs"] = [envs[i] for i in test]; folds.append(o)
         msg = f"fold {k}: {time.time() - t:.1f}s {o['info']}"
         print(msg); logf.write(msg + "\n"); logf.flush()
     json.dump({"config": conf, "seed": seed, "folds": folds, "seconds": time.time() - t0},
               open(out_dir / "metrics.json", "w"), default=float)
-    pd.concat(preds).to_csv(out_dir / "predictions.csv.gz", index=False, float_format="%.4f")
+    if preds:
+        pd.concat(preds).to_csv(out_dir / "predictions.csv.gz", index=False, float_format="%.4f")
+    else:  # reveal runs store per-environment metrics only
+        pd.DataFrame({"note": ["per-environment metrics in metrics.json"]}).to_csv(out_dir / "predictions.csv.gz", index=False)
     json.dump(env_info(), open(out_dir / "env.json", "w"))
     (out_dir / "DONE").write_text(datetime.datetime.now(datetime.UTC).isoformat())
     print(f"DONE {out_dir.relative_to(ROOT)} in {time.time() - t0:.0f}s")

@@ -118,5 +118,26 @@ Per test environment: coverage, mean width, mean interval (Winkler) score. Summa
 ## 10. Seeds
 G2F: 0–9 (E2), 0–4 (E1, E4–E6). SoyNAM: 0–4. No other seeds will be run or reported.
 
+## Amendment 1 (2026-11-30, registered before any release run; E.6.5 novelty iteration 1)
+Motivation (development data only): on the 65 G2F development environments, environmental covariates did not predict an
+environment's residual scale (leave-one-environment-out Spearman rho = -0.03) and similarity weights were close to
+uniform under the minimum-mass rule (results/diagnostics/enviromic_diag.json), so RQ3 is expected to be null; 46% of
+the out-of-environment MSE is a shared environment offset. Breeding trials usually contain some entries whose yields
+are known early or are shared with other trials.
+Added RQ6: if k entries of the new trial are already phenotyped (k in {1, 3, 5, 10}; k = 5 primary), do
+offset-corrected, environment-level calibrated intervals for the remaining plots keep the guarantees while becoming
+narrower, and how do they compare with the mixed-model BLUP update of the environment effect?
+Methods (src/gxecp/pipeline_reveal.py): CHK-E-CVplus, CHK-E-TOL-CV (reveal rule applied identically in each
+training environment, one random draw), CHK-R-CVplus (row-level threshold, offset-corrected), CHK-LMM (REML model;
+BLUP of the new environment effect from the k revealed residuals; predictive variance PEV + s2ENV(1-shrink) + s2e).
+References on the same unrevealed plots: E-TOL-CV and LMM-SEP without reveal.
+Experiments: E9 `dev_g2f_reveal` (seeds 0-4), E10 `release_g2f_forward_reveal` (seeds 0-9),
+E11 `release_soynam_loeo_reveal` (seeds 0-4). Learner rn_ridge, target absolute, alpha = delta = 0.10.
+Analysis: as in section 7; primary comparisons at k = 5: CHK-E-TOL-CV vs E-TOL-CV (interval score; Wilcoxon over
+environments) and CHK-E-TOL-CV vs CHK-LMM (env_guarantee_rate and interval score), Holm within the family.
+Failure: CHK-E-TOL-CV Clopper-Pearson upper limit of env_guarantee_rate < 0.90, or no interval-score reduction versus
+E-TOL-CV.
+
 ## Deviations
-(none yet)
+- 2026-11-30: learner-independent baselines (LMM-SEP, QGBM, R-CQR, E-CQR) are cached within a process across base
+  learners (identical numerical results; compute only).
