@@ -103,15 +103,15 @@ release_g2f_forward,rn_ridge,centred,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,int
 release_g2f_forward,rn_ridge,centred,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,19,-3.871,-4.174,"[-6.637, -1.278]",0.0024,0.0072
 release_g2f_forward,rn_ridge,centred,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,19,11.909,8.238,"[-1.575, 14.270]",0.1042,0.2083
 release_g2f_forward,rn_ridge,centred,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,19,0.319,-0.675,"[-7.021, 2.518]",0.7680,0.7680
-release_g2f_forward_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-2.117,-2.878,"[-68.431, 5.969]",0.4413,0.4413
-release_g2f_forward_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,52.158,46.946,"[22.146, 53.769]",0.0003,0.0010
-release_g2f_forward_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.040,0.045,"[0.024, 0.081]",0.0045,0.0090
-release_g2f_forward_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-51.228,-51.228,"[-116.545, -41.723]",0.0000,0.0000
-release_g2f_forward_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,16.879,16.043,"[6.524, 22.677]",0.0071,0.0071
-release_g2f_forward_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.038,0.051,"[0.030, 0.085]",0.0007,0.0013
-release_g2f_forward_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-46.612,-46.951,"[-111.443, -36.887]",0.0000,0.0000
-release_g2f_forward_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,17.747,13.540,"[2.071, 21.484]",0.0323,0.0323
-release_g2f_forward_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.031,0.034,"[0.019, 0.078]",0.0007,0.0013
-release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-43.195,-43.195,"[-117.113, -37.305]",0.0000,0.0000
-release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,17.308,14.821,"[7.376, 23.330]",0.0062,0.0062
-release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.051,0.054,"[0.037, 0.075]",0.0003,0.0006
+release_g2f_forward_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-1.399,-1.284,"[-74.232, 4.353]",0.6226,0.6226
+release_g2f_forward_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,44.997,38.089,"[26.011, 48.119]",0.0000,0.0000
+release_g2f_forward_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.052,0.063,"[0.038, 0.084]",0.0000,0.0000
+release_g2f_forward_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-50.534,-51.262,"[-129.308, -42.929]",0.0001,0.0003
+release_g2f_forward_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,13.373,11.440,"[3.519, 16.530]",0.0204,0.0204
+release_g2f_forward_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.038,0.046,"[0.031, 0.066]",0.0000,0.0001
+release_g2f_forward_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-35.434,-35.814,"[-109.656, -28.059]",0.0000,0.0000
+release_g2f_forward_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,22.708,18.218,"[9.485, 25.012]",0.0039,0.0039
+release_g2f_forward_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.044,0.054,"[0.036, 0.082]",0.0000,0.0000
+release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-36.622,-37.598,"[-117.341, -30.490]",0.0001,0.0004
+release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,21.546,21.290,"[11.845, 25.597]",0.0020,0.0020
+release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.066,0.063,"[0.044, 0.081]",0.0003,0.0006
