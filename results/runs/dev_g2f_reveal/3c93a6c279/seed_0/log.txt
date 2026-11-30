@@ -1,0 +1,1 @@
+fold 0: 66.6s {'learner': 'rn_ridge', 'seed': 0, 'target': 'absolute', 'params': {'alpha': 1000.0}, 's2ENV': 759.608949503432, 's2e': 584.2187750972928}
