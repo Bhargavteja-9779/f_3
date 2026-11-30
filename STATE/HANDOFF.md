@@ -18,3 +18,4 @@
 - SoyNAM site coordinates assumed (state research farms).
 ## HUMAN BLOCKERS
 - None.
+E1 dev_g2f started 2026-11-30T04:45Z; estimate ~45 min (quick-mode timing: rn_ridge 25 s, lgbm 42 s, main_ridge 11 s per fold)

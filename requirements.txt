@@ -10,3 +10,4 @@ PyYAML==6.0.3
 pyreadr==0.5.9
 python-docx==1.2.0
 pytest
+tabulate
