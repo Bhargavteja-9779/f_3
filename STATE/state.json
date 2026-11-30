@@ -1,6 +1,6 @@
 {
   "phase": "P4_literature",
-  "step": "4.1_matrix",
+  "step": "5.1_prereg",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -12,9 +12,11 @@
     "3.1",
     "3.2",
     "6.1",
-    "7.1"
+    "7.1",
+    "4.1",
+    "4.2"
   ],
-  "next_action": "Implement conformal methods + base learners (no test access), then write PREREGISTRATION.md once E.4/E.5 return",
+  "next_action": "Implement REML mixed-model SEP baseline (LMM-SEP), run_all.py with test lock, then PREREGISTRATION.md + tag prereg-v1",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -31,8 +33,8 @@
   "benchmark_gate_passed": false,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
-  "session_seq": 1,
+  "session_seq": 2,
   "working_branch": "claude/modest-wright-slrnku",
   "last_commit": null,
-  "updated_utc": "2026-11-29T22:00:40Z"
+  "updated_utc": "2026-11-30T04:38:47Z"
 }

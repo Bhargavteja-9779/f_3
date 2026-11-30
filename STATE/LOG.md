@@ -5,3 +5,4 @@
 - 2026-11-29T21:47Z D.3 section-level: 1350 OR articles (12 mo); Technical Advances median 52.5 d (n=70). selected_journal.md written. Tag journal-selected.
 - 2026-11-29T21:50Z E.1/E.2 done by subagent (159 queries, 18 candidates). E.3 kill test: 5 pass; rule -> C3 conformal GxE. Tag pushes 403 -> STATE/tags.md.
 - 2026-11-29T21:59Z Data: G2F 7.9GB bundle too slow (0.8MB/s) -> switched to Improved G2F (Zenodo 6366736, 39MB). SoyNAM via CRAN tarball + NASA POWER weather. Loaders in src/gxecp/data.
+- 2026-11-30T04:38Z Resumed (session 2). Lit agent (rate-limited mid-run) left matrix 88 rows + novelty_map + verification.csv; reviewed, no injection; committed. Smoke test on dev fold: row-level CP cov~0.62-0.67, env-level ~0.88-0.96.

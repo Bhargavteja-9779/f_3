@@ -1,14 +1,20 @@
-# HANDOFF
+# HANDOFF (updated 2026-11-30)
 ## Done
-- C.1 bootstrap: MASTER_PROMPT.md, CLAUDE.md, STATE/, verify_state.py.
+- Journal: Frontiers in Plant Science, section Technical Advances in Plant Science (journal_selection/).
+- Topic (C3): environment-level conformal prediction intervals for genomic prediction in untested environments.
+- Literature: 18 candidates, kill test, matrix (88 papers), novelty map with explicit novelty risks (literature/).
+- Data: G2F 2014-2017 (Zenodo 6366736) and SoyNAM (CRAN); loaders, splits (data/splits), leakage audit.
+- Core library src/gxecp (features, models, conformal, pipeline); smoke-tested on ONE dev fold only.
 ## Running
 - Nothing.
 ## Next three actions
-1. D.1 candidate Frontiers journals (>=12) with JCR quartiles.
-2. D.3 timeline sampling (>=40 articles per surviving candidate).
-3. D.4/D.5 scoring and selection.
+1. Add a REML multi-block mixed-model baseline with proper SEPs (LMM-SEP), the strongest model-based competitor.
+2. Write run_all.py (quick/full, --resume, --release with test-access log) and tests.
+3. Write experiments/PREREGISTRATION.md, commit, record tag prereg-v1 in STATE/tags.md, then run dev + release experiments.
 ## Known problems
-- Hardware: 4 CPU, 15 GB RAM, no GPU. Topic must be CPU-feasible.
-- Sibling repos f_1, f_2 not readable by default in this session (GitHub scope = f_3 only).
+- Tag pushes are refused by the git proxy (403); tags are local, recorded in STATE/tags.md.
+- github.com repo downloads blocked by proxy; EcoSIS, Expression Atlas unreachable (not needed).
+- G2F yield unit not stated in the data record (range consistent with bu/acre) - author to verify.
+- SoyNAM site coordinates assumed (state research farms).
 ## HUMAN BLOCKERS
 - None.

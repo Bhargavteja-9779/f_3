@@ -1,0 +1,106 @@
+key,doi_or_url,title_from_source,year,venue,verified_via,date_checked,status
+jarquin2014,10.1007/s00122-013-2243-1,A reaction norm model for genomic selection using high-dimensional genomic and environmental data,2014,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+lopezcruz2015,10.1534/g3.114.016097,Increased Prediction Accuracy in Wheat Breeding Trials Using a Marker × Environment Interaction Genomic Selection Model,2015,G3 Genes|Genomes|Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+burgueno2012,10.2135/cropsci2011.06.0299,Genomic Prediction of Breeding Values when Modeling Genotype × Environment Interaction using Pedigree and Dense Molecular Markers,2012,Crop Science,Crossref API; OpenAlex abstract,2026-11-29,verified
+heslot2014,10.1007/s00122-013-2231-5,Integrating environmental covariates and crop modeling into the genomic selection framework to predict genotype by environment interactions,2014,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+costaneto2021env,10.1038/s41437-020-00353-1,"Nonlinear kernels, dominance, and envirotyping data increase the accuracy of genome-based prediction in multi-environment trials",2021,Heredity,Crossref API; OpenAlex abstract,2026-11-29,verified
+envrtype2021,10.1093/g3journal/jkab040,EnvRtype : a software to interplay enviromics and quantitative genomics in agriculture,2021,G3 Genes|Genomes|Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+resende2021,10.1007/s00122-020-03684-z,Enviromics in breeding: applications and perspectives on envirotypic-assisted selection,2021,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+washburn2021,10.1007/s00122-021-03943-7,"Predicting phenotypes from genetic, environment, management, and historical data using CNNs",2021,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+g2f2022comp,10.1186/s13104-023-06421-z,Genomes to Fields 2022 Maize genotype by Environment Prediction Competition,2023,BMC Research Notes,Crossref API; OpenAlex abstract,2026-11-29,verified
+g2f2023comp,10.1093/genetics/iyae195,Global genotype by environment prediction competition reveals that diverse modeling strategies can deliver satisfactory maize yield estimates,2025,GENETICS,Crossref API; OpenAlex abstract,2026-11-29,verified
+g2f2026,10.1186/s13104-026-07629-5,Genomes to fields 2024 maize genotype by environment prediction competition,2026,BMC Research Notes,Crossref API; OpenAlex abstract,2026-11-29,verified
+montesinos2018,10.1534/g3.118.200728,"Multi-trait, Multi-environment Deep Learning Modeling for Genomic-Enabled Prediction of Plant Traits",2018,G3 Genes|Genomes|Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+technow2015,10.1371/journal.pone.0130855,Integrating Crop Growth Models with Whole Genome Prediction through Approximate Bayesian Computation,2015,PLOS ONE,Crossref API; OpenAlex abstract,2026-11-29,verified
+messina2018,10.1016/j.eja.2018.01.007,Leveraging biological insight and environmental variation to improve phenotypic prediction: Integrating crop growth models (CGM) with whole genome prediction (WGP),2018,European Journal of Agronomy,Crossref API; OpenAlex abstract,2026-11-29,verified
+jarquin2017,10.3835/plantgenome2016.12.0130,Increasing Genomic‐Enabled Prediction Accuracy by Modeling Genotype × Environment Interactions in Kansas Wheat,2017,The Plant Genome,Crossref API; OpenAlex abstract,2026-11-29,verified
+jarquin2020,10.1534/g3.120.401349,Genomic Prediction Enhanced Sparse Testing for Multi-environment Trials,2020,G3 Genes|Genomes|Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+millet2019,10.1038/s41588-019-0414-y,Genomic prediction of maize yield across European environmental conditions,2019,Nature Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+rogers2021,10.1093/g3journal/jkaa050,The importance of dominance and genotype-by-environment interactions on grain yield variation in a large-scale public cooperative maize experiment,2021,G3 Genes|Genomes|Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+westhues2021,10.3389/fpls.2021.699589,Prediction of Maize Phenotypic Traits With Genomic and Environmental Predictors Using Gradient Boosting Frameworks,2021,Frontiers in Plant Science,Crossref API; OpenAlex abstract,2026-11-29,verified
+xavier2018,10.1534/g3.117.300300,Genome-Wide Analysis of Grain Yield Stability and Environmental Interactions in a Multiparental Soybean Population,2018,G3 Genes|Genomes|Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+xavier2016,10.1534/g3.116.032268,Assessing Predictive Properties of Genome-Wide Selection in Soybeans,2016,G3 Genes|Genomes|Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+rye2026,10.1007/s00122-026-05280-z,Tailoring AI and ML models for genotype-by-environment prediction leveraging environmental covariates: A European rye example,2026,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+stack2026,10.1093/g3journal/jkag257,Stacked enviromic–genomic models improve prediction of genotype performance in new environments,2026,"G3: Genes, Genomes, Genetics",Crossref API; OpenAlex abstract,2026-11-29,verified
+envindex2026,10.1007/s44372-026-00730-w,An efficient strategy for genomic prediction in new locations via enviromic indexing,2026,Discover Plants,Crossref API; OpenAlex abstract,2026-11-29,verified
+multimodal2026,10.1093/genetics/iyag204,Structured multimodal deep learning improves genomic prediction in future environments,2026,GENETICS,Crossref API; OpenAlex abstract,2026-11-29,verified
+crossa2017,10.1016/j.tplants.2017.08.011,"Genomic Selection in Plant Breeding: Methods, Models, and Perspectives",2017,Trends in Plant Science,Crossref API; OpenAlex abstract,2026-11-29,verified
+maizegep,10.1093/gpbjnl/qzaf140,"MaizeGEP: A Maize Hybrids Dataset with Genotype, Phenotype, and Envirotype to Develop Genomic Selection Models",2026,"Genomics, Proteomics & Bioinformatics",Crossref API; OpenAlex abstract,2026-11-29,verified
+g2fdata2023,10.1186/s12863-023-01129-2,2018–2019 field seasons of the Maize Genomes to Fields (G2F) G x E project,2023,BMC Genomic Data,Crossref API; OpenAlex abstract,2026-11-29,verified
+bnncotton,10.1007/s00122-025-05127-z,Bayesian neural networks for genomic prediction: uncertainty quantification and SNP interpretation with SHAP and GWAS,2026,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+henderson1975,10.2307/2529430,Best Linear Unbiased Estimation and Prediction under a Selection Model,1975,Biometrics,Crossref API; OpenAlex abstract,2026-11-29,verified
+daetwyler2008,10.1371/journal.pone.0003395,Accuracy of Predicting the Genetic Risk of Disease Using a Genome-Wide Approach,2008,PLoS ONE,Crossref API; OpenAlex abstract,2026-11-29,verified
+rincent2012,10.1534/genetics.112.141473,Maximizing the Reliability of Genomic Selection by Optimizing the Calibration Set of Reference Individuals: Comparison of Methods in Two Diverse Groups of Maize Inbreds (Zea maysL.),2012,Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+bglr2014,10.1534/genetics.114.164442,Genome-Wide Regression and Prediction with the BGLR Statistical Package,2014,Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+meuwissen2001,10.1093/genetics/157.4.1819,Prediction of Total Genetic Value Using Genome-Wide Dense Marker Maps,2001,Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+vanraden2008,10.3168/jds.2007-0980,Efficient Methods to Compute Genomic Predictions,2008,Journal of Dairy Science,Crossref API; OpenAlex abstract,2026-11-29,verified
+pgs2024,10.1038/s41588-024-01792-w,Calibrated prediction intervals for polygenic scores across diverse contexts,2024,Nature Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+pgs2025,10.1038/s41588-025-02360-6,Statistical construction of calibrated prediction intervals for polygenic score-based phenotype prediction,2025,Nature Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+ding2023,10.1038/s41586-023-06079-4,Polygenic scoring accuracy varies across the genetic ancestry continuum,2023,Nature,Crossref API; OpenAlex abstract,2026-11-29,verified
+pgsconf2026,10.64898/2026.05.28.26354326,Locally adaptive conformal prediction intervals for polygenic score-based phenotype prediction via residual normalization and data-driven stratification,2026,openRxiv,Crossref API; OpenAlex abstract,2026-11-29,verified
+vovk2005,10.1007/b106715,Algorithmic Learning in a Random World,2005,Springer-Verlag,Crossref API; OpenAlex abstract,2026-11-29,verified
+vovk2013,10.1007/s10994-013-5355-6,Conditional validity of inductive conformal predictors,2013,Machine Learning,Crossref API; OpenAlex abstract,2026-11-29,verified
+vovk2012,arXiv:1209.2673,Conditional validity of inductive conformal predictors,2012,arXiv,arXiv API,2026-11-29,verified
+lei2018,10.1080/01621459.2017.1307116,Distribution-Free Predictive Inference for Regression,2018,Journal of the American Statistical Association,Crossref API; OpenAlex abstract,2026-11-29,verified
+romano2019,arXiv:1905.03222,Conformalized Quantile Regression,2019,arXiv,arXiv API,2026-11-29,verified
+barber2021,10.1214/20-AOS1965,Predictive inference with the jackknife+,2021,The Annals of Statistics,Crossref API; OpenAlex abstract,2026-11-29,verified
+tibshirani2019,arXiv:1904.06019,Conformal Prediction Under Covariate Shift,2019,arXiv,arXiv API,2026-11-29,verified
+dunn2023,10.1080/01621459.2022.2060112,Distribution-Free Prediction Sets for Two-Layer Hierarchical Models,2023,Journal of the American Statistical Association,Crossref API; OpenAlex abstract,2026-11-29,verified
+lee2023,arXiv:2306.06342,Distribution-free inference with hierarchical data,2023,arXiv,arXiv API,2026-11-29,verified
+park2020,arXiv:2001.00106,PAC Confidence Sets for Deep Neural Networks via Calibrated Prediction,2019,arXiv,arXiv API,2026-11-29,verified
+bian2023,10.1214/23-EJS2145,Training-conditional coverage for distribution-free predictive inference,2023,Electronic Journal of Statistics,Crossref API; OpenAlex abstract,2026-11-29,verified
+guan2023,10.1093/biomet/asac040,Localized conformal prediction: a generalized inference framework for conformal prediction,2023,Biometrika,Crossref API; OpenAlex abstract,2026-11-29,verified
+barber2021limits,10.1093/imaiai/iaaa017,The limits of distribution-free conditional predictive inference,2021,Information and Inference: A Journal of the IMA,Crossref API; OpenAlex abstract,2026-11-29,verified
+romano2020equal,10.1162/99608f92.03f00592,With Malice Toward None: Assessing Uncertainty via Equalized Coverage,2020,Harvard Data Science Review,Crossref API; OpenAlex abstract,2026-11-29,verified
+gibbs2025,10.1093/jrsssb/qkaf008,Conformal prediction with conditional guarantees,2025,Journal of the Royal Statistical Society Series B: Statistical Methodology,Crossref API; OpenAlex abstract,2026-11-29,verified
+barber2023beyond,10.1214/23-AOS2276,Conformal prediction beyond exchangeability,2023,The Annals of Statistics,Crossref API; OpenAlex abstract,2026-11-29,verified
+gibbs2021aci,arXiv:2106.00170,Adaptive Conformal Inference Under Distribution Shift,2021,arXiv,arXiv API,2026-11-29,verified
+mao2024,10.1080/01621459.2022.2147531,Valid Model-Free Spatial Prediction,2024,Journal of the American Statistical Association,Crossref API; OpenAlex abstract,2026-11-29,verified
+angelopoulos2023,10.1561/2200000101,Conformal Prediction: A Gentle Introduction,2023,Foundations and Trends® in Machine Learning,Crossref API; OpenAlex abstract,2026-11-29,verified
+ding2023ccp,arXiv:2306.09335,Class-Conditional Conformal Prediction with Many Classes,2023,arXiv,arXiv API,2026-11-29,verified
+papadopoulos2002,10.1007/3-540-36755-1_29,Inductive Confidence Machines for Regression,2002,Lecture Notes in Computer Science,Crossref API; OpenAlex abstract,2026-11-29,verified
+lei2014,10.1111/rssb.12021,Distribution-free Prediction Bands for Non-parametric Regression,2014,Journal of the Royal Statistical Society Series B: Statistical Methodology,Crossref API; OpenAlex abstract,2026-11-29,verified
+cropcp2025,10.1016/j.compag.2025.110559,Enhancing decision support in crop production: Analyzing conformal prediction for uncertainty quantification,2025,Computers and Electronics in Agriculture,Crossref API; OpenAlex abstract,2026-11-29,verified
+nitro2026,10.3389/fpls.2026.1821003,Smart sensing-enabled risk-aware nitrogen prescriptions via conformal profit bounds for precision agriculture,2026,Frontiers in Plant Science,Crossref API; OpenAlex abstract,2026-11-29,verified
+mrcnet2026,10.3389/fpls.2026.1895287,MRC-Net: a reliable plant disease classification framework with multi-frequency state-space enhancement and conformal prediction,2026,Frontiers in Plant Science,Crossref API; OpenAlex abstract,2026-11-29,verified
+scconf2025,10.1093/bioinformatics/btaf521,Conformal inference for reliable single cell RNA-seq annotation,2025,Bioinformatics,Crossref API; OpenAlex abstract,2026-11-29,verified
+breedreliabr,10.32614/cran.package.breedreliabr,BreedReliabR: Decision Reliability for Genotype Advancement under Prediction and Target Environment Uncertainty,2026,CRAN: Contributed Packages,Crossref API; OpenAlex abstract,2026-11-29,verified
+probstab,10.1371/journal.pone.0352098,"ProbStab: A probabilistic ML-assisted pipeline for genotype performance, stability, and risk evaluation in multi-environment trials",2026,PLOS One,Crossref API; OpenAlex abstract,2026-11-29,verified
+rrrr2026,10.1093/g3journal/jkag272,Reduced-rank random regression for improved yield prediction across the Australian wheatbelt,2026,"G3: Genes, Genomes, Genetics",Crossref API; OpenAlex abstract,2026-11-29,verified
+zoned2021,10.1007/s00122-021-03786-2,Projecting results of zoned multi-environment trials to new locations using environmental covariates with random coefficient models: accuracy and precision,2021,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+multienvpi,arXiv:2403.16336,Predictive Inference in Multi-environment Scenarios,2024,arXiv,arXiv API,2026-11-29,verified
+genhier2026,arXiv:2608.15500,Generalized Hierarchical Conformal Prediction,2026,arXiv,arXiv API,2026-11-29,verified
+groupweighted,arXiv:2401.17452,Group-Weighted Conformal Prediction,2024,arXiv,arXiv API,2026-11-29,verified
+multisource,arXiv:2405.09331,Multi-Source Conformal Inference Under Distribution Shift,2024,arXiv,arXiv API,2026-11-29,verified
+cropweed,arXiv:2308.15094,Group-Conditional Conformal Prediction via Quantile Regression Calibration for Crop and Weed Classification,2023,arXiv,arXiv API,2026-11-29,verified
+multiomicsrev,10.1186/s12859-026-06438-8,Machine learning for multi-omics data integration in crop improvement: a systematic review,2026,BMC Bioinformatics,Crossref API; OpenAlex abstract,2026-11-29,verified
+mulpheg2p,10.1111/nph.71461,Mul‐ PheG2P : decoupled learning and prediction–space fusion enables robust and interpretable multi‐phenotype genomic prediction,2026,New Phytologist,Crossref API; OpenAlex abstract,2026-11-29,verified
+uagdl,10.1038/s44387-025-00053-3,Uncertainty-aware genomic deep learning with knowledge distillation,2026,npj Artificial Intelligence,Crossref API; OpenAlex abstract,2026-11-29,verified
+potato,10.21203/rs.3.rs-11734497/v1,Physics-Guided Hybrid Machine Learning for In-Season Potato Tuber Yield Forecasting Under Heat and Drought Stress with Conformal Uncertainty Quantification,2026,Springer Science and Business Media LLC,Crossref API; OpenAlex abstract,2026-11-29,verified
+rnwheat2026,10.1002/tpg2.70332,Reaction norm modeling of high‐dimensional genomic and environmental data improves prediction accuracy in winter wheat,2026,The Plant Genome,Crossref API; OpenAlex abstract,2026-11-29,verified
+statsqg2026,10.3389/fpls.2026.1870471,Statistics and data science unlock the predictive power of quantitative genetics,2026,Frontiers in Plant Science,Crossref API; OpenAlex abstract,2026-11-29,verified
+sugarcane2026,10.1016/j.xplc.2026.101822,Leveraging AI and integrated genomic–enviromic prediction for intelligent sugarcane breeding,2026,Plant Communications,Crossref API; OpenAlex abstract,2026-11-29,verified
+hierselect,arXiv:2501.02514,Selection from Hierarchical Data with Conformal e-values,2025,arXiv,arXiv API,2026-11-29,verified
+geofm2026,10.3389/fpls.2026.1883297,A multimodal geospatial foundation model anticipates crop stress and yield failure across climates and species,2026,Frontiers in Plant Science,Crossref API; OpenAlex abstract,2026-11-29,verified
+bartgxe,10.1214/22-aoas1698,Bayesian additive regression trees for genotype by environment interaction models,2023,The Annals of Applied Statistics,Crossref API; OpenAlex abstract,2026-11-29,verified
+metrel2021,10.1007/s00122-021-03972-2,Assessment of genomic prediction reliability and optimization of experimental designs in multi-environment trials,2022,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+pevmc2026,10.1007/s00122-026-05336-0,Approximating prediction error variances and reliabilities in a multiple-trait genomic prediction model using Monte Carlo sampling,2026,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+hcplos2026,10.1038/s41598-026-37450-w,A hierarchical conformal framework for uncertainty-aware length of stay prediction in multi-hospital settings,2026,Scientific Reports,Crossref API; OpenAlex abstract,2026-11-29,verified
+protcover,10.64898/2026.11.13.766406,ProtCOVER: Family-Aware Conformal Prediction for Variant Effect Predictors on Unseen Protein Families,2026,openRxiv,Crossref API; OpenAlex abstract,2026-11-29,verified
+groupedval2026,10.3390/math14214055,Grouped Validation and Conformal Calibration for Clustered Cross-National Data with an Application to Harmonized Learning Outcomes,2026,Mathematics,Crossref API; OpenAlex abstract,2026-11-29,verified
+bean2025,10.1038/s41598-025-21882-x,Enhancing enviromics based predictions in common bean multi-environment trials,2025,Scientific Reports,Crossref API; OpenAlex abstract,2026-11-29,verified
+ccp2023nips,10.52202/075280-2817,Class-Conditional Conformal Prediction with Many Classes,2023,Advances in Neural Information Processing Systems 36,Crossref API; OpenAlex abstract,2026-11-29,verified
+gmedcp,10.1101/2024.09.09.24312995,Reliable machine learning models in genomic medicine using conformal prediction,2024,openRxiv,Crossref API; OpenAlex abstract,2026-11-29,verified
+fbinfcp,10.3389/fbinf.2025.1507448,Reliable machine learning models in genomic medicine using conformal prediction,2025,Frontiers in Bioinformatics,Crossref API; OpenAlex abstract,2026-11-29,verified
+prsadapt,10.1101/2025.10.13.682102,Individualized Uncertainty Quantification in Polygenic Risk Scores Using Conformalized Quantile Regression,2025,openRxiv,Crossref API; OpenAlex abstract,2026-11-29,verified
+weedcp,arXiv:2501.07185,Uncertainty Guarantees on Automated Precision Weeding using Conformal Prediction,2025,arXiv,arXiv API,2026-11-29,verified
+mondriancomb,10.1007/s10994-018-5754-9,Combination of inductive mondrian conformal predictors,2019,Machine Learning,Crossref API; OpenAlex abstract,2026-11-29,verified
+heslot2017hist,10.1101/213231,Modelling G×E with historical weather information improves genomic prediction in new environments,2017,openRxiv,Crossref API; OpenAlex abstract,2026-11-29,verified
+appleme,10.1093/hr/uhae319,Integrative multi-environmental genomic prediction in apple,2025,Horticulture Research,Crossref API; OpenAlex abstract,2026-11-29,verified
+kandinsky,arXiv:2502.17264,Kandinsky Conformal Prediction: Beyond Class- and Covariate-Conditional Coverage,2025,arXiv,arXiv API,2026-11-29,verified
+spatialgam,10.29220/csam.2026.33.4.463,Conformal prediction for spatial data with GAM-trend adjustment,2026,Communications for Statistical Applications and Methods,Crossref API; OpenAlex abstract,2026-11-29,verified
+maizeml2024,10.1007/s00122-024-04687-w,Using machine learning to combine genetic and environmental data for maize grain yield predictions across multi-environment trials,2024,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
+pacshift,arXiv:2106.09848,PAC Prediction Sets Under Covariate Shift,2021,arXiv,arXiv API,2026-11-29,verified
+wcpshift2026,arXiv:2611.20052,"Weighted conformal prediction under covariate shift: process limits, estimated weights and efficiency",2026,arXiv,arXiv API,2026-11-29,verified
+lee2023_journal,10.1145/3786352,Distribution-free inference with hierarchical data,2026,ACM Journal of Data Science,"Crossref API (authors Lee, Barber, Willett)",2026-11-29,verified
+qrf2006,https://jmlr.org/papers/v7/meinshausen06a.html,Quantile Regression Forests,2006,Journal of Machine Learning Research 7(35):983-999,jmlr.org abstract page,2026-11-29,verified (no DOI)
