@@ -1,0 +1,2 @@
+timestamp_utc,commit,method_version,experiment,reason
+2026-11-30T08:41:32.730597+00:00,9faa2b0,0.1.0,release_g2f_forward,"prereg-v1_release_run_frozen_code"

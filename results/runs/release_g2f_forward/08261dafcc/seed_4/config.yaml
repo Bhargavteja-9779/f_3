@@ -1,0 +1,11 @@
+alpha: 0.1
+config_hash: 08261dafcc
+dataset: g2f
+delta: 0.1
+design: forward
+experiment: release_g2f_forward
+learner: main_ridge
+quick: false
+seed: 4
+target: absolute
+version: 0.1.0
