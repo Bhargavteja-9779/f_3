@@ -30,5 +30,8 @@
 - Tag pushes refused by proxy (403): tags local, recorded in STATE/tags.md.
 - J.2b done (OpenReview reviews not retrievable: bot challenge). Subagent created a personal cloud environment 'f_3' allowing review hosts (user-approved).
 - G2F yield unit unverified (range consistent with bu/acre); SoyNAM coordinates assumed.
+## Time estimate (session 4, measured)
+- SoyNAM release fold ~6.5 min with 4 concurrent jobs (LightGBM quantile baselines dominate). release_soynam_loeo = 3 units x 5 seeds x 18 folds = 270 folds (~29 h serial); release_soynam_loeo_reveal = 90 folds (~10 h); release_soynam_loeo_lmmbase = 90 folds (time TBD); sens_soynam/cv00_soynam secondary. When a core frees, split release_soynam_loeo by unit: `python3 run_all.py --mode full --experiment release_soynam_loeo --learner main_ridge --target absolute --release --reason prereg-v1_release_run_frozen_code` (units are independent; DONE/fold checkpoints prevent double work only within a unit, so never run the same unit twice).
+- Memory: cgroup OOM-killed sens_soynam (6.4 GB) when run alongside 3 release jobs + aggregate; avoid running aggregate.py while sens_soynam is active.
 ## HUMAN BLOCKERS
 - None.
