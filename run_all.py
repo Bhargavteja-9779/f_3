@@ -19,6 +19,7 @@ from gxecp.data import g2f, soynam
 from gxecp.features import GenotypePCs
 from gxecp.pipeline import run_split
 from gxecp.pipeline_reveal import run_split_reveal
+from gxecp.pipeline_lmmbase import run_split_lmmbase
 from gxecp.utils import ROOT, SPLITS, config_hash, env_info, seed_everything
 
 RUNS = ROOT / "results" / "runs"
@@ -45,6 +46,13 @@ EXPERIMENTS = {
                                        units=[("rn_ridge", "absolute")], release=True, reveal=True),
     "release_soynam_loeo_reveal": dict(dataset="soynam", design="loeo", seeds=list(range(5)),
                                        units=[("rn_ridge", "absolute")], release=True, reveal=True),
+    # Amendment 2: environment-level calibration around the LMM point predictor (same centre as LMM-SEP)
+    "dev_g2f_lmmbase": dict(dataset="g2f", design="dev_folds", seeds=list(range(5)), units=[("lmm", "absolute")],
+                            release=False, lmmbase=True),
+    "release_g2f_forward_lmmbase": dict(dataset="g2f", design="forward", seeds=list(range(10)),
+                                        units=[("lmm", "absolute")], release=True, lmmbase=True),
+    "release_soynam_loeo_lmmbase": dict(dataset="soynam", design="loeo", seeds=list(range(5)),
+                                        units=[("lmm", "absolute")], release=True, lmmbase=True),
 }
 
 
@@ -110,7 +118,10 @@ def run_unit(exp, cfg, d, sp, envs, env_group, gpc, learner, target, seed, quick
     t0 = time.time()
     for k, (train, test) in enumerate(splits_for(cfg["design"], sp, envs, seed, quick)):
         t = time.time()
-        if cfg.get("reveal"):
+        if cfg.get("lmmbase"):
+            o = run_split_lmmbase(d, gpc, np.array(train), np.array(test), seed, alpha=ALPHA, delta=DELTA,
+                                  env_group=env_group)
+        elif cfg.get("reveal"):
             o = run_split_reveal(d, gpc, np.array(train), np.array(test), learner, seed, alpha=ALPHA, delta=DELTA,
                                  target=target, env_group=env_group)
         else:
@@ -124,7 +135,7 @@ def run_unit(exp, cfg, d, sp, envs, env_group, gpc, learner, target, seed, quick
               open(out_dir / "metrics.json", "w"), default=float)
     if preds:
         pd.concat(preds).to_csv(out_dir / "predictions.csv.gz", index=False, float_format="%.4f")
-    else:  # reveal runs store per-environment metrics only
+    else:  # reveal / lmmbase runs store per-environment metrics only
         pd.DataFrame({"note": ["per-environment metrics in metrics.json"]}).to_csv(out_dir / "predictions.csv.gz", index=False)
     json.dump(env_info(), open(out_dir / "env.json", "w"))
     (out_dir / "DONE").write_text(datetime.datetime.now(datetime.UTC).isoformat())

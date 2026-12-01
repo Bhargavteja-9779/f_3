@@ -138,6 +138,29 @@ environments) and CHK-E-TOL-CV vs CHK-LMM (env_guarantee_rate and interval score
 Failure: CHK-E-TOL-CV Clopper-Pearson upper limit of env_guarantee_rate < 0.90, or no interval-score reduction versus
 E-TOL-CV.
 
+## Amendment 2 (2026-12-01, registered before any SoyNAM result exists; E.6.5 / self-review)
+Status of data access: G2F 2017 locked-test results of E2 and E10 have been seen; no SoyNAM metric has been computed
+or viewed (release_soynam_loeo runs were started minutes before this amendment, none had finished, and no SoyNAM
+coverage/width value was displayed).
+Motivation: in E2 the REML mixed model was the more accurate point predictor on G2F 2017 (results/point_accuracy.csv:
+LMM RMSE lower than every ridge learner), so interval-score comparisons between LMM-SEP and E-* methods confound
+calibration with point accuracy. Because G2F 2017 informed this amendment, its G2F results are labelled post hoc;
+SoyNAM is the confirmatory test.
+Added RQ7: with the centre fixed at the same LMM prediction, does environment-level calibration of the width
+(conformal) give better per-environment validity and/or interval score than the model-based SEP?
+Methods (src/gxecp/pipeline_lmmbase.py): LMM-SEP (reference), LMM-E-CVplus, LMM-E-TOL-CV, LMM-E-TOL (split, exact
+guarantee), LMM-R-CVplus (row-level control). LMM specification, folds (5 environment-grouped), calibration share
+(30% of environment groups) and row folds (5) as in section 5.
+Experiments: E12 `dev_g2f_lmmbase` (seeds 0-4; development), E13 `release_g2f_forward_lmmbase` (seeds 0-9; post hoc),
+E14 `release_soynam_loeo_lmmbase` (seeds 0-4; confirmatory). alpha = delta = 0.10, absolute yield.
+Analysis as in section 7. Primary comparisons (Holm within the family, Wilcoxon over test environments, E14):
+LMM-E-TOL-CV vs LMM-SEP on per-environment coverage and on interval score; LMM-E-CVplus vs LMM-SEP on interval score.
+Failure: on E14, LMM-E-TOL-CV env_guarantee_rate Clopper-Pearson upper limit < 0.90, or LMM-SEP valid by the RQ1 rule
+with env_guarantee_rate CI overlapping that of LMM-E-TOL-CV and a better interval score (then the model-based SEP is
+adequate and the conformal layer adds nothing when the LMM is the predictor).
+
 ## Deviations
 - 2026-11-30: learner-independent baselines (LMM-SEP, QGBM, R-CQR, E-CQR) are cached within a process across base
   learners (identical numerical results; compute only).
+- 2026-12-01: release access log rows from 2026-12-01T21:25 (commit eb31e20) are failed attempts that stopped before
+  loading data (processed arrays were missing in the fresh container); no data were read.
