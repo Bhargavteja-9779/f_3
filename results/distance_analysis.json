@@ -1,0 +1,1210 @@
+{
+ "dev_g2f": {
+  "lgbm": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 65,
+     "spearman_rho": -0.1973382285923267,
+     "p": 0.11510435732880892,
+     "coverage_far_third": 0.7175522026765897,
+     "coverage_near_two_thirds": 0.7692408085594657
+    },
+    "E-CQR": {
+     "n_env": 65,
+     "spearman_rho": -0.26305071841476013,
+     "p": 0.03425370430877554,
+     "coverage_far_third": 0.9452189773378645,
+     "coverage_near_two_thirds": 0.9411133102337705
+    },
+    "E-CVplus": {
+     "n_env": 65,
+     "spearman_rho": -0.2886661325025317,
+     "p": 0.019699314841071687,
+     "coverage_far_third": 0.9135944237267666,
+     "coverage_near_two_thirds": 0.9317070249150399
+    },
+    "E-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.3465659082405043,
+     "p": 0.0046824148033714945,
+     "coverage_far_third": 0.9269306715501308,
+     "coverage_near_two_thirds": 0.9451832005678763
+    },
+    "E-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.27927116311621397,
+     "p": 0.024265584468080362,
+     "coverage_far_third": 0.9781489347629161,
+     "coverage_near_two_thirds": 0.9739497463295541
+    },
+    "E-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.29372712756092256,
+     "p": 0.01755857103438288,
+     "coverage_far_third": 0.9452601894753976,
+     "coverage_near_two_thirds": 0.9552699766151255
+    },
+    "EN-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.28977988480108896,
+     "p": 0.019210037455217092,
+     "coverage_far_third": 0.9244944104612394,
+     "coverage_near_two_thirds": 0.9485459446900893
+    },
+    "EN-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.301040006588819,
+     "p": 0.014818414125041071,
+     "coverage_far_third": 0.9611219103180946,
+     "coverage_near_two_thirds": 0.9764780663848015
+    },
+    "EN-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.29151938236949043,
+     "p": 0.018466613704483964,
+     "coverage_far_third": 0.9537932150373923,
+     "coverage_near_two_thirds": 0.9660858650742429
+    },
+    "EW-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.3465659082405043,
+     "p": 0.0046824148033714945,
+     "coverage_far_third": 0.927119996291885,
+     "coverage_near_two_thirds": 0.9453712875669875
+    },
+    "EW-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.27927116311621397,
+     "p": 0.024265584468080362,
+     "coverage_far_third": 0.9781489347629161,
+     "coverage_near_two_thirds": 0.9739497463295541
+    },
+    "EW-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.245776629949398,
+     "p": 0.048444178367647125,
+     "coverage_far_third": 0.9553972003797765,
+     "coverage_near_two_thirds": 0.9611081757891422
+    },
+    "EWN-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.2843194022062504,
+     "p": 0.021711748501193978,
+     "coverage_far_third": 0.9266048871094271,
+     "coverage_near_two_thirds": 0.9486973841712142
+    },
+    "EWN-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.301040006588819,
+     "p": 0.014818414125041071,
+     "coverage_far_third": 0.9611219103180946,
+     "coverage_near_two_thirds": 0.9764780663848015
+    },
+    "EWN-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.2361449042742234,
+     "p": 0.05825164971200667,
+     "coverage_far_third": 0.9627219079633942,
+     "coverage_near_two_thirds": 0.9680302277445156
+    },
+    "LMM-SEP": {
+     "n_env": 65,
+     "spearman_rho": -0.26011816745943683,
+     "p": 0.03638326498898225,
+     "coverage_far_third": 0.8260116132107096,
+     "coverage_near_two_thirds": 0.8883858531631709
+    },
+    "Param2L": {
+     "n_env": 65,
+     "spearman_rho": -0.26084201025368764,
+     "p": 0.03584765078106513,
+     "coverage_far_third": 0.8636414281997379,
+     "coverage_near_two_thirds": 0.9023847684311391
+    },
+    "QGBM": {
+     "n_env": 65,
+     "spearman_rho": -0.08485762365714337,
+     "p": 0.5015307280530952,
+     "coverage_far_third": 0.6718508466007322,
+     "coverage_near_two_thirds": 0.6539604090928411
+    },
+    "R-CQR": {
+     "n_env": 65,
+     "spearman_rho": -0.05445923207664209,
+     "p": 0.6665664691761132,
+     "coverage_far_third": 0.7575620611078235,
+     "coverage_near_two_thirds": 0.7310859060789248
+    },
+    "R-CVplus": {
+     "n_env": 65,
+     "spearman_rho": -0.18142879000813913,
+     "p": 0.14807115516681027,
+     "coverage_far_third": 0.6487484536629894,
+     "coverage_near_two_thirds": 0.6796932440124274
+    },
+    "R-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.20149261886972747,
+     "p": 0.10750255074410792,
+     "coverage_far_third": 0.6308243349993302,
+     "coverage_near_two_thirds": 0.664699915679729
+    }
+   }
+  },
+  "main_ridge": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 65,
+     "spearman_rho": -0.3794049193272601,
+     "p": 0.0018273692031346477,
+     "coverage_far_third": 0.41804110953846146,
+     "coverage_near_two_thirds": 0.5858531579411228
+    },
+    "E-CQR": {
+     "n_env": 65,
+     "spearman_rho": -0.26305071841476013,
+     "p": 0.03425370430877554,
+     "coverage_far_third": 0.9452189773378645,
+     "coverage_near_two_thirds": 0.9411133102337705
+    },
+    "E-CVplus": {
+     "n_env": 65,
+     "spearman_rho": -0.15175565671163407,
+     "p": 0.22752558281219393,
+     "coverage_far_third": 0.9301055015632216,
+     "coverage_near_two_thirds": 0.9287809494663699
+    },
+    "E-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.26009977376039906,
+     "p": 0.036396961816358944,
+     "coverage_far_third": 0.9267511988073881,
+     "coverage_near_two_thirds": 0.9492623295533448
+    },
+    "E-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.2028939723440089,
+     "p": 0.10502778768025317,
+     "coverage_far_third": 0.9642620885786232,
+     "coverage_near_two_thirds": 0.9703166899896131
+    },
+    "E-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.13812355361941167,
+     "p": 0.2725321931153339,
+     "coverage_far_third": 0.9604708534321541,
+     "coverage_near_two_thirds": 0.9712241026057868
+    },
+    "EN-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.2615599950556875,
+     "p": 0.03532287021903386,
+     "coverage_far_third": 0.9212631768137755,
+     "coverage_near_two_thirds": 0.9511748930113207
+    },
+    "EN-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.20514677768901202,
+     "p": 0.10114215865803879,
+     "coverage_far_third": 0.9554576792400813,
+     "coverage_near_two_thirds": 0.9703941334564707
+    },
+    "EN-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.23490663126599673,
+     "p": 0.05962175812921431,
+     "coverage_far_third": 0.9580930738370356,
+     "coverage_near_two_thirds": 0.9791901737387126
+    },
+    "EW-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.2549297622546756,
+     "p": 0.040420491457617405,
+     "coverage_far_third": 0.9273690536048096,
+     "coverage_near_two_thirds": 0.9495564450386004
+    },
+    "EW-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.2028939723440089,
+     "p": 0.10502778768025317,
+     "coverage_far_third": 0.9642620885786232,
+     "coverage_near_two_thirds": 0.9703166899896131
+    },
+    "EW-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.15150792725027407,
+     "p": 0.22829427884973635,
+     "coverage_far_third": 0.9684633646336743,
+     "coverage_near_two_thirds": 0.9775866008241166
+    },
+    "EWN-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.2609223120076325,
+     "p": 0.035788637235742944,
+     "coverage_far_third": 0.9216794826720901,
+     "coverage_near_two_thirds": 0.9512435267705511
+    },
+    "EWN-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.20514677768901202,
+     "p": 0.10114215865803879,
+     "coverage_far_third": 0.9554576792400813,
+     "coverage_near_two_thirds": 0.9703941334564707
+    },
+    "EWN-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.21595514604031246,
+     "p": 0.08403214793763979,
+     "coverage_far_third": 0.9650838894195768,
+     "coverage_near_two_thirds": 0.9823766927411054
+    },
+    "LMM-SEP": {
+     "n_env": 65,
+     "spearman_rho": -0.26011816745943683,
+     "p": 0.03638326498898225,
+     "coverage_far_third": 0.8260116132107096,
+     "coverage_near_two_thirds": 0.8883858531631709
+    },
+    "Param2L": {
+     "n_env": 65,
+     "spearman_rho": -0.1784894739703422,
+     "p": 0.15486425521602187,
+     "coverage_far_third": 0.8968060765641948,
+     "coverage_near_two_thirds": 0.9040694625988368
+    },
+    "QGBM": {
+     "n_env": 65,
+     "spearman_rho": -0.08485762365714337,
+     "p": 0.5015307280530952,
+     "coverage_far_third": 0.6718508466007322,
+     "coverage_near_two_thirds": 0.6539604090928411
+    },
+    "R-CQR": {
+     "n_env": 65,
+     "spearman_rho": -0.05445923207664209,
+     "p": 0.6665664691761132,
+     "coverage_far_third": 0.7575620611078235,
+     "coverage_near_two_thirds": 0.7310859060789248
+    },
+    "R-CVplus": {
+     "n_env": 65,
+     "spearman_rho": -0.10179640718562874,
+     "p": 0.4197335385290662,
+     "coverage_far_third": 0.7947127202613138,
+     "coverage_near_two_thirds": 0.8029687475093086
+    },
+    "R-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.11969360884484785,
+     "p": 0.3422664649834517,
+     "coverage_far_third": 0.7985938717320672,
+     "coverage_near_two_thirds": 0.808219584781589
+    }
+   }
+  },
+  "rn_ridge": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 65,
+     "spearman_rho": -0.1973382285923267,
+     "p": 0.11510435732880892,
+     "coverage_far_third": 0.7175522026765897,
+     "coverage_near_two_thirds": 0.7692408085594657
+    },
+    "E-CQR": {
+     "n_env": 65,
+     "spearman_rho": -0.26305071841476013,
+     "p": 0.03425370430877554,
+     "coverage_far_third": 0.9452189773378645,
+     "coverage_near_two_thirds": 0.9411133102337705
+    },
+    "E-CVplus": {
+     "n_env": 65,
+     "spearman_rho": -0.12394426193808582,
+     "p": 0.32527233676253997,
+     "coverage_far_third": 0.925370223564022,
+     "coverage_near_two_thirds": 0.9263400432195734
+    },
+    "E-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.262590657045908,
+     "p": 0.034580748058575604,
+     "coverage_far_third": 0.9320258439082746,
+     "coverage_near_two_thirds": 0.9509387906033612
+    },
+    "E-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.17779431866832318,
+     "p": 0.15650408909918662,
+     "coverage_far_third": 0.9624248255074164,
+     "coverage_near_two_thirds": 0.9675914423648311
+    },
+    "E-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.12435473651578678,
+     "p": 0.3236601256359745,
+     "coverage_far_third": 0.9621967612195423,
+     "coverage_near_two_thirds": 0.9754937587085244
+    },
+    "EN-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.261598185434386,
+     "p": 0.03529513674519353,
+     "coverage_far_third": 0.9250692361604169,
+     "coverage_near_two_thirds": 0.9521240481133738
+    },
+    "EN-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.273399300275483,
+     "p": 0.027551371235775814,
+     "coverage_far_third": 0.9540042240252654,
+     "coverage_near_two_thirds": 0.9704993530933161
+    },
+    "EN-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.19895641653049648,
+     "p": 0.11209574117000916,
+     "coverage_far_third": 0.962958123039381,
+     "coverage_near_two_thirds": 0.9800312541779075
+    },
+    "EW-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.2562716305394557,
+     "p": 0.03934239533408528,
+     "coverage_far_third": 0.9322372815933965,
+     "coverage_near_two_thirds": 0.9509928738916252
+    },
+    "EW-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.17779431866832318,
+     "p": 0.15650408909918662,
+     "coverage_far_third": 0.9624248255074164,
+     "coverage_near_two_thirds": 0.9675914423648311
+    },
+    "EW-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.15143928899588116,
+     "p": 0.2285075800091058,
+     "coverage_far_third": 0.9690674103992791,
+     "coverage_near_two_thirds": 0.9790580754361954
+    },
+    "EWN-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.2603168131547994,
+     "p": 0.03623561685122615,
+     "coverage_far_third": 0.9250692361604169,
+     "coverage_near_two_thirds": 0.9522901610701845
+    },
+    "EWN-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.273399300275483,
+     "p": 0.027551371235775814,
+     "coverage_far_third": 0.9540042240252654,
+     "coverage_near_two_thirds": 0.9704993530933161
+    },
+    "EWN-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.15298112874194572,
+     "p": 0.22374947171829293,
+     "coverage_far_third": 0.9690357417452972,
+     "coverage_near_two_thirds": 0.9833125595102884
+    },
+    "LMM-SEP": {
+     "n_env": 65,
+     "spearman_rho": -0.26011816745943683,
+     "p": 0.03638326498898225,
+     "coverage_far_third": 0.8260116132107096,
+     "coverage_near_two_thirds": 0.8883858531631709
+    },
+    "Param2L": {
+     "n_env": 65,
+     "spearman_rho": -0.1801209084973849,
+     "p": 0.15106585757305116,
+     "coverage_far_third": 0.8893113139850961,
+     "coverage_near_two_thirds": 0.9044812698794465
+    },
+    "QGBM": {
+     "n_env": 65,
+     "spearman_rho": -0.08485762365714337,
+     "p": 0.5015307280530952,
+     "coverage_far_third": 0.6718508466007322,
+     "coverage_near_two_thirds": 0.6539604090928411
+    },
+    "R-CQR": {
+     "n_env": 65,
+     "spearman_rho": -0.05445923207664209,
+     "p": 0.6665664691761132,
+     "coverage_far_third": 0.7575620611078235,
+     "coverage_near_two_thirds": 0.7310859060789248
+    },
+    "R-CVplus": {
+     "n_env": 65,
+     "spearman_rho": -0.08826678906804071,
+     "p": 0.48443443876451087,
+     "coverage_far_third": 0.7665074743105985,
+     "coverage_near_two_thirds": 0.7743875439484948
+    },
+    "R-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.10325950370493084,
+     "p": 0.41304732002047934,
+     "coverage_far_third": 0.7688879925242701,
+     "coverage_near_two_thirds": 0.7806486735316284
+    }
+   },
+   "centred": {
+    "BayesRidge": {
+     "n_env": 65,
+     "spearman_rho": -0.08885683692761909,
+     "p": 0.4815070953359086,
+     "coverage_far_third": 0.8666232225412432,
+     "coverage_near_two_thirds": 0.8947341098567221
+    },
+    "E-CQR": {
+     "n_env": 65,
+     "spearman_rho": -0.12650202919252257,
+     "p": 0.31530925290876566,
+     "coverage_far_third": 0.9449038332745029,
+     "coverage_near_two_thirds": 0.9677012728957163
+    },
+    "E-CVplus": {
+     "n_env": 65,
+     "spearman_rho": -0.19728560207674134,
+     "p": 0.11520323365487423,
+     "coverage_far_third": 0.9022223784933137,
+     "coverage_near_two_thirds": 0.9324941014911516
+    },
+    "E-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.14995464636376168,
+     "p": 0.23315520405398893,
+     "coverage_far_third": 0.9387093988958172,
+     "coverage_near_two_thirds": 0.9687498737237811
+    },
+    "E-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.11358411491162275,
+     "p": 0.36764349646270233,
+     "coverage_far_third": 0.9575310744708223,
+     "coverage_near_two_thirds": 0.9814915876030372
+    },
+    "E-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.15359211032490988,
+     "p": 0.22188325343310236,
+     "coverage_far_third": 0.9366932352093831,
+     "coverage_near_two_thirds": 0.9684133731924605
+    },
+    "EN-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.11311803594082827,
+     "p": 0.36962526587067496,
+     "coverage_far_third": 0.9421768768885669,
+     "coverage_near_two_thirds": 0.9669557946201605
+    },
+    "EN-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.02097565743114038,
+     "p": 0.8682765280172723,
+     "coverage_far_third": 0.9659484861131024,
+     "coverage_near_two_thirds": 0.9814046237043431
+    },
+    "EN-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.10081786762216019,
+     "p": 0.42423980902076325,
+     "coverage_far_third": 0.9432248306689975,
+     "coverage_near_two_thirds": 0.9708657034246925
+    },
+    "EW-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.13268329913714383,
+     "p": 0.29204873177195273,
+     "coverage_far_third": 0.9392074066399408,
+     "coverage_near_two_thirds": 0.9687498737237811
+    },
+    "EW-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.11358411491162275,
+     "p": 0.36764349646270233,
+     "coverage_far_third": 0.9575310744708223,
+     "coverage_near_two_thirds": 0.9814915876030372
+    },
+    "EW-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.08523169535767545,
+     "p": 0.4996397310403938,
+     "coverage_far_third": 0.9408502545362064,
+     "coverage_near_two_thirds": 0.9684174556012461
+    },
+    "EWN-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.10187839347541444,
+     "p": 0.41935723457579005,
+     "coverage_far_third": 0.9430147964747764,
+     "coverage_near_two_thirds": 0.9672374050381554
+    },
+    "EWN-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.02097565743114038,
+     "p": 0.8682765280172723,
+     "coverage_far_third": 0.9659484861131024,
+     "coverage_near_two_thirds": 0.9814046237043431
+    },
+    "EWN-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.007531319606493509,
+     "p": 0.9525203281610589,
+     "coverage_far_third": 0.9492758922278686,
+     "coverage_near_two_thirds": 0.9715612515488349
+    },
+    "LMM-SEP": {
+     "n_env": 65,
+     "spearman_rho": -0.10719437038332096,
+     "p": 0.39537375232223126,
+     "coverage_far_third": 0.8632233209051333,
+     "coverage_near_two_thirds": 0.8958364347034672
+    },
+    "Param2L": {
+     "n_env": 65,
+     "spearman_rho": -0.1817804342471142,
+     "p": 0.14727358506865248,
+     "coverage_far_third": 0.8858217122662062,
+     "coverage_near_two_thirds": 0.918929284843394
+    },
+    "QGBM": {
+     "n_env": 65,
+     "spearman_rho": 0.03162426788579204,
+     "p": 0.8025267070300208,
+     "coverage_far_third": 0.82000498281778,
+     "coverage_near_two_thirds": 0.8292305310691405
+    },
+    "R-CQR": {
+     "n_env": 65,
+     "spearman_rho": -0.018313537376662865,
+     "p": 0.8848721777968344,
+     "coverage_far_third": 0.8818632859622881,
+     "coverage_near_two_thirds": 0.8942169375950776
+    },
+    "R-CVplus": {
+     "n_env": 65,
+     "spearman_rho": -0.17194619579902556,
+     "p": 0.17081138813190883,
+     "coverage_far_third": 0.8610782876943383,
+     "coverage_near_two_thirds": 0.8922139367552188
+    },
+    "R-SCP": {
+     "n_env": 65,
+     "spearman_rho": -0.1807989859696665,
+     "p": 0.14950766634064336,
+     "coverage_far_third": 0.8612684649532313,
+     "coverage_near_two_thirds": 0.8927286852215673
+    }
+   }
+  }
+ },
+ "release_g2f_forward": {
+  "lgbm": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 19,
+     "spearman_rho": -0.08421052631578947,
+     "p": 0.7317826946411553,
+     "coverage_far_third": 0.5338447629342673,
+     "coverage_near_two_thirds": 0.7331818618911599
+    },
+    "E-CQR": {
+     "n_env": 19,
+     "spearman_rho": -0.0938089831161345,
+     "p": 0.7024702826619494,
+     "coverage_far_third": 0.9376751039781395,
+     "coverage_near_two_thirds": 0.9720895722197601
+    },
+    "E-CVplus": {
+     "n_env": 19,
+     "spearman_rho": -0.17004570287146928,
+     "p": 0.48643697826553134,
+     "coverage_far_third": 0.9338255210712747,
+     "coverage_near_two_thirds": 0.9743052989893979
+    },
+    "E-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.04920921483633426,
+     "p": 0.8414364934032161,
+     "coverage_far_third": 0.9468656467777236,
+     "coverage_near_two_thirds": 0.9770151736104934
+    },
+    "E-TOL": {
+     "n_env": 19,
+     "spearman_rho": 0.0371695970837514,
+     "p": 0.8799199718163496,
+     "coverage_far_third": 0.9723970474768252,
+     "coverage_near_two_thirds": 0.9905344165288009
+    },
+    "E-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": 0.11128297681493146,
+     "p": 0.6501502053726043,
+     "coverage_far_third": 0.9850650971999286,
+     "coverage_near_two_thirds": 0.9916685305912373
+    },
+    "EN-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.07312846289291165,
+     "p": 0.7660713274976249,
+     "coverage_far_third": 0.9364358033619672,
+     "coverage_near_two_thirds": 0.9777980689698812
+    },
+    "EN-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.1895740770125831,
+     "p": 0.43696761824064234,
+     "coverage_far_third": 0.9652080797746929,
+     "coverage_near_two_thirds": 0.9907913507085063
+    },
+    "EN-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": -0.019137676929084076,
+     "p": 0.9380169167350203,
+     "coverage_far_third": 0.9981746031746032,
+     "coverage_near_two_thirds": 0.9985805383259413
+    },
+    "EW-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.0634367388950559,
+     "p": 0.7964057824149775,
+     "coverage_far_third": 0.950479173579243,
+     "coverage_near_two_thirds": 0.979333562343824
+    },
+    "EW-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.20233387065766079,
+     "p": 0.40613088403201825,
+     "coverage_far_third": 0.978485576018098,
+     "coverage_near_two_thirds": 0.9931417403225349
+    },
+    "EW-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": 0.137316333172555,
+     "p": 0.5750839169047967,
+     "coverage_far_third": 0.9884562664016918,
+     "coverage_near_two_thirds": 0.9931146028747992
+    },
+    "EWN-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.08546338434472807,
+     "p": 0.7279354033368354,
+     "coverage_far_third": 0.9377301038536994,
+     "coverage_near_two_thirds": 0.9786019924633819
+    },
+    "EWN-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.39644203268373723,
+     "p": 0.09287800911950835,
+     "coverage_far_third": 0.9803283817128119,
+     "coverage_near_two_thirds": 0.9948363488885584
+    },
+    "EWN-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": 0.16373345817105264,
+     "p": 0.5029928026825978,
+     "coverage_far_third": 0.9970521541950114,
+     "coverage_near_two_thirds": 0.9973685798583438
+    },
+    "LMM-SEP": {
+     "n_env": 19,
+     "spearman_rho": -0.17926213976093197,
+     "p": 0.4627545792562052,
+     "coverage_far_third": 0.7980349002102195,
+     "coverage_near_two_thirds": 0.9296738928382463
+    },
+    "Param2L": {
+     "n_env": 19,
+     "spearman_rho": 0.04738921035407251,
+     "p": 0.8472340600799224,
+     "coverage_far_third": 0.9025435021524,
+     "coverage_near_two_thirds": 0.9339965541186496
+    },
+    "QGBM": {
+     "n_env": 19,
+     "spearman_rho": -0.24912280701754386,
+     "p": 0.3037090865488368,
+     "coverage_far_third": 0.4300004701901518,
+     "coverage_near_two_thirds": 0.6601849088722388
+    },
+    "R-CQR": {
+     "n_env": 19,
+     "spearman_rho": -0.2771929824561403,
+     "p": 0.25058889481209135,
+     "coverage_far_third": 0.5307524552621699,
+     "coverage_near_two_thirds": 0.7577850910095921
+    },
+    "R-CVplus": {
+     "n_env": 19,
+     "spearman_rho": -0.04912280701754386,
+     "p": 0.8417115685641903,
+     "coverage_far_third": 0.48199361652165845,
+     "coverage_near_two_thirds": 0.650950481615304
+    },
+    "R-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.07894736842105264,
+     "p": 0.7480109342989422,
+     "coverage_far_third": 0.47999834772288713,
+     "coverage_near_two_thirds": 0.6418124828062594
+    }
+   }
+  },
+  "main_ridge": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 19,
+     "spearman_rho": -0.5511189648584729,
+     "p": 0.014456542544782444,
+     "coverage_far_third": 0.1439433937301741,
+     "coverage_near_two_thirds": 0.598495718111399
+    },
+    "E-CQR": {
+     "n_env": 19,
+     "spearman_rho": -0.0938089831161345,
+     "p": 0.7024702826619494,
+     "coverage_far_third": 0.9376751039781395,
+     "coverage_near_two_thirds": 0.9720895722197601
+    },
+    "E-CVplus": {
+     "n_env": 19,
+     "spearman_rho": -0.18804949955313452,
+     "p": 0.4407319783653849,
+     "coverage_far_third": 0.694200292651935,
+     "coverage_near_two_thirds": 0.8771534028009865
+    },
+    "E-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.33567714406213733,
+     "p": 0.16001858377304892,
+     "coverage_far_third": 0.7872349236587635,
+     "coverage_near_two_thirds": 0.9190832836121934
+    },
+    "E-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.2731304035759351,
+     "p": 0.2578856804846098,
+     "coverage_far_third": 0.8479509357902903,
+     "coverage_near_two_thirds": 0.9464454755836087
+    },
+    "E-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": -0.18319418019004424,
+     "p": 0.4528320536536596,
+     "coverage_far_third": 0.768249241448494,
+     "coverage_near_two_thirds": 0.931980606264481
+    },
+    "EN-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.29473684210526313,
+     "p": 0.22059478077055641,
+     "coverage_far_third": 0.7861498164530555,
+     "coverage_near_two_thirds": 0.9316069334895919
+    },
+    "EN-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.4158630660898109,
+     "p": 0.07658313492035548,
+     "coverage_far_third": 0.8470327259312908,
+     "coverage_near_two_thirds": 0.9616911900042595
+    },
+    "EN-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": -0.28982959850962214,
+     "p": 0.22873712839181393,
+     "coverage_far_third": 0.7996550951371153,
+     "coverage_near_two_thirds": 0.9502727012443475
+    },
+    "EW-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.32337484035305375,
+     "p": 0.17686027415213956,
+     "coverage_far_third": 0.7925718067618716,
+     "coverage_near_two_thirds": 0.9216366768124148
+    },
+    "EW-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.38054587490507397,
+     "p": 0.10798803255971583,
+     "coverage_far_third": 0.8781407505739699,
+     "coverage_near_two_thirds": 0.9628456595207832
+    },
+    "EW-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": -0.1704343865449665,
+     "p": 0.4854263685208964,
+     "coverage_far_third": 0.7865089036137884,
+     "coverage_near_two_thirds": 0.9345323633471305
+    },
+    "EWN-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.3350877192982456,
+     "p": 0.16079938595747956,
+     "coverage_far_third": 0.7911924127423278,
+     "coverage_near_two_thirds": 0.9351751240126792
+    },
+    "EWN-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.3073870240710852,
+     "p": 0.2004845345388515,
+     "coverage_far_third": 0.876669616143395,
+     "coverage_near_two_thirds": 0.9695042642124437
+    },
+    "EWN-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": -0.20597952598482586,
+     "p": 0.39754302788482737,
+     "coverage_far_third": 0.8261632065710788,
+     "coverage_near_two_thirds": 0.952222990328751
+    },
+    "LMM-SEP": {
+     "n_env": 19,
+     "spearman_rho": -0.17926213976093197,
+     "p": 0.4627545792562052,
+     "coverage_far_third": 0.7980349002102195,
+     "coverage_near_two_thirds": 0.9296738928382463
+    },
+    "Param2L": {
+     "n_env": 19,
+     "spearman_rho": -0.18604652953821058,
+     "p": 0.44570309809280423,
+     "coverage_far_third": 0.5805388906935945,
+     "coverage_near_two_thirds": 0.84703249003425
+    },
+    "QGBM": {
+     "n_env": 19,
+     "spearman_rho": -0.24912280701754386,
+     "p": 0.3037090865488368,
+     "coverage_far_third": 0.4300004701901518,
+     "coverage_near_two_thirds": 0.6601849088722388
+    },
+    "R-CQR": {
+     "n_env": 19,
+     "spearman_rho": -0.2771929824561403,
+     "p": 0.25058889481209135,
+     "coverage_far_third": 0.5307524552621699,
+     "coverage_near_two_thirds": 0.7577850910095921
+    },
+    "R-CVplus": {
+     "n_env": 19,
+     "spearman_rho": -0.21052631578947367,
+     "p": 0.3869732368316493,
+     "coverage_far_third": 0.4213593054951671,
+     "coverage_near_two_thirds": 0.7566416243193056
+    },
+    "R-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.22280701754385965,
+     "p": 0.3592160229474438,
+     "coverage_far_third": 0.4376095060730671,
+     "coverage_near_two_thirds": 0.7641449893947385
+    }
+   }
+  },
+  "rn_ridge": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 19,
+     "spearman_rho": -0.08421052631578947,
+     "p": 0.7317826946411553,
+     "coverage_far_third": 0.5338447629342673,
+     "coverage_near_two_thirds": 0.7331818618911599
+    },
+    "E-CQR": {
+     "n_env": 19,
+     "spearman_rho": -0.0938089831161345,
+     "p": 0.7024702826619494,
+     "coverage_far_third": 0.9376751039781395,
+     "coverage_near_two_thirds": 0.9720895722197601
+    },
+    "E-CVplus": {
+     "n_env": 19,
+     "spearman_rho": -0.049144366293112224,
+     "p": 0.8416429339959814,
+     "coverage_far_third": 0.7508466123674792,
+     "coverage_near_two_thirds": 0.884500215316793
+    },
+    "E-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.2596491228070175,
+     "p": 0.2830484298409218,
+     "coverage_far_third": 0.7930629556338691,
+     "coverage_near_two_thirds": 0.9169326747014285
+    },
+    "E-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.31107253664397017,
+     "p": 0.19486238954426466,
+     "coverage_far_third": 0.8612134413013045,
+     "coverage_near_two_thirds": 0.9550561064448496
+    },
+    "E-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": -0.2943866676685785,
+     "p": 0.22116946496964832,
+     "coverage_far_third": 0.7777717103137551,
+     "coverage_near_two_thirds": 0.9438621386707086
+    },
+    "EN-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.32280701754385965,
+     "p": 0.17766545713081963,
+     "coverage_far_third": 0.7717993288783999,
+     "coverage_near_two_thirds": 0.9267437398695005
+    },
+    "EN-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.49251579225467,
+     "p": 0.032169444735913204,
+     "coverage_far_third": 0.8492108385333871,
+     "coverage_near_two_thirds": 0.9671156991164489
+    },
+    "EN-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": -0.3554997756648203,
+     "p": 0.13525809391071264,
+     "coverage_far_third": 0.7978327544646032,
+     "coverage_near_two_thirds": 0.9652090540346618
+    },
+    "EW-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.27543859649122804,
+     "p": 0.2537237032890097,
+     "coverage_far_third": 0.7998713663588726,
+     "coverage_near_two_thirds": 0.9201761557021166
+    },
+    "EW-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.36815600921049013,
+     "p": 0.1209334363612268,
+     "coverage_far_third": 0.8846594937036588,
+     "coverage_near_two_thirds": 0.9693479792386893
+    },
+    "EW-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": -0.2943866676685785,
+     "p": 0.22116946496964832,
+     "coverage_far_third": 0.7967327588281805,
+     "coverage_near_two_thirds": 0.9482293827353722
+    },
+    "EWN-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.38421052631578945,
+     "p": 0.10435774849730087,
+     "coverage_far_third": 0.775286020309199,
+     "coverage_near_two_thirds": 0.9306208410790419
+    },
+    "EWN-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.48914630786964,
+     "p": 0.03355153116645281,
+     "coverage_far_third": 0.8857547893399335,
+     "coverage_near_two_thirds": 0.9806905027124179
+    },
+    "EWN-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": -0.30896928897723874,
+     "p": 0.1980578143596398,
+     "coverage_far_third": 0.8181633532478025,
+     "coverage_near_two_thirds": 0.9689011285756841
+    },
+    "LMM-SEP": {
+     "n_env": 19,
+     "spearman_rho": -0.17926213976093197,
+     "p": 0.4627545792562052,
+     "coverage_far_third": 0.7980349002102195,
+     "coverage_near_two_thirds": 0.9296738928382463
+    },
+    "Param2L": {
+     "n_env": 19,
+     "spearman_rho": -0.02456140350877193,
+     "p": 0.9204976475735004,
+     "coverage_far_third": 0.5968162900881332,
+     "coverage_near_two_thirds": 0.8480104348201339
+    },
+    "QGBM": {
+     "n_env": 19,
+     "spearman_rho": -0.24912280701754386,
+     "p": 0.3037090865488368,
+     "coverage_far_third": 0.4300004701901518,
+     "coverage_near_two_thirds": 0.6601849088722388
+    },
+    "R-CQR": {
+     "n_env": 19,
+     "spearman_rho": -0.2771929824561403,
+     "p": 0.25058889481209135,
+     "coverage_far_third": 0.5307524552621699,
+     "coverage_near_two_thirds": 0.7577850910095921
+    },
+    "R-CVplus": {
+     "n_env": 19,
+     "spearman_rho": -0.1105263157894737,
+     "p": 0.6523856873272673,
+     "coverage_far_third": 0.4450730366556533,
+     "coverage_near_two_thirds": 0.7408672366158932
+    },
+    "R-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.11929824561403508,
+     "p": 0.6266484588490692,
+     "coverage_far_third": 0.44690007687623945,
+     "coverage_near_two_thirds": 0.7430617478121624
+    }
+   },
+   "centred": {
+    "BayesRidge": {
+     "n_env": 19,
+     "spearman_rho": 0.1632295023306942,
+     "p": 0.5043261297841117,
+     "coverage_far_third": 0.9195275319805158,
+     "coverage_near_two_thirds": 0.9014910630356647
+    },
+    "E-CQR": {
+     "n_env": 19,
+     "spearman_rho": 0.23157894736842102,
+     "p": 0.34010651008866116,
+     "coverage_far_third": 0.9584511318388083,
+     "coverage_near_two_thirds": 0.9342122095450786
+    },
+    "E-CVplus": {
+     "n_env": 19,
+     "spearman_rho": 0.15263157894736842,
+     "p": 0.5327517272519823,
+     "coverage_far_third": 0.9242077013927831,
+     "coverage_near_two_thirds": 0.9175098434722796
+    },
+    "E-SCP": {
+     "n_env": 19,
+     "spearman_rho": 0.07192982456140351,
+     "p": 0.7698063189062443,
+     "coverage_far_third": 0.9427682308335025,
+     "coverage_near_two_thirds": 0.9427277351871303
+    },
+    "E-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.04035087719298246,
+     "p": 0.8697227104002634,
+     "coverage_far_third": 0.9556600305640818,
+     "coverage_near_two_thirds": 0.9613786878739364
+    },
+    "E-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": 0.06845108162254918,
+     "p": 0.7806734224918902,
+     "coverage_far_third": 0.9559942457926454,
+     "coverage_near_two_thirds": 0.964465749725523
+    },
+    "EN-SCP": {
+     "n_env": 19,
+     "spearman_rho": 0.28070175438596495,
+     "p": 0.2443932817147176,
+     "coverage_far_third": 0.9573053769976462,
+     "coverage_near_two_thirds": 0.9402296794555173
+    },
+    "EN-TOL": {
+     "n_env": 19,
+     "spearman_rho": 0.1789473684210526,
+     "p": 0.46355363606350364,
+     "coverage_far_third": 0.9671680104977102,
+     "coverage_near_two_thirds": 0.9584527047278272
+    },
+    "EN-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": 0.22817027207516394,
+     "p": 0.3474606740303436,
+     "coverage_far_third": 0.9715800274980098,
+     "coverage_near_two_thirds": 0.964788319202076
+    },
+    "EW-SCP": {
+     "n_env": 19,
+     "spearman_rho": 0.08421052631578947,
+     "p": 0.7317826946411553,
+     "coverage_far_third": 0.9454768696175826,
+     "coverage_near_two_thirds": 0.9454294041580455
+    },
+    "EW-TOL": {
+     "n_env": 19,
+     "spearman_rho": -0.0824561403508772,
+     "p": 0.7371803788984195,
+     "coverage_far_third": 0.9632743745597414,
+     "coverage_near_two_thirds": 0.9699887570100719
+    },
+    "EW-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": 0.12286091573278059,
+     "p": 0.6163101554664424,
+     "coverage_far_third": 0.9588668030552508,
+     "coverage_near_two_thirds": 0.9633142218957828
+    },
+    "EWN-SCP": {
+     "n_env": 19,
+     "spearman_rho": 0.2982456140350877,
+     "p": 0.21489010690621158,
+     "coverage_far_third": 0.9591601894441428,
+     "coverage_near_two_thirds": 0.9416765582520202
+    },
+    "EWN-TOL": {
+     "n_env": 19,
+     "spearman_rho": 0.15614035087719297,
+     "p": 0.5232597112042989,
+     "coverage_far_third": 0.9752624116378578,
+     "coverage_near_two_thirds": 0.9677246870367409
+    },
+    "EWN-TOL-CV": {
+     "n_env": 19,
+     "spearman_rho": 0.27555948242923645,
+     "p": 0.2535069076445009,
+     "coverage_far_third": 0.9754351330665985,
+     "coverage_near_two_thirds": 0.9648858925824491
+    },
+    "LMM-SEP": {
+     "n_env": 19,
+     "spearman_rho": 0.2544976111607598,
+     "p": 0.29304876881920383,
+     "coverage_far_third": 0.9207939272767618,
+     "coverage_near_two_thirds": 0.8839591936240959
+    },
+    "Param2L": {
+     "n_env": 19,
+     "spearman_rho": -0.05353225614071153,
+     "p": 0.8276973707670302,
+     "coverage_far_third": 0.9032325560637052,
+     "coverage_near_two_thirds": 0.9101387962767671
+    },
+    "QGBM": {
+     "n_env": 19,
+     "spearman_rho": 0.37543859649122807,
+     "p": 0.11319758006806786,
+     "coverage_far_third": 0.8652786712088716,
+     "coverage_near_two_thirds": 0.807826548503439
+    },
+    "R-CQR": {
+     "n_env": 19,
+     "spearman_rho": 0.28596491228070176,
+     "p": 0.23528462978219683,
+     "coverage_far_third": 0.9150171685122332,
+     "coverage_near_two_thirds": 0.8770721571912966
+    },
+    "R-CVplus": {
+     "n_env": 19,
+     "spearman_rho": -0.03333333333333333,
+     "p": 0.8922406862320765,
+     "coverage_far_third": 0.8947414620508819,
+     "coverage_near_two_thirds": 0.8900675974330872
+    },
+    "R-SCP": {
+     "n_env": 19,
+     "spearman_rho": -0.028070175438596492,
+     "p": 0.9091820663410366,
+     "coverage_far_third": 0.8943395067581719,
+     "coverage_near_two_thirds": 0.8906846153296026
+    }
+   }
+  }
+ }
+}
