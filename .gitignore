@@ -11,3 +11,4 @@ data/cache/
 *.egg-info/
 .pytest_cache/
 data/processed/
+results/runs/quick_*/

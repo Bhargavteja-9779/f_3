@@ -158,6 +158,9 @@ def main():
         d, sp, envs, eg, gpc = load("g2f")
         for learner, target in [("rn_ridge", "absolute"), ("lgbm", "absolute"), ("main_ridge", "centred")]:
             run_unit(exp, cfg, d, sp, envs, eg, gpc, learner, target, 0, quick=True)
+        for name in ("dev_g2f_reveal", "dev_g2f_lmmbase"):  # Amendments 1-2 code paths
+            run_unit(f"quick_{name}", dict(EXPERIMENTS[name], seeds=[0]), d, sp, envs, eg, gpc,
+                     *EXPERIMENTS[name]["units"][0], 0, quick=True)
         return
     names = [a.experiment] if a.experiment else [k for k, v in EXPERIMENTS.items() if not v["release"]]
     for exp in names:

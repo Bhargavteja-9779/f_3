@@ -17,6 +17,8 @@ def load_raw():
         if not (pd.io.common.file_exists(fn.replace("metrics.json", "DONE"))):
             continue
         m = json.load(open(fn)); c = m["config"]
+        if c.get("quick"):
+            continue
         if m["folds"] and "by_k" in m["folds"][0]:   # Amendment 1 reveal runs
             for f in m["folds"]:
                 for k, meths in f["by_k"].items():
