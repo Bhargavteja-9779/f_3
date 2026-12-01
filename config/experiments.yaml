@@ -1,0 +1,157 @@
+alpha: 0.1
+delta: 0.1
+experiments:
+  dev_g2f:
+    dataset: g2f
+    design: dev_folds
+    seeds:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    units:
+    - - rn_ridge
+      - absolute
+    - - rn_ridge
+      - centred
+    - - main_ridge
+      - absolute
+    - - lgbm
+      - absolute
+    release: false
+  release_g2f_forward:
+    dataset: g2f
+    design: forward
+    seeds:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    units:
+    - - rn_ridge
+      - absolute
+    - - rn_ridge
+      - centred
+    - - main_ridge
+      - absolute
+    - - lgbm
+      - absolute
+    release: true
+  release_soynam_loeo:
+    dataset: soynam
+    design: loeo
+    seeds:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    units:
+    - - rn_ridge
+      - absolute
+    - - rn_ridge
+      - centred
+    - - main_ridge
+      - absolute
+    release: true
+  dev_g2f_reveal:
+    dataset: g2f
+    design: dev_folds
+    seeds:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    units:
+    - - rn_ridge
+      - absolute
+    release: false
+    reveal: true
+  release_g2f_forward_reveal:
+    dataset: g2f
+    design: forward
+    seeds:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    units:
+    - - rn_ridge
+      - absolute
+    release: true
+    reveal: true
+  release_soynam_loeo_reveal:
+    dataset: soynam
+    design: loeo
+    seeds:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    units:
+    - - rn_ridge
+      - absolute
+    release: true
+    reveal: true
+  dev_g2f_lmmbase:
+    dataset: g2f
+    design: dev_folds
+    seeds:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    units:
+    - - lmm
+      - absolute
+    release: false
+    lmmbase: true
+  release_g2f_forward_lmmbase:
+    dataset: g2f
+    design: forward
+    seeds:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    units:
+    - - lmm
+      - absolute
+    release: true
+    lmmbase: true
+  release_soynam_loeo_lmmbase:
+    dataset: soynam
+    design: loeo
+    seeds:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    units:
+    - - lmm
+      - absolute
+    release: true
+    lmmbase: true

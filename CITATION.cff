@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article (citation to be added on publication)."
+title: "gxecp: environment-level conformal prediction intervals for genomic prediction in untested environments"
+version: 0.1.0
+license: MIT
+authors:
+  - name: "[Authors to be added]"
