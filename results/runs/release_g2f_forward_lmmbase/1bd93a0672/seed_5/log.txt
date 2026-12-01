@@ -1,0 +1,1 @@
+fold 0: 72.3s {'n_train': 6471, 'n_test': 1260, 'learner': 'lmm', 'seed': 5, 'target': 'absolute', 'lmm_var_components': {'s2e': 579.3735280048479, 's2ENV': 985.7048410117351, 'converged': True}, 'n_cal_env_split': 19}

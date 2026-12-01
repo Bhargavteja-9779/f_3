@@ -34,8 +34,8 @@
  "dev_g2f_lmmbase": {
   "lmm": {
    "absolute": {
-    "rmse": 42.99365346545213,
-    "within_env_r_mean": 0.35379488175330687,
+    "rmse": 43.16118817929865,
+    "within_env_r_mean": 0.3508754164321092,
     "lmm_rmse": null,
     "lmm_within_env_r_mean": null
    }
@@ -70,6 +70,16 @@
     "within_env_r_mean": 0.4113928505720318,
     "lmm_rmse": 26.95486906175585,
     "lmm_within_env_r_mean": 0.39877756974836753
+   }
+  }
+ },
+ "release_g2f_forward_lmmbase": {
+  "lmm": {
+   "absolute": {
+    "rmse": 44.29227614586224,
+    "within_env_r_mean": 0.39305412838751147,
+    "lmm_rmse": null,
+    "lmm_within_env_r_mean": null
    }
   }
  }

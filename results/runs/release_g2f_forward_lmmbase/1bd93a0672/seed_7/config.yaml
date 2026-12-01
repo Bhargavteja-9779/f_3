@@ -1,0 +1,11 @@
+alpha: 0.1
+config_hash: 1bd93a0672
+dataset: g2f
+delta: 0.1
+design: forward
+experiment: release_g2f_forward_lmmbase
+learner: lmm
+quick: false
+seed: 7
+target: absolute
+version: 0.1.0
