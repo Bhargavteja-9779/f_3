@@ -113,10 +113,16 @@ def run_unit(exp, cfg, d, sp, envs, env_group, gpc, learner, target, seed, quick
     out_dir.mkdir(parents=True, exist_ok=True)
     yaml.safe_dump(dict(conf, seed=seed, config_hash=h), open(out_dir / "config.yaml", "w"))
     seed_everything(seed)
-    logf = open(out_dir / "log.txt", "w")
+    logf = open(out_dir / "log.txt", "a")
     folds, preds = [], []
     t0 = time.time()
     for k, (train, test) in enumerate(splits_for(cfg["design"], sp, envs, seed, quick)):
+        ck, ckp = out_dir / f"fold_{k}.json", out_dir / f"fold_{k}_pred.csv.gz"
+        if ck.exists():  # fold-level checkpoint (resume within a long unit)
+            folds.append(json.load(open(ck)))
+            if ckp.exists():
+                preds.append(pd.read_csv(ckp))
+            print(f"fold {k}: resumed from checkpoint"); continue
         t = time.time()
         if cfg.get("lmmbase"):
             o = run_split_lmmbase(d, gpc, np.array(train), np.array(test), seed, alpha=ALPHA, delta=DELTA,
@@ -128,7 +134,9 @@ def run_unit(exp, cfg, d, sp, envs, env_group, gpc, learner, target, seed, quick
             o = run_split(d, gpc, np.array(train), np.array(test), learner, seed, alpha=ALPHA, delta=DELTA,
                           target=target, env_group=env_group)
             p = pd.DataFrame(o.pop("predictions")); p["fold"] = k; preds.append(p)
-        o["fold"] = k; o["test_envs"] = [envs[i] for i in test]; folds.append(o)
+            p.to_csv(ckp, index=False, float_format="%.4f")
+        o["fold"] = k; o["test_envs"] = [envs[i] for i in test]
+        json.dump(o, open(ck, "w"), default=float); folds.append(json.load(open(ck)))
         msg = f"fold {k}: {time.time() - t:.1f}s {o['info']}"
         print(msg); logf.write(msg + "\n"); logf.flush()
     json.dump({"config": conf, "seed": seed, "folds": folds, "seconds": time.time() - t0},
@@ -139,6 +147,8 @@ def run_unit(exp, cfg, d, sp, envs, env_group, gpc, learner, target, seed, quick
         pd.DataFrame({"note": ["per-environment metrics in metrics.json"]}).to_csv(out_dir / "predictions.csv.gz", index=False)
     json.dump(env_info(), open(out_dir / "env.json", "w"))
     (out_dir / "DONE").write_text(datetime.datetime.now(datetime.UTC).isoformat())
+    for f in list(out_dir.glob("fold_*.json")) + list(out_dir.glob("fold_*_pred.csv.gz")):
+        f.unlink()
     print(f"DONE {out_dir.relative_to(ROOT)} in {time.time() - t0:.0f}s")
 
 

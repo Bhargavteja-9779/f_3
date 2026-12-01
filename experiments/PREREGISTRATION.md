@@ -164,3 +164,6 @@ adequate and the conformal layer adds nothing when the LMM is the predictor).
   learners (identical numerical results; compute only).
 - 2026-12-01: release access log rows from 2026-12-01T21:25 (commit eb31e20) are failed attempts that stopped before
   loading data (processed arrays were missing in the fresh container); no data were read.
+- 2026-12-01: run_all.py gained fold-level checkpoints (fold_k.json, deleted when a unit completes) so long SoyNAM units
+  resume across sessions; computation is unchanged. The first release_soynam_loeo process (old code) was stopped before
+  finishing any fold and restarted.
