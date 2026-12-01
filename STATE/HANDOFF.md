@@ -32,6 +32,6 @@
 - G2F yield unit unverified (range consistent with bu/acre); SoyNAM coordinates assumed.
 ## Time estimate (session 4, measured)
 - SoyNAM release fold ~6.5 min with 4 concurrent jobs (LightGBM quantile baselines dominate). release_soynam_loeo = 3 units x 5 seeds x 18 folds = 270 folds (~29 h serial); release_soynam_loeo_reveal = 90 folds (~10 h); release_soynam_loeo_lmmbase = 90 folds (time TBD); sens_soynam/cv00_soynam secondary. When a core frees, split release_soynam_loeo by unit: `python3 run_all.py --mode full --experiment release_soynam_loeo --learner main_ridge --target absolute --release --reason prereg-v1_release_run_frozen_code` (units are independent; DONE/fold checkpoints prevent double work only within a unit, so never run the same unit twice).
-- Memory: cgroup OOM-killed sens_soynam (6.4 GB) when run alongside 3 release jobs + aggregate; avoid running aggregate.py while sens_soynam is active.
+- Memory (cgroup limit 14.3 GB): sens_soynam, cv00_soynam and release_soynam_loeo_lmmbase need ~7+ GB each; run only ONE of them at a time, with at most 2 other light (~1.7 GB) jobs. Parallel main_ridge unit was stopped for this reason (its fold checkpoints remain and will be resumed by the main release_soynam_loeo process).
 ## HUMAN BLOCKERS
 - None.

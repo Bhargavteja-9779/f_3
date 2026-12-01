@@ -18,3 +18,4 @@
 - 2026-12-01T22:33Z Results 3.3-3.8 (G2F) and Discussion drafted; secondary calsize/permec_dev/sens_g2f done; E12 done; E13 running; SoyNAM ~6 min/fold.
 - 2026-12-01T22:41Z sens_soynam OOM-killed after 3 folds (6.4 GB; concurrent with aggregate); relaunched sens_soynam -> cv00_soynam; queue scripts now log the real exit code.
 - 2026-12-01T22:43Z release_soynam_loeo_lmmbase OOM-killed after fold 0 (7 GB peak; cgroup limit 14.3 GB). Serialised heavy jobs: sens_soynam -> cv00_soynam -> release_soynam_loeo_lmmbase (scripts/run_after.sh). release_soynam_loeo main_ridge/absolute unit started as separate process (compute-only parallelism; units independent).
+- 2026-12-01T22:44Z sens_soynam OOM-killed again; stopped parallel main_ridge unit (checkpoints kept). Heavy SoyNAM jobs now strictly one at a time beside 2 light release jobs: cv00_soynam -> release_soynam_loeo_lmmbase -> sens_soynam.
