@@ -1,3 +1,16 @@
+# Calibrating prediction intervals across environments for genomic prediction of yield in untested environments
+
+Running title: Prediction intervals for untested environments
+
+[AUTHOR NAMES AND AFFILIATIONS TO BE ADDED BY THE AUTHORS]
+
+Keywords: genomic prediction, genotype-by-environment interaction, prediction intervals, conformal prediction, multi-environment trials, uncertainty quantification, maize, soybean
+
+# Abstract
+
+Genomic predictions are often needed for environments in which the candidates have never been tested, yet their uncertainty is rarely quantified, and it is unknown whether standard intervals reach their nominal coverage in such environments. We evaluated prediction intervals for grain yield in untested environments with the environment as the unit of analysis, using ⟦84⟧ maize hybrid trials of the Genomes to Fields initiative (forward prediction into a locked test year) and, as an external dataset, ⟦18⟧ soybean environments of the SoyNAM panel; hypotheses, splits and tests were pre-registered. Intervals that treat plots as exchangeable, including split conformal, cross-validation-based conformal and conformalized quantile regression, covered only ⟦63⟧–⟦67⟧% of the plots of the new maize year against a nominal 90%, and reached 90% coverage in at most ⟦26⟧% of the new environments. The mixed-model standard error of prediction covered ⟦88⟧% on average but reached 90% in only ⟦68⟧% of environments. Calibrating conformal intervals across environments rather than plots, with a tolerance construction that bounds the probability that the new environment itself is under-covered, raised this share to ⟦84⟧% (95% CI ⟦60⟧–⟦97⟧%) around the primary ridge predictor, ⟦100⟧% around gradient boosting and, in a post hoc analysis, ⟦95⟧% around the mixed-model predictions, at the cost of wider intervals. Revealing the yields of five entries of the new trial narrowed the tolerance intervals from ⟦170⟧ to ⟦133⟧ yield units while keeping ⟦95⟧% of environments covered. Weighting or normalising by environmental covariates did not make intervals narrower. <!-- TODO: SoyNAM sentence --> Prediction intervals for untested environments should be calibrated across environments; their per-environment guarantee weakens when a new year shifts all environments together.
+
+
 # 1 Introduction
 
 Genomic prediction is now used routinely to decide which hybrids and lines advance, and many of those decisions concern environments in which the candidates have not yet been grown. Predicting the yield of tested genotypes in an untested location or year, the CV0 scenario of Jarquín et al. (2017), is harder than predicting new genotypes in known environments, because a large part of the yield variance in multi-environment trials is due to the environment and to genotype × environment (G×E) interaction. Reaction-norm and marker × environment models (Jarquín et al., 2014; Lopez-Cruz et al., 2015), crop-model and enviromic covariates (Heslot et al., 2014; Costa-Neto et al., 2021) and, more recently, machine-learning and stacked ensembles (Washburn et al., 2021; Eckhoff et al., 2026) have all been developed to improve point accuracy in this setting. The Genomes to Fields (G2F) prediction competitions rank such models by point error alone (Lima et al., 2023; Washburn et al., 2025).
