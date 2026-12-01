@@ -37,6 +37,9 @@ def main():
             zipfile.ZipFile(p).extractall(p.parent)
         if rel.endswith(".tar.gz") and not (p.parent / "SoyNAM").exists():
             tarfile.open(p).extractall(p.parent, filter="data")
+    if ok:  # build processed arrays used by run_all.py (data/processed/*.npz, not in Git)
+        from gxecp.data import g2f, soynam
+        g2f.build(); soynam.build(); print("processed arrays built")
     sys.exit(0 if ok else 1)
 
 if __name__ == "__main__":
