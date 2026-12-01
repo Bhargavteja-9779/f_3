@@ -1,0 +1,76 @@
+{
+ "dev_g2f": {
+  "lgbm": {
+   "absolute": {
+    "rmse": 40.35342196426869,
+    "within_env_r_mean": 0.46407677542752906,
+    "lmm_rmse": 43.16105749521074,
+    "lmm_within_env_r_mean": 0.350877864947283
+   }
+  },
+  "main_ridge": {
+   "absolute": {
+    "rmse": 37.72353303522274,
+    "within_env_r_mean": 0.3403710329655735,
+    "lmm_rmse": 43.16105749521074,
+    "lmm_within_env_r_mean": 0.350877864947283
+   }
+  },
+  "rn_ridge": {
+   "absolute": {
+    "rmse": 37.340931989351326,
+    "within_env_r_mean": 0.3204524011017337,
+    "lmm_rmse": 43.16105749521074,
+    "lmm_within_env_r_mean": 0.350877864947283
+   },
+   "centred": {
+    "rmse": 26.385604355657627,
+    "within_env_r_mean": 0.3709963734968723,
+    "lmm_rmse": 27.277763604976258,
+    "lmm_within_env_r_mean": 0.3520632286205413
+   }
+  }
+ },
+ "dev_g2f_lmmbase": {
+  "lmm": {
+   "absolute": {
+    "rmse": 42.99365346545213,
+    "within_env_r_mean": 0.35379488175330687,
+    "lmm_rmse": null,
+    "lmm_within_env_r_mean": null
+   }
+  }
+ },
+ "release_g2f_forward": {
+  "lgbm": {
+   "absolute": {
+    "rmse": 41.77106059062156,
+    "within_env_r_mean": 0.508886200021288,
+    "lmm_rmse": 44.292209869953474,
+    "lmm_within_env_r_mean": 0.3930561981295329
+   }
+  },
+  "main_ridge": {
+   "absolute": {
+    "rmse": 61.12718935184078,
+    "within_env_r_mean": 0.26743584082779714,
+    "lmm_rmse": 44.292209869953474,
+    "lmm_within_env_r_mean": 0.3930561981295329
+   }
+  },
+  "rn_ridge": {
+   "absolute": {
+    "rmse": 55.337383696396174,
+    "within_env_r_mean": 0.3201121420440138,
+    "lmm_rmse": 44.292209869953474,
+    "lmm_within_env_r_mean": 0.3930561981295329
+   },
+   "centred": {
+    "rmse": 25.913849549491964,
+    "within_env_r_mean": 0.4113928505720318,
+    "lmm_rmse": 26.95486906175585,
+    "lmm_within_env_r_mean": 0.39877756974836753
+   }
+  }
+ }
+}
