@@ -1,4 +1,5 @@
-# HANDOFF (updated 2026-12-01, session 3)
+# HANDOFF (updated 2026-12-01, session 4)
+## Session 4 (branch claude/charming-curie-xsxuy0): network allowlist on Default env now includes zenodo.org + cran.r-project.org (user env edit); data re-downloaded, checksums ok; 9 tests pass. Queues relaunched 22:20Z with same commands as below (NT=1 for each run_all queue); calsize finished (all units).
 ## Done
 - Journal: Frontiers in Plant Science (section: Technical Advances in Plant Science preferred; most GP/GxE papers
   sit in Plant Breeding — decide at submission). journal_selection/.

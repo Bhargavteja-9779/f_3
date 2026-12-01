@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "Relaunch queues per HANDOFF.md (resume is automatic: DONE units and fold_k.json checkpoints are skipped): E11 release_soynam_loeo_reveal, E3 release_soynam_loeo, E12 dev_g2f_lmmbase seed 4, E13, E14, secondary calsize/permec_dev/sens/cv00; then aggregate, SoyNAM Results paragraphs, Discussion, Abstract, title, DOCX, reviews",
+  "next_action": "Queues running (session 4): Q1 release_soynam_loeo_reveal; Q2 release_soynam_loeo; Q3 dev_g2f_lmmbase s4 -> release_g2f_forward_lmmbase -> release_soynam_loeo_lmmbase; Q4 secondary permec_dev -> sens_g2f sens_soynam cv00_soynam. Meanwhile: Methods Amendment 2, figures for reveal-k/calsize/LMM-centred; then aggregate, Results, Discussion, Abstract, title, DOCX, reviews",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -37,8 +37,8 @@
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
-  "session_seq": 3,
-  "working_branch": "claude/adoring-mendel-kz1i1k",
+  "session_seq": 4,
+  "working_branch": "claude/charming-curie-xsxuy0",
   "last_commit": null,
-  "updated_utc": "2026-12-01T22:05:05Z"
+  "updated_utc": "2026-12-01T22:23:24Z"
 }

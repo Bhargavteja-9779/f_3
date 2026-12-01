@@ -14,3 +14,4 @@
 - 2026-12-01T21:25Z Resumed (session 3) on claude/adoring-mendel-kz1i1k; env + data rebuilt (checksums ok), verify_state OK, 8 tests pass. Relaunching queues: dev_g2f_reveal -> release_soynam_loeo_reveal (Q1) || release_soynam_loeo (Q2), 2 threads each; autocommit every 15 min.
 - 2026-12-01T21:34Z Amendment 2 (LMM-centred env-level conformal, E12-E14) registered (ec85c43) before any SoyNAM result; queue Q4 started. Intro draft, number pipeline (render_manuscript/check_numbers), aggregate_secondary added.
 - 2026-12-01T22:05Z User asked to stop (usage limit). All jobs killed; partial results and checkpoints committed. Resume per HANDOFF.
+- 2026-12-01T22:23Z Resumed (session 4) on claude/charming-curie-xsxuy0 after ff-merge of adoring-mendel; allowlisted zenodo/CRAN on Default env; data rebuilt (checksums ok); verify_state OK; 9 tests pass. Queues relaunched; calsize done.
