@@ -200,6 +200,10 @@
 "value": "0.93"
 },
 {
+"placeholder": "{{supp/dev_coverage_fig}}",
+"value": "1"
+},
+{
 "placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/R-CVplus/env_guarantee_rate|pct}}",
 "value": "16"
 },
@@ -372,8 +376,28 @@
 "value": "< 0.001"
 },
 {
-"placeholder": "{{supp/enviromic_diag_fig}}",
-"value": "2"
+"placeholder": "{{diag/n_env}}",
+"value": "65"
+},
+{
+"placeholder": "{{diag/spearman_pred_vs_actual_env_rmse|.2f}}",
+"value": "-0.03"
+},
+{
+"placeholder": "{{diag/cv_env_rmse|.2f}}",
+"value": "0.36"
+},
+{
+"placeholder": "{{diag/share_of_mse_from_env_bias|pct}}",
+"value": "46"
+},
+{
+"placeholder": "{{diag/weights_full_training_set/ess_median|.0f}}",
+"value": "52"
+},
+{
+"placeholder": "{{diag/weights_full_training_set/n_cal}}",
+"value": "64"
 },
 {
 "placeholder": "{{metrics/release_g2f_forward/main_ridge/absolute/R-CVplus/coverage_env_mean|.2f}}",
@@ -650,6 +674,10 @@
 {
 "placeholder": "{{sec/calsize/all/E-TOL-CV/env_guarantee_rate/mean|pct}}",
 "value": "91"
+},
+{
+"placeholder": "{{supp/calsize_fig}}",
+"value": "4"
 },
 {
 "placeholder": "{{sec/calsize/10/E-TOL-CV/width_env_mean/mean|.0f}}",
