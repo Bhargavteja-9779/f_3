@@ -26,5 +26,6 @@
  "2014": "trial calendar year (data source)",
  "2015": "trial calendar year (data source)",
  "2016": "trial calendar year (data source)",
- "2017": "trial calendar year (data source)"
+ "2017": "trial calendar year (data source)",
+ "40": "calibration-size grid {10,20,30,40,all} (PREREGISTRATION E4)"
 }
