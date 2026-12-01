@@ -80,10 +80,30 @@ def env_folds(env_groups, k, seed):
     return np.array([fold_of[g] for g in env_groups]), k
 
 
+def _ridge_path_mse(Xtr, ytr, Xva, yva, alphas):
+    """Validation MSE of RidgeModel for several penalties from one Gram matrix (same solution as
+    sklearn Ridge(solver='cholesky') on centred X: w = (Xc'Xc + a I)^-1 Xc'(y - ybar), intercept ybar)."""
+    mx = Xtr.mean(0); Xc = Xtr - mx; ym = ytr.mean()
+    G = Xc.T @ Xc; b = Xc.T @ (ytr - ym); Xv = Xva - mx
+    out = []
+    for a in alphas:
+        w = np.linalg.solve(G + a * np.eye(G.shape[0]), b)
+        out.append(float(np.mean((Xv @ w + ym - yva) ** 2)))
+    return out
+
+
 def tune(learner, X, y, env_groups, seed, k=5):
     """Inner environment-grouped CV; criterion: RMSE on held-out environments."""
     folds, k = env_folds(env_groups, k, seed + 777)
     best, best_p = np.inf, None
+    if learner in ("rn_ridge", "main_ridge"):  # one Gram matrix per fold for all 8 penalties (identical solutions)
+        ps = grid(learner)[:TUNING_BUDGET]
+        errs = np.array([_ridge_path_mse(X[folds != f], y[folds != f], X[folds == f], y[folds == f],
+                                         [p["alpha"] for p in ps]) for f in range(k)]).mean(0)
+        for p, e in zip(ps, errs):
+            if e < best:
+                best, best_p = float(e), p
+        return best_p, best
     for p in grid(learner)[:TUNING_BUDGET]:
         err = []
         for f in range(k):

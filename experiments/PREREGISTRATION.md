@@ -167,3 +167,6 @@ adequate and the conformal layer adds nothing when the LMM is the predictor).
 - 2026-12-01: run_all.py gained fold-level checkpoints (fold_k.json, deleted when a unit completes) so long SoyNAM units
   resume across sessions; computation is unchanged. The first release_soynam_loeo process (old code) was stopped before
   finishing any fold and restarted.
+- 2026-12-01: ridge tuning (models.tune) reuses one Gram matrix per inner fold for all 8 penalties; solutions are
+  mathematically identical to sklearn Ridge(cholesky) (tests/test_ridge_path.py; on G2F development data the selected
+  penalty is identical and the inner MSE differs by 5e-13). Compute only; adopted before any SoyNAM fold finished.
