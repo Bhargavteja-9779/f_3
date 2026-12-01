@@ -115,6 +115,16 @@ def statistics(pe):
                     f["p_holm"] = adj[j]; j += 1
             st.setdefault(exp, {}).setdefault(lr, {})[tg] = {"check_informed": fam}
             continue
+        if lr == "lmm":  # Amendment 2: same LMM centre, different width rules
+            fam = [paired(pe, exp, lr, tg, "LMM-E-TOL-CV", "LMM-SEP", "coverage"),
+                   paired(pe, exp, lr, tg, "LMM-E-TOL-CV", "LMM-SEP", "interval_score"),
+                   paired(pe, exp, lr, tg, "LMM-E-CVplus", "LMM-SEP", "interval_score")]
+            ps = [f["p"] for f in fam if f.get("p") is not None]; adj = holm(ps) if ps else []; j = 0
+            for f in fam:
+                if f.get("p") is not None:
+                    f["p_holm"] = adj[j]; j += 1
+            st.setdefault(exp, {}).setdefault(lr, {})[tg] = {"lmm_centred": fam}
+            continue
         fam1 = [paired(pe, exp, lr, tg, "E-CVplus", b, "coverage") for b in
                 ["R-SCP", "R-CVplus", "R-CQR", "QGBM", "LMM-SEP", "BayesRidge", "Param2L"]]
         fam1.append(paired(pe, exp, lr, tg, "E-TOL-CV", "LMM-SEP", "coverage"))
