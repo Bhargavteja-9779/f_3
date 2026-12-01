@@ -145,12 +145,23 @@ def statistics(pe):
     return st
 
 
+def point_summary(info):
+    """Mean point accuracy per experiment/learner/target (over folds, then seeds), plus the REML mixed model."""
+    out = {}
+    cols = [c for c in ["rmse", "within_env_r_mean", "lmm_rmse", "lmm_within_env_r_mean"] if c in info]
+    for (exp, lr, tg), g in info.groupby(["experiment", "learner", "target"]):
+        m = g.groupby("seed")[cols].mean().mean()
+        out.setdefault(exp, {}).setdefault(lr, {})[tg] = {c: (None if pd.isna(m[c]) else float(m[c])) for c in cols}
+    return out
+
+
 def main():
     raw, info = load_raw()
     if raw.empty:
         print("no finished runs"); return
     raw.to_csv(RES / "raw_results.csv", index=False)
     info.to_csv(RES / "point_accuracy.csv", index=False)
+    json.dump(point_summary(info), open(RES / "point_summary.json", "w"), indent=1)
     pe = per_env_seed_avg(raw); pe.to_csv(RES / "per_env_seed_avg.csv", index=False)
     json.dump(summarise(pe), open(RES / "metrics.json", "w"), indent=1)
     json.dump(statistics(pe), open(RES / "statistics.json", "w"), indent=1)

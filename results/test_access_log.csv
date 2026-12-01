@@ -11,3 +11,4 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-01T22:21:38.676797+00:00,ad66f9b,0.1.0,release_soynam_loeo_reveal,"prereg-v1_release_run_frozen_code"
 2026-12-01T22:25:02.746127+00:00,d2fc7fe,0.1.0,secondary_sens_g2f,"prereg-v1_secondary_frozen_code"
 2026-12-01T22:26:58.550651+00:00,d2fc7fe,0.1.0,secondary_sens_soynam,"prereg-v1_secondary_frozen_code"
+2026-12-01T22:27:37.729423+00:00,689dfee,0.1.0,release_g2f_forward_lmmbase,"prereg-v1_release_run_frozen_code"

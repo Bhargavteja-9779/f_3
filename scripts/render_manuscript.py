@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fill {{namespace/path/...|fmt}} placeholders in manuscript/source/*.md from machine-generated results files (Part I.3).
 Namespaces: data, env, access (results/data_summary.json); metrics (results/metrics.json); stats
-(results/statistics.json, path exp/learner/target/family/A~B/field); sec (results/secondary_summary.json); supp (fixed
+(results/statistics.json, path exp/learner/target/family/A~B/field); point (results/point_summary.json); sec (results/secondary_summary.json); supp (fixed
 supplement numbering in manuscript/supp_numbering.json). Writes manuscript/build/manuscript.md and a sidecar
 manuscript/build/rendered_values.json (every substituted string with its source path) used by check_numbers.py.
 Fails on any unresolved placeholder."""
@@ -16,7 +16,7 @@ def sources():
     ns = {"data": ds["data"], "env": ds["env"], "access": ds["access"],
           "metrics": json.load(open(ROOT / "results/metrics.json")),
           "stats": json.load(open(ROOT / "results/statistics.json"))}
-    for name, f in [("sec", "results/secondary_summary.json"), ("supp", "manuscript/supp_numbering.json")]:
+    for name, f in [("sec", "results/secondary_summary.json"), ("point", "results/point_summary.json"), ("supp", "manuscript/supp_numbering.json")]:
         if (ROOT / f).exists():
             ns[name] = json.load(open(ROOT / f))
     return ns
@@ -27,7 +27,8 @@ def resolve(ns, path):
     cur = ns
     for i, p in enumerate(parts):
         if isinstance(cur, list) and "~" in p:  # stats list: pick comparison A~B
-            a, b = p.split("~"); cur = next(x for x in cur if x["a"] == a and x["b"] == b)
+            a, b, *mt = p.split("~")  # optional third part selects the metric (A~B~metric)
+            cur = next(x for x in cur if x["a"] == a and x["b"] == b and (not mt or x.get("metric") == mt[0]))
         elif isinstance(cur, list):
             cur = cur[int(p)]
         else:
@@ -44,6 +45,8 @@ def fmt(v, f):
         return f"{100 * v:.1f}"
     if f == "p":  # p-value
         return "< 0.001" if v < 0.001 else f"{v:.3f}"
+    if f == "peq":  # p-value with its relation sign
+        return "< 0.001" if v < 0.001 else f"= {v:.3f}"
     if f == "int":
         return f"{int(round(v)):,}"
     return format(v, f)
