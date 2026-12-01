@@ -100,7 +100,14 @@ Revealing the yields of a few entries in the new trial (Amendment 1) removed mos
 
 The tolerance construction needs enough calibration environments for its order statistic to be informative. When the training environment groups of each development fold were sub-sampled, E-TOL-CV reached 90% coverage in ⟦85⟧% of held-out environments with 10 groups, ⟦91⟧% with 30 and ⟦91⟧% with all of them (Supplementary Figure S⟦4⟧), while its mean width changed little (⟦183⟧, ⟦184⟧ and ⟦174⟧). The mixed-model interval did not approach the per-environment target at any calibration size (⟦53⟧% to ⟦64⟧%). Environment-level CV+ was conservative and wide with 10 groups and became sharper as groups were added (interval score ⟦218⟧ with 10 and ⟦165⟧ with all groups). In practice, about 30 previously tested environments appear sufficient for the tolerance interval in this programme, a number that multi-year, multi-location breeding trials reach quickly.
 
-<!-- TODO: permuted-EC negative control, alpha/delta sensitivity, CV00, distance analysis (RQ5) -->
+## 3.8 Sensitivity analyses and negative controls
+
+The per-environment shortfall of E-TOL-CV on the G2F test year did not disappear when the guarantee was made more demanding. With δ = 0.05 instead of 0.10 the share of covered environments rose only from ⟦74⟧% to ⟦79⟧%, below the nominal 95%, and with δ = 0.20 it fell to ⟦66⟧% (Supplementary Table S⟦4⟧). At the stricter level α = 0.05, the mixed-model interval covered at least 95% of the plots in ⟦79⟧% of environments, similar to E-TOL-CV with δ = 0.05 (⟦80⟧%), and was narrower. These results are consistent with a shift between the training years and the test year that inflates the errors of all environments of 2017 together, a situation in which exchangeability of environments, and therefore the guarantee, does not hold.
+
+The pre-registered negative control behaved as expected: weighting with EC permuted across environments gave the same interval score as unweighted E-TOL-CV on the test year (Hodges–Lehmann difference ⟦1.6⟧, 95% CI ⟦-2.7⟧ to ⟦2.8⟧, p = ⟦0.17⟧) and a worse one in development cross-validation (⟦7.0⟧, 95% CI ⟦5.7⟧ to ⟦8.1⟧), which confirms that weighting by itself does not create sharper intervals. Only ⟦65⟧ test-year plots belonged to hybrids never tested in 2014–2016, too few for a separate per-environment analysis; their coverage under E-TOL-CV (⟦0.88⟧) was similar to that of all plots. Finally, the intervals were too wide to separate individual entries within a trial: no hybrid had an E-TOL-CV or E-CVplus lower bound above its environment's median prediction, and the narrower mixed-model interval selected ⟦3.4⟧% of entries, of which ⟦33⟧% truly exceeded the environment median. Intervals for absolute yield in an untested environment are therefore a tool for risk assessment of the trial as a whole, not for selection among entries.
+
+<!-- TODO: SoyNAM sensitivity/CV00 (sens_soynam, cv00_soynam) and distance analysis -->
+
 
 
 
