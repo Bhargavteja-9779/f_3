@@ -1,0 +1,38 @@
+{
+ "data": {
+  "g2f": {
+   "n_records": 7731,
+   "n_hybrids": 707,
+   "n_env": 84,
+   "env_per_year": "21 in 2014; 21 in 2015; 23 in 2016; 19 in 2017",
+   "min_per_env": 5,
+   "max_per_env": 200,
+   "n_snp": 20000,
+   "n_ec": 56,
+   "n_test_env": 19,
+   "n_dev_env": 65,
+   "test_sites_seen": 18
+  },
+  "soynam": {
+   "n_records": 56042,
+   "n_lines": 5143,
+   "n_env": 18,
+   "n_snp": 4082,
+   "n_ec": 32,
+   "n_families": 39
+  }
+ },
+ "env": {
+  "cpu": 4,
+  "ram": 16
+ },
+ "access": {
+  "n_access_log_rows": 5,
+  "by_experiment": {
+   "release_g2f_forward": 1,
+   "release_g2f_forward_reveal": 1,
+   "release_soynam_loeo_reveal": 1,
+   "release_soynam_loeo": 2
+  }
+ }
+}

@@ -1,0 +1,86 @@
+[
+{
+"placeholder": "{{data/g2f/n_records}}",
+"value": "7731"
+},
+{
+"placeholder": "{{data/g2f/n_hybrids}}",
+"value": "707"
+},
+{
+"placeholder": "{{data/g2f/n_env}}",
+"value": "84"
+},
+{
+"placeholder": "{{data/g2f/env_per_year}}",
+"value": "21 in 2014; 21 in 2015; 23 in 2016; 19 in 2017"
+},
+{
+"placeholder": "{{data/g2f/min_per_env}}",
+"value": "5"
+},
+{
+"placeholder": "{{data/g2f/max_per_env}}",
+"value": "200"
+},
+{
+"placeholder": "{{data/g2f/n_snp}}",
+"value": "20000"
+},
+{
+"placeholder": "{{data/g2f/n_ec}}",
+"value": "56"
+},
+{
+"placeholder": "{{data/soynam/n_records}}",
+"value": "56042"
+},
+{
+"placeholder": "{{data/soynam/n_lines}}",
+"value": "5143"
+},
+{
+"placeholder": "{{data/soynam/n_env}}",
+"value": "18"
+},
+{
+"placeholder": "{{data/soynam/n_snp}}",
+"value": "4082"
+},
+{
+"placeholder": "{{data/soynam/n_ec}}",
+"value": "32"
+},
+{
+"placeholder": "{{data/g2f/n_dev_env}}",
+"value": "65"
+},
+{
+"placeholder": "{{data/g2f/n_test_env}}",
+"value": "19"
+},
+{
+"placeholder": "{{data/g2f/test_sites_seen}}",
+"value": "18"
+},
+{
+"placeholder": "{{access/n_access_log_rows}}",
+"value": "5"
+},
+{
+"placeholder": "{{supp/access_table}}",
+"value": "1"
+},
+{
+"placeholder": "{{supp/hyper_table}}",
+"value": "2"
+},
+{
+"placeholder": "{{env/cpu}}",
+"value": "4"
+},
+{
+"placeholder": "{{env/ram}}",
+"value": "16"
+}
+]
