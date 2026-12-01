@@ -1,5 +1,6 @@
 """Base learners (point predictors and quantile learners). Hyper-parameters are tuned by inner
 environment-grouped cross-validation on the training environments with the same budget for every learner."""
+import os
 import numpy as np
 from sklearn.linear_model import Ridge, BayesianRidge
 import lightgbm as lgb
@@ -9,6 +10,9 @@ LGB_GRID = [dict(num_leaves=nl, learning_rate=lr, n_estimators=ne, min_child_sam
             for nl, lr, ne, mcs in [(15, 0.05, 300, 20), (31, 0.05, 300, 20), (15, 0.03, 600, 50), (31, 0.03, 600, 50),
                                     (63, 0.05, 300, 50), (7, 0.1, 300, 20), (15, 0.1, 150, 100), (31, 0.02, 900, 100)]]
 TUNING_BUDGET = 8  # configurations per learner
+# LightGBM threads: follow OMP_NUM_THREADS when set (avoids oversubscription when several jobs share the CPU; predictions
+# are identical across thread counts, checked 2026-12-01), else 4 as in all earlier runs.
+LGB_THREADS = int(os.environ.get("GXECP_LGB_THREADS", os.environ.get("OMP_NUM_THREADS", 4)))
 
 
 class RidgeModel:
@@ -31,7 +35,7 @@ class LGBModel:
         self.kw, self.seed, self.objective, self.alpha = kw, seed, objective, alpha
 
     def fit(self, X, y):
-        p = dict(self.kw, random_state=self.seed, n_jobs=4, verbose=-1, subsample=0.8, subsample_freq=1,
+        p = dict(self.kw, random_state=self.seed, n_jobs=LGB_THREADS, verbose=-1, subsample=0.8, subsample_freq=1,
                  colsample_bytree=0.8, objective=self.objective)
         if self.alpha is not None:
             p["alpha"] = self.alpha

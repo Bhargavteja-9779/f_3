@@ -170,3 +170,7 @@ adequate and the conformal layer adds nothing when the LMM is the predictor).
 - 2026-12-01: ridge tuning (models.tune) reuses one Gram matrix per inner fold for all 8 penalties; solutions are
   mathematically identical to sklearn Ridge(cholesky) (tests/test_ridge_path.py; on G2F development data the selected
   penalty is identical and the inner MSE differs by 5e-13). Compute only; adopted before any SoyNAM fold finished.
+- 2026-12-01 (session 4): LightGBM thread count now follows OMP_NUM_THREADS (models.LGB_THREADS; previously fixed at 4).
+  With several jobs sharing 4 cores, 4 threads per fit caused severe oversubscription (432 s vs 3.2 s per quantile fit).
+  Predictions are identical across 1, 2 and 4 threads (max abs difference 0.0 on a test problem). Compute only; running
+  SoyNAM jobs were restarted from their fold checkpoints.

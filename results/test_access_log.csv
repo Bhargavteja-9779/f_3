@@ -17,3 +17,6 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-01T22:41:26.447249+00:00,c530de6,0.1.0,secondary_sens_soynam,"prereg-v1_secondary_frozen_code"
 2026-12-01T22:43:14.351777+00:00,480d986,0.1.0,release_soynam_loeo,"prereg-v1_release_run_frozen_code"
 2026-12-01T22:44:15.797792+00:00,f4748e4,0.1.0,secondary_cv00_soynam,"prereg-v1_secondary_frozen_code"
+2026-12-01T23:25:55.583979+00:00,7d845ad,0.1.0,release_soynam_loeo,"prereg-v1_release_run_frozen_code"
+2026-12-01T23:25:55.752636+00:00,7d845ad,0.1.0,secondary_cv00_soynam,"prereg-v1_secondary_frozen_code"
+2026-12-01T23:25:55.786100+00:00,7d845ad,0.1.0,release_soynam_loeo_reveal,"prereg-v1_release_run_frozen_code"
