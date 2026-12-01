@@ -56,6 +56,9 @@ def main():
     out = {}
     cs = load("calsize")
     if cs:
+        for r in cs:  # pre-registered grid {10,20,30,40,all}; 'all' = every training group of that fold
+            if r["n_groups"] not in (10, 20, 30, 40):
+                r["n_groups"] = "all"
         out["calsize"] = mean_sd(cs, "n_groups"); out["calsize_units"] = len(cs)
     pm = load("permec_dev")
     if pm:

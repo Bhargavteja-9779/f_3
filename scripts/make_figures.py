@@ -23,7 +23,10 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.spines.
 MM = 1 / 25.4
 TITLES = {"release_g2f_forward": "G2F maize, new year (2017, locked test)",
           "release_soynam_loeo": "SoyNAM soybean, leave-one-environment-out (external)",
-          "dev_g2f": "G2F maize, random new environments (development CV)"}
+          "dev_g2f": "G2F maize, random new environments (development CV)",
+          "release_g2f_forward_reveal": "G2F maize, new year 2017 (locked test)",
+          "release_soynam_loeo_reveal": "SoyNAM soybean, leave-one-environment-out (external)",
+          "dev_g2f_reveal": "G2F maize, development CV"}
 
 
 def save(fig, name):
@@ -106,13 +109,77 @@ def fig_tradeoff(M, exps, lr="rn_ridge", tg="absolute", name="fig4_tradeoff"):
     fig.tight_layout(rect=(0, 0.05, 1, 1)); save(fig, name)
 
 
+def fig_reveal(M, bases, name="fig5_check_informed"):
+    """Amendment 1: coverage, per-environment guarantee rate and interval score against k revealed entries."""
+    bases = [b for b in bases if any(k.startswith(b + "_k") for k in M)]
+    if not bases:
+        return
+    ks = [1, 3, 5, 10]
+    meths = [("CHK-E-TOL-CV", "Environment-level", "-"), ("CHK-E-CVplus", "Environment-level", "--"),
+             ("CHK-LMM", "Model-based", "-"), ("CHK-R-CVplus", "Row-level", "-")]
+    fig, axes = plt.subplots(len(bases), 3, figsize=(180 * MM, 55 * MM * len(bases)), squeeze=False)
+    for r, b in enumerate(bases):
+        for c, (met, lab) in enumerate([("coverage_env_mean", "Mean coverage"),
+                                        ("env_guarantee_rate", "Env. with coverage ≥ 0.90"),
+                                        ("interval_score_env_mean", "Mean interval score")]):
+            ax = axes[r][c]
+            for m, fam, ls in meths:
+                ys = [M[f"{b}_k{k}"]["rn_ridge"]["absolute"].get(m, {}).get(met, np.nan) for k in ks]
+                ax.plot(ks, ys, ls, marker=MRK[fam], color=COL[fam], ms=3.5, lw=1, label=m)
+                if met in ("coverage_env_mean",):
+                    lo = [M[f"{b}_k{k}"]["rn_ridge"]["absolute"].get(m, {}).get(met + "_ci", [np.nan] * 2)[0] for k in ks]
+                    hi = [M[f"{b}_k{k}"]["rn_ridge"]["absolute"].get(m, {}).get(met + "_ci", [np.nan] * 2)[1] for k in ks]
+                    ax.fill_between(ks, lo, hi, color=COL[fam], alpha=0.08, lw=0)
+            for ref, fam in [("E-TOL-CV (k=0)", "Environment-level"), ("LMM-SEP (k=0)", "Model-based")]:
+                v = M[f"{b}_k5"]["rn_ridge"]["absolute"].get(ref, {}).get(met)
+                if v is not None:
+                    ax.axhline(v, color=COL[fam], lw=0.7, ls=":")
+            if met != "interval_score_env_mean":
+                ax.axhline(0.9, color="#191919", lw=0.6)
+            ax.set_xticks(ks); ax.set_xlabel("Revealed entries in the new trial (k)"); ax.set_ylabel(lab)
+            if c == 0:
+                ax.set_title(TITLES.get(b, b), loc="left", fontsize=8)
+    h, l = axes[0][0].get_legend_handles_labels()
+    fig.legend(h, l, loc="lower center", ncol=4, frameon=False, bbox_to_anchor=(0.5, -0.03))
+    fig.tight_layout(rect=(0, 0.05, 1, 1)); save(fig, name)
+
+
+def fig_calsize(name="figS4_calibration_size"):
+    f = RES / "secondary_summary.json"
+    if not f.exists():
+        return
+    S = json.load(open(f)).get("calsize")
+    if not S:
+        return
+    ns = sorted(S, key=lambda n: 999 if n == "all" else int(n))
+    fams = {"E-TOL-CV": "Environment-level", "E-CVplus": "Environment-level", "EW-TOL-CV": "Environment-level", "LMM-SEP": "Model-based"}
+    sty = {"E-TOL-CV": "-", "E-CVplus": "--", "EW-TOL-CV": ":", "LMM-SEP": "-"}
+    fig, axes = plt.subplots(1, 3, figsize=(180 * MM, 55 * MM))
+    for ax, (met, lab) in zip(axes, [("coverage_env_mean", "Mean coverage"), ("env_guarantee_rate", "Env. with coverage ≥ 0.90"),
+                                     ("width_env_mean", "Mean width")]):
+        for m, fam in fams.items():
+            mu = [S[n][m][met]["mean"] for n in ns]; sd = [S[n][m][met]["sd"] for n in ns]
+            x = list(range(len(ns)))
+            ax.errorbar(x, mu, yerr=sd, fmt=sty[m], marker=MRK[fam], color=COL[fam], ms=3, lw=1, capsize=2, label=m)
+        if met != "width_env_mean":
+            ax.axhline(0.9, color="#191919", lw=0.6)
+        ax.set_xticks(range(len(ns))); ax.set_xticklabels(ns)
+        ax.set_xlabel("Training environment groups"); ax.set_ylabel(lab)
+    h, l = axes[0].get_legend_handles_labels()
+    fig.legend(h, l, loc="lower center", ncol=4, frameon=False, bbox_to_anchor=(0.5, -0.06))
+    fig.tight_layout(rect=(0, 0.07, 1, 1)); save(fig, name)
+
+
 def main():
     M = json.load(open(RES / "metrics.json")); pe = pd.read_csv(RES / "per_env_seed_avg.csv")
-    rel = ["release_g2f_forward", "release_soynam_loeo"]
+    rel = [e for e in ["release_g2f_forward", "release_soynam_loeo"] if e in M]
     fig_coverage(M, rel); fig_env_coverage(pe, rel); fig_tradeoff(M, rel)
     fig_coverage(M, ["dev_g2f"], name="figS1_dev_coverage"); fig_env_coverage(pe, ["dev_g2f"], name="figS2_dev_env_coverage")
     for tg in ("centred",):
         fig_coverage(M, rel + ["dev_g2f"], tg=tg, name=f"figS3_coverage_{tg}")
+    fig_reveal(M, ["release_g2f_forward_reveal", "release_soynam_loeo_reveal"])
+    fig_reveal(M, ["dev_g2f_reveal"], name="figS5_check_informed_dev")
+    fig_calsize()
     print("figures:", sorted(p.name for p in FIG.glob("*.png")))
 
 
