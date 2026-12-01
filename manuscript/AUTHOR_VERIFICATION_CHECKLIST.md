@@ -12,3 +12,6 @@
 - [ ] Choose the specialty section at submission (Technical Advances in Plant Science vs Plant Breeding) and write the 200-word scope statement.
 - [ ] Suggest reviewers with no conflicts of interest.
 - [ ] Confirm the manuscript has not been submitted elsewhere and that no sibling project (f_1, f_2, f_4, ...) overlaps it.
+- [ ] References verified only via web-search summaries because doi.org/Crossref were blocked in the session (gneiting2007, ke2017, duchi2024, song2017, diers2018): resolve each DOI yourself. Decide whether to also cite Sarzaeim et al. (2022, J. Exp. Bot., 10.1093/jxb/erac146) for the G2F release; its link to the Zenodo record was not confirmed.
+- [ ] Note that the ridge penalty selected on SoyNAM folds sits at the upper end of the pre-registered grid (alpha = 1e6); check that the Methods/Limitations describe this.
+- [ ] Confirm the abstract word limit for the chosen article type in the submission system (draft is ~260 words).
