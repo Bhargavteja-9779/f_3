@@ -958,5 +958,17 @@
 {
 "placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/E-TOL/env_guarantee_rate_ci/1|pct}}",
 "value": "97"
+},
+{
+"placeholder": "{{data/g2f/n_dev_env}}",
+"value": "65"
+},
+{
+"placeholder": "{{data/g2f/n_test_env}}",
+"value": "19"
+},
+{
+"placeholder": "{{data/soynam/n_env}}",
+"value": "18"
 }
 ]
