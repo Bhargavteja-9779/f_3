@@ -7,22 +7,25 @@
 - Pre-registration (prereg-v1 = 0130f09) + Amendment 1 (check-informed intervals, 9faa2b0) — both before release runs.
 - E1 dev_g2f complete (20 units). Enviromic diagnostic: EC do not predict env error scale -> RQ3 likely null.
 ## Running (session 3, background; logs /tmp/claude-0/q_*.log, s_*.log, queue.log)
-- Q1: dev_g2f_reveal (E9) -> release_soynam_loeo_reveal (E11). Q2: release_soynam_loeo (E3). Q3: secondary calsize (E4) -> permec_dev (E6 dev).
-- scripts/autocommit.sh commits+pushes results/ every 15 min. If the session dies, rerun (DONE units / existing JSON are skipped):
+- Q1: dev_g2f_reveal (E9) -> release_soynam_loeo_reveal (E11). Q2: release_soynam_loeo (E3, restarted with fold checkpoints).
+- Q3: secondary calsize (E4) -> permec_dev (E6 dev). Q4: dev_g2f_lmmbase (E12) -> release_g2f_forward_lmmbase (E13, post hoc) -> release_soynam_loeo_lmmbase (E14, confirmatory).
+- scripts/autocommit.sh commits+pushes results/ every 15 min (incl. fold_k.json checkpoints). If the session dies, rerun:
   `scripts/run_queue.sh "dev_g2f_reveal release_soynam_loeo_reveal"`; `scripts/run_queue.sh release_soynam_loeo`;
-  `scripts/run_secondary_queue.sh "calsize permec_dev"`; then `scripts/run_secondary_queue.sh "sens_g2f sens_soynam cv00_soynam"`.
-- NOTE: get_data.py now also builds data/processed/*.npz (was missing; required by run_all.py).
-- J.2b real reviewer patterns: subagent writing REVIEW/real_reviewer_patterns.md.
+  `NT=1 scripts/run_queue.sh "dev_g2f_lmmbase release_g2f_forward_lmmbase release_soynam_loeo_lmmbase"`;
+  `scripts/run_secondary_queue.sh "calsize permec_dev"`; then `scripts/run_secondary_queue.sh "sens_g2f sens_soynam cv00_soynam"`;
+  plus `nohup setsid scripts/autocommit.sh &`. SoyNAM folds take ~10+ min each under 4-job contention (18 folds/unit).
+## Done this session
+- get_data.py builds processed arrays; Amendment 2 (LMM-centred env-level conformal) registered ec85c43 BEFORE any SoyNAM result.
+- Introduction, Methods (prior), statements drafted (manuscript/source); number pipeline: data_summary.py -> render_manuscript.py -> check_numbers.py (passes); style_lint passes.
+- Figure 1 (design schematic); aggregate_secondary.py; analysis_distance.py (RQ5); REVIEW/real_reviewer_patterns.md (23 sources).
 ## Next three actions
-1. Run SoyNAM external: `scripts/run_queue.sh "release_soynam_loeo release_soynam_loeo_reveal"`.
-   Estimate (permuted-label timing, contention-free guess): ~200 s per LOEO split -> ~1 h per seed unit; ~12 h total.
-   Run seed-by-seed across sessions (resume is automatic).
-2. Secondary analyses: scripts/run_secondary.py exists (E4-E8); E4/E6-dev running; E5/E6/E7/E8 release analyses (sens_g2f, sens_soynam, cv00_soynam) to run after primary queues.
-3. aggregate.py -> make_tables.py -> make_figures.py; then write manuscript (Part H/I) and start review rounds (J).
+1. When runs finish: `python scripts/aggregate.py && python scripts/aggregate_secondary.py && python scripts/analysis_distance.py && python scripts/make_tables.py && python scripts/make_figures.py`.
+2. Add figures for reveal-k curve, calsize curve, LMM-centred comparison; update Methods with Amendment 2; write Results (by RQ) and Discussion with placeholders; Abstract; title (H.2).
+3. Build DOCX, then benchmark gate (b) and start review rounds R0-R13 with fresh subagents (J), using REVIEW/real_reviewer_patterns.md.
 ## Known problems
 - REML s2ENV differs ~0.03% between session 2 and 3 (759.61 vs 759.86, E9 seed0 fold0), likely BLAS thread count; report as numerical tolerance.
 - Tag pushes refused by proxy (403): tags local, recorded in STATE/tags.md.
-- J.2b real-reviewer-pattern agent hit the usage limit mid-run; REVIEW/real_reviewer_patterns.md may be partial or absent — redo before R1.
+- J.2b done (OpenReview reviews not retrievable: bot challenge). Subagent created a personal cloud environment 'f_3' allowing review hosts (user-approved).
 - G2F yield unit unverified (range consistent with bu/acre); SoyNAM coordinates assumed.
 ## HUMAN BLOCKERS
 - None.
