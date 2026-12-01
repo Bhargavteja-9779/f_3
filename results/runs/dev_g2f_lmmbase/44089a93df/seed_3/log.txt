@@ -1,2 +1,5 @@
 fold 0: 69.3s {'n_train': 4892, 'n_test': 1579, 'learner': 'lmm', 'seed': 3, 'target': 'absolute', 'lmm_var_components': {'s2e': 572.9901227116591, 's2ENV': 1083.8425808055626, 'converged': True}, 'n_cal_env_split': 16}
 fold 1: 74.0s {'n_train': 5202, 'n_test': 1269, 'learner': 'lmm', 'seed': 3, 'target': 'absolute', 'lmm_var_components': {'s2e': 571.5780994024503, 's2ENV': 920.884967191722, 'converged': True}, 'n_cal_env_split': 15}
+fold 2: 68.9s {'n_train': 5040, 'n_test': 1431, 'learner': 'lmm', 'seed': 3, 'target': 'absolute', 'lmm_var_components': {'s2e': 592.2063372371624, 's2ENV': 961.1554968525337, 'converged': True}, 'n_cal_env_split': 16}
+fold 3: 74.6s {'n_train': 5363, 'n_test': 1108, 'learner': 'lmm', 'seed': 3, 'target': 'absolute', 'lmm_var_components': {'s2e': 539.1046390919056, 's2ENV': 950.2392804614128, 'converged': True}, 'n_cal_env_split': 15}
+fold 4: 64.6s {'n_train': 5387, 'n_test': 1084, 'learner': 'lmm', 'seed': 3, 'target': 'absolute', 'lmm_var_components': {'s2e': 596.1877200320347, 's2ENV': 897.2358421912065, 'converged': True}, 'n_cal_env_split': 16}
