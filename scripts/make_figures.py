@@ -26,7 +26,10 @@ TITLES = {"release_g2f_forward": "G2F maize, new year (2017, locked test)",
           "dev_g2f": "G2F maize, random new environments (development CV)",
           "release_g2f_forward_reveal": "G2F maize, new year 2017 (locked test)",
           "release_soynam_loeo_reveal": "SoyNAM soybean, leave-one-environment-out (external)",
-          "dev_g2f_reveal": "G2F maize, development CV"}
+          "dev_g2f_reveal": "G2F maize, development CV",
+          "release_g2f_forward_lmmbase": "G2F maize, new year 2017 (post hoc)",
+          "release_soynam_loeo_lmmbase": "SoyNAM soybean (external, confirmatory)",
+          "dev_g2f_lmmbase": "G2F maize, development CV"}
 
 
 def save(fig, name):
@@ -170,6 +173,33 @@ def fig_calsize(name="figS4_calibration_size"):
     fig.tight_layout(rect=(0, 0.07, 1, 1)); save(fig, name)
 
 
+def fig_lmmbase(pe, exps, name="fig6_lmm_centred"):
+    """Amendment 2: per-environment coverage when every interval is centred on the same REML mixed-model prediction."""
+    exps = [e for e in exps if ((pe.experiment == e) & (pe.learner == "lmm")).any()]
+    if not exps:
+        return
+    meths = [("LMM-R-CVplus", "Row-level"), ("LMM-SEP", "Model-based"), ("LMM-E-CVplus", "Environment-level"),
+             ("LMM-E-TOL", "Environment-level"), ("LMM-E-TOL-CV", "Environment-level")]
+    fig, axes = plt.subplots(1, len(exps), figsize=(180 * MM, 70 * MM), squeeze=False, sharey=True)
+    rng = np.random.default_rng(0)
+    for ax, e in zip(axes[0], exps):
+        d = pe[(pe.experiment == e) & (pe.learner == "lmm") & (pe.target == "absolute")]
+        for i, (m, fam) in enumerate(meths):
+            v = d[d.method == m]["coverage"].to_numpy()
+            if not len(v):
+                continue
+            ax.plot(i + rng.uniform(-0.18, 0.18, len(v)), v, MRK[fam], color=COL[fam], ms=3, alpha=0.6, mew=0)
+            rate = np.mean(v >= 0.9)
+            ax.plot([i - 0.3, i + 0.3], [v.mean()] * 2, color="#191919", lw=1.2)
+            ax.text(i, 1.03, f"{100 * rate:.0f}%", ha="center", fontsize=7, color="#191919")
+        ax.axhline(0.9, color="#666666", lw=0.8, ls="--")
+        ax.set_xticks(range(len(meths))); ax.set_xticklabels([m for m, _ in meths], rotation=30, ha="right")
+        ax.set_ylim(-0.02, 1.08); ax.set_title(TITLES.get(e, e), fontsize=8, loc="left")
+        ax.grid(axis="y", color="#e6e6e6", lw=0.5); ax.set_axisbelow(True)
+    axes[0][0].set_ylabel("Coverage of each test environment")
+    fig.tight_layout(); save(fig, name)
+
+
 def main():
     M = json.load(open(RES / "metrics.json")); pe = pd.read_csv(RES / "per_env_seed_avg.csv")
     rel = [e for e in ["release_g2f_forward", "release_soynam_loeo"] if e in M]
@@ -180,6 +210,7 @@ def main():
     fig_reveal(M, ["release_g2f_forward_reveal", "release_soynam_loeo_reveal"])
     fig_reveal(M, ["dev_g2f_reveal"], name="figS5_check_informed_dev")
     fig_calsize()
+    fig_lmmbase(pe, ["release_g2f_forward_lmmbase", "release_soynam_loeo_lmmbase", "dev_g2f_lmmbase"])
     print("figures:", sorted(p.name for p in FIG.glob("*.png")))
 
 

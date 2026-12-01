@@ -3,8 +3,8 @@
 cd "$(dirname "$0")/.."
 for exp in $1; do
   extra=""; case "$exp" in release_*) extra="--release --reason prereg-v1_release_run_frozen_code";; esac
-  OMP_NUM_THREADS=${NT:-2} OPENBLAS_NUM_THREADS=${NT:-2} MKL_NUM_THREADS=${NT:-2} python3 run_all.py --mode full --experiment "$exp" $extra >> "/tmp/claude-0/q_$exp.log" 2>&1
-  echo "$(date -u +%FT%H:%MZ) finished $exp (exit $?)" >> /tmp/claude-0/queue.log
+  OMP_NUM_THREADS=${NT:-2} OPENBLAS_NUM_THREADS=${NT:-2} MKL_NUM_THREADS=${NT:-2} python3 run_all.py --mode full --experiment "$exp" $extra >> "/tmp/claude-0/q_$exp.log" 2>&1; rc=$?
+  echo "$(date -u +%FT%H:%MZ) finished $exp (exit $rc)" >> /tmp/claude-0/queue.log
   git add results/ && git commit -qm "[P9.3] results: $exp
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

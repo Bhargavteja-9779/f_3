@@ -76,7 +76,7 @@
  "release_g2f_forward_lmmbase": {
   "lmm": {
    "absolute": {
-    "rmse": 44.29227614586224,
+    "rmse": 44.29227614586223,
     "within_env_r_mean": 0.39305412838751147,
     "lmm_rmse": null,
     "lmm_within_env_r_mean": null

@@ -16,3 +16,4 @@
 - 2026-12-01T22:05Z User asked to stop (usage limit). All jobs killed; partial results and checkpoints committed. Resume per HANDOFF.
 - 2026-12-01T22:23Z Resumed (session 4) on claude/charming-curie-xsxuy0 after ff-merge of adoring-mendel; allowlisted zenodo/CRAN on Default env; data rebuilt (checksums ok); verify_state OK; 9 tests pass. Queues relaunched; calsize done.
 - 2026-12-01T22:33Z Results 3.3-3.8 (G2F) and Discussion drafted; secondary calsize/permec_dev/sens_g2f done; E12 done; E13 running; SoyNAM ~6 min/fold.
+- 2026-12-01T22:41Z sens_soynam OOM-killed after 3 folds (6.4 GB; concurrent with aggregate); relaunched sens_soynam -> cv00_soynam; queue scripts now log the real exit code.
