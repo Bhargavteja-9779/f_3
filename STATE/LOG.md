@@ -15,3 +15,4 @@
 - 2026-12-01T21:34Z Amendment 2 (LMM-centred env-level conformal, E12-E14) registered (ec85c43) before any SoyNAM result; queue Q4 started. Intro draft, number pipeline (render_manuscript/check_numbers), aggregate_secondary added.
 - 2026-12-01T22:05Z User asked to stop (usage limit). All jobs killed; partial results and checkpoints committed. Resume per HANDOFF.
 - 2026-12-01T22:23Z Resumed (session 4) on claude/charming-curie-xsxuy0 after ff-merge of adoring-mendel; allowlisted zenodo/CRAN on Default env; data rebuilt (checksums ok); verify_state OK; 9 tests pass. Queues relaunched; calsize done.
+- 2026-12-01T22:33Z Results 3.3-3.8 (G2F) and Discussion drafted; secondary calsize/permec_dev/sens_g2f done; E12 done; E13 running; SoyNAM ~6 min/fold.

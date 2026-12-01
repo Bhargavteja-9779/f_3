@@ -814,5 +814,81 @@
 {
 "placeholder": "{{dist/dev_g2f/rn_ridge/absolute/LMM-SEP/p|.2f}}",
 "value": "0.04"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/QGBM/coverage_env_mean|pct}}",
+"value": "58"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/R-CQR/coverage_env_mean|pct}}",
+"value": "67"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/R-CQR/env_guarantee_rate|pct}}",
+"value": "26"
+},
+{
+"placeholder": "{{diag/share_of_mse_from_env_bias|pct}}",
+"value": "46"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/LMM-SEP/coverage_env_mean|.2f}}",
+"value": "0.88"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/LMM-SEP/env_guarantee_rate|pct}}",
+"value": "68"
+},
+{
+"placeholder": "{{metrics/dev_g2f_lmmbase/lmm/absolute/LMM-SEP/env_guarantee_rate|pct}}",
+"value": "63"
+},
+{
+"placeholder": "{{sec/calsize/all/LMM-SEP/env_guarantee_rate/mean|pct}}",
+"value": "64"
+},
+{
+"placeholder": "{{metrics/dev_g2f_lmmbase/lmm/absolute/LMM-SEP/env_guarantee_rate|pct}}",
+"value": "63"
+},
+{
+"placeholder": "{{metrics/dev_g2f_lmmbase/lmm/absolute/LMM-E-TOL-CV/env_guarantee_rate|pct}}",
+"value": "91"
+},
+{
+"placeholder": "{{metrics/dev_g2f_lmmbase/lmm/absolute/LMM-E-TOL-CV/width_env_mean|.0f}}",
+"value": "193"
+},
+{
+"placeholder": "{{metrics/dev_g2f_lmmbase/lmm/absolute/LMM-SEP/width_env_mean|.0f}}",
+"value": "137"
+},
+{
+"placeholder": "{{diag/spearman_pred_vs_actual_env_rmse|.2f}}",
+"value": "-0.03"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward_reveal_k5/rn_ridge/absolute/CHK-E-TOL-CV/env_guarantee_rate|pct}}",
+"value": "95"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward_reveal_k5/rn_ridge/absolute/E-TOL-CV (k=0)/width_env_mean|.0f}}",
+"value": "170"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward_reveal_k5/rn_ridge/absolute/CHK-E-TOL-CV/width_env_mean|.0f}}",
+"value": "133"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/E-TOL/n_env}}",
+"value": "19"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/E-TOL/env_guarantee_rate_ci/0|pct}}",
+"value": "60"
+},
+{
+"placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/E-TOL/env_guarantee_rate_ci/1|pct}}",
+"value": "97"
 }
 ]
