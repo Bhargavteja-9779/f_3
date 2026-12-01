@@ -1206,5 +1206,46 @@
     }
    }
   }
+ },
+ "dev_g2f_lmmbase": {
+  "lmm": {
+   "absolute": {
+    "LMM-E-CVplus": {
+     "n_env": 65,
+     "spearman_rho": -0.2804222029349342,
+     "p": 0.023661965933155803,
+     "coverage_far_third": 0.8751866406958307,
+     "coverage_near_two_thirds": 0.9359274752397512
+    },
+    "LMM-E-TOL": {
+     "n_env": 65,
+     "spearman_rho": -0.3504898629788959,
+     "p": 0.004205654358176496,
+     "coverage_far_third": 0.9418128765389852,
+     "coverage_near_two_thirds": 0.984420657577878
+    },
+    "LMM-E-TOL-CV": {
+     "n_env": 65,
+     "spearman_rho": -0.22440888003193066,
+     "p": 0.07231432884769445,
+     "coverage_far_third": 0.9343581853089837,
+     "coverage_near_two_thirds": 0.9777534610192586
+    },
+    "LMM-R-CVplus": {
+     "n_env": 65,
+     "spearman_rho": -0.2621974539849482,
+     "p": 0.03486232343050627,
+     "coverage_far_third": 0.577318856321808,
+     "coverage_near_two_thirds": 0.6900482319297293
+    },
+    "LMM-SEP": {
+     "n_env": 65,
+     "spearman_rho": -0.2622379042789172,
+     "p": 0.034833268820651395,
+     "coverage_far_third": 0.8313158912153046,
+     "coverage_near_two_thirds": 0.8910339797723027
+    }
+   }
+  }
  }
 }

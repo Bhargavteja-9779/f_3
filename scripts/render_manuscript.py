@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fill {{namespace/path/...|fmt}} placeholders in manuscript/source/*.md from machine-generated results files (Part I.3).
 Namespaces: data, env, access (results/data_summary.json); metrics (results/metrics.json); stats
-(results/statistics.json, path exp/learner/target/family/A~B/field); point (results/point_summary.json); diag (results/diagnostics/enviromic_diag.json); sec (results/secondary_summary.json); supp (fixed
+(results/statistics.json, path exp/learner/target/family/A~B/field); point (results/point_summary.json); diag (results/diagnostics/enviromic_diag.json); dist (results/distance_analysis.json); sec (results/secondary_summary.json); supp (fixed
 supplement numbering in manuscript/supp_numbering.json). Writes manuscript/build/manuscript.md and a sidecar
 manuscript/build/rendered_values.json (every substituted string with its source path) used by check_numbers.py.
 Fails on any unresolved placeholder."""
@@ -16,7 +16,7 @@ def sources():
     ns = {"data": ds["data"], "env": ds["env"], "access": ds["access"],
           "metrics": json.load(open(ROOT / "results/metrics.json")),
           "stats": json.load(open(ROOT / "results/statistics.json"))}
-    for name, f in [("sec", "results/secondary_summary.json"), ("point", "results/point_summary.json"), ("diag", "results/diagnostics/enviromic_diag.json"), ("supp", "manuscript/supp_numbering.json")]:
+    for name, f in [("sec", "results/secondary_summary.json"), ("point", "results/point_summary.json"), ("diag", "results/diagnostics/enviromic_diag.json"), ("dist", "results/distance_analysis.json"), ("supp", "manuscript/supp_numbering.json")]:
         if (ROOT / f).exists():
             ns[name] = json.load(open(ROOT / f))
     return ns

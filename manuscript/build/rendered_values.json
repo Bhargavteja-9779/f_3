@@ -774,5 +774,45 @@
 {
 "placeholder": "{{sec/sens_g2f/decision/LMM-SEP/precision|pct}}",
 "value": "33"
+},
+{
+"placeholder": "{{dist/release_g2f_forward/rn_ridge/absolute/E-TOL-CV/coverage_far_third|.2f}}",
+"value": "0.78"
+},
+{
+"placeholder": "{{dist/release_g2f_forward/rn_ridge/absolute/E-TOL-CV/coverage_near_two_thirds|.2f}}",
+"value": "0.94"
+},
+{
+"placeholder": "{{dist/release_g2f_forward/rn_ridge/absolute/LMM-SEP/coverage_far_third|.2f}}",
+"value": "0.80"
+},
+{
+"placeholder": "{{dist/release_g2f_forward/rn_ridge/absolute/LMM-SEP/coverage_near_two_thirds|.2f}}",
+"value": "0.93"
+},
+{
+"placeholder": "{{dist/release_g2f_forward/rn_ridge/absolute/E-TOL-CV/n_env}}",
+"value": "19"
+},
+{
+"placeholder": "{{dist/release_g2f_forward/rn_ridge/absolute/E-TOL-CV/spearman_rho|.2f}}",
+"value": "-0.29"
+},
+{
+"placeholder": "{{dist/release_g2f_forward/rn_ridge/absolute/E-TOL-CV/p|.2f}}",
+"value": "0.22"
+},
+{
+"placeholder": "{{dist/dev_g2f/rn_ridge/absolute/E-TOL-CV/spearman_rho|.2f}}",
+"value": "-0.12"
+},
+{
+"placeholder": "{{dist/dev_g2f/rn_ridge/absolute/LMM-SEP/spearman_rho|.2f}}",
+"value": "-0.26"
+},
+{
+"placeholder": "{{dist/dev_g2f/rn_ridge/absolute/LMM-SEP/p|.2f}}",
+"value": "0.04"
 }
 ]
