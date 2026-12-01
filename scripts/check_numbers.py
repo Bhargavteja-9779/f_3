@@ -15,7 +15,7 @@ def strip(text):
     text = re.sub(r"^#+ .*$", " ", text, flags=re.M)                           # headings
     text = re.sub(r"\b(1[89]\d\d|20[0-3]\d)[a-z]?(?=[);,]|\s*[;)])", " ", text)  # citation years (Author, 2017)
     text = re.sub(r"(et al\.,?|and \w+,?|\w+,)\s+(1[89]\d\d|20[0-3]\d)[a-z]?", " ", text)
-    text = re.sub(r"\b(Sections?|Tables?|Figures?|Fig\.|Equations?|Eq\.|S)\s*S?\d+(\.\d+)*", " ", text)
+    text = re.sub(r"\b(Sections?|Tables?|Figures?|Fig\.|Equations?|Eq\.|S)\s*S?\d+(\.\d+)*(\s*(and|,|–|-)\s*S?\d+(\.\d+)*)*", " ", text)
     text = re.sub(r"10\.\d{4,}/\S+", " ", text)                                # DOIs
     text = re.sub(r"\b(commit|record)\s+\S+", " ", text)                       # commit hashes / record ids
     text = re.sub(r"[A-Za-z]+[- ]\d+(\.\d+)+\b", " ", text)                     # versions (SoyNAM 1.6.1, CC-BY-4.0)

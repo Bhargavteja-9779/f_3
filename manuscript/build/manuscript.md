@@ -58,6 +58,21 @@ The environment was the unit of analysis. For each test environment we recorded 
 All code is in Python (NumPy, SciPy, scikit-learn, LightGBM). A single command rebuilds the environment, downloads the data with checksum verification, and regenerates every result, table and figure; a quick mode exercises every code path in under two minutes on a laptop CPU. Experiments ran on 4 CPU cores and 16 GB RAM without a GPU.
 
 
+# 3 Results
+
+## 3.1 Do standard intervals reach nominal coverage in untested environments?
+
+Intervals that treat plots as exchangeable fell well short of 90% coverage when the environment had not been seen. On the locked G2F test year, with the reaction-norm ridge predictor, mean coverage across the 19 test environments was 0.63 for row-level split conformal prediction (95% CI 0.49–0.76), 0.63 for row-level CV+, 0.67 for row-level conformalized quantile regression and 0.58 for uncalibrated quantile boosting (Table 2, Figure 2). The Bayesian ridge interval, which assumes independent residuals, covered 0.66. All of these methods are under-covering by the pre-registered rule (upper 95% confidence limit below 0.90). The mixed-model standard error of prediction, which adds the environment variance to the prediction error variance, came close to the target on average (0.88, 95% CI 0.79–0.95), so by the pre-registered rule it was not under-covering.
+
+Environment-level calibration removed most of the shortfall of the row-level methods. Environment-level split conformal prediction covered 0.87 (95% CI 0.79–0.94) and environment-level CV+ 0.84 (0.72–0.93). Around the same predictor, environment-level CV+ covered more of each test environment than row-level CV+ (Hodges–Lehmann difference 0.18, 95% CI 0.12–0.26; Holm-adjusted p = 0.0000) and than row-level split conformal prediction (0.19, 0.12–0.26). Its coverage did not differ from that of the mixed model (difference -0.02, -0.09–0.01; adjusted p = 0.36). Coverage of the marginal environment-level methods stayed somewhat below 0.90 in the new year, whereas in development cross-validation, where test environments were drawn at random from the same years, environment-level CV+ covered 0.93 (Supplementary Figure S1). A shift between years, which exchangeability of environments does not cover, is the likely cause; we return to this in the Discussion.
+
+## 3.2 How often is an individual new environment covered?
+
+Mean coverage hides large differences between environments (Figure 3). With row-level CV+, only 16% of the G2F test environments reached 90% coverage (Clopper–Pearson 95% CI 3–40%), and the worst environment was covered at 0.04. The mixed-model interval reached 90% in 68% of environments (43–87%; minimum 0.33), similar to environment-level CV+ (63%). The tolerance construction targets this per-environment quantity. Its split version, which carries the exact finite-sample guarantee under exchangeable environments, covered at least 90% of the plots in 84% of test environments (60–97%) and the cross-validated version E-TOL-CV in 74% (49–91%). Both point estimates are below the 90% target; the confidence intervals include it, so the pre-registered failure criterion for H2 (upper limit below 0.90) was not met on this test set, but with 19 environments the evidence for the guarantee is weak. The price of the per-environment target is width: mean interval width was 175 for E-TOL and 170 for E-TOL-CV, against 140 for the mixed model, and the interval score of E-TOL-CV was worse than that of the mixed model (difference 29.8, 95% CI 14.5–40.2; adjusted p = 0.022). Part of this gap is due to the centre of the interval rather than its width, because the mixed model was the more accurate point predictor in this test year (Section 3.5).
+
+<!-- TODO: SoyNAM paragraphs for the two subsections above, from release_soynam_loeo -->
+
+
 # Data availability statement
 
 The G2F data analysed in this study are openly available from Zenodo (record 10.5281/zenodo.6366736, CC-BY-4.0). The SoyNAM data are available from the Comprehensive R Archive Network (package SoyNAM, version 1.6.1). Weather data for SoyNAM environments were obtained from the NASA POWER project (public domain). All code, split definitions, configuration files, run logs and machine-generated results are available at [REPOSITORY URL AND ZENODO DOI TO BE ADDED BY THE AUTHORS].
