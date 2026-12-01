@@ -13,3 +13,4 @@
 - 2026-11-30T09:09Z E10 release (check-informed, G2F 2017): k=5 CHK-E-TOL-CV cov 0.969, env rate 0.95, width 132.7 vs 170.3 (k=0), IS HL -37.6 p_holm 0.0004; CHK-LMM sharper (IS better by 21, p 0.002) but env rate 0.74. Trade-off guarantee vs sharpness.
 - 2026-12-01T21:25Z Resumed (session 3) on claude/adoring-mendel-kz1i1k; env + data rebuilt (checksums ok), verify_state OK, 8 tests pass. Relaunching queues: dev_g2f_reveal -> release_soynam_loeo_reveal (Q1) || release_soynam_loeo (Q2), 2 threads each; autocommit every 15 min.
 - 2026-12-01T21:34Z Amendment 2 (LMM-centred env-level conformal, E12-E14) registered (ec85c43) before any SoyNAM result; queue Q4 started. Intro draft, number pipeline (render_manuscript/check_numbers), aggregate_secondary added.
+- 2026-12-01T22:05Z User asked to stop (usage limit). All jobs killed; partial results and checkpoints committed. Resume per HANDOFF.

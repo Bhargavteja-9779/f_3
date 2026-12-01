@@ -6,7 +6,7 @@
 - Literature matrix (88), novelty map, kill test; benchmark reference set (20) scored; gate v1 (planned) PASSED.
 - Pre-registration (prereg-v1 = 0130f09) + Amendment 1 (check-informed intervals, 9faa2b0) — both before release runs.
 - E1 dev_g2f complete (20 units). Enviromic diagnostic: EC do not predict env error scale -> RQ3 likely null.
-## Running (session 3, background; logs /tmp/claude-0/q_*.log, s_*.log, queue.log)
+## STOPPED by user at end of session 3 (usage limit) — nothing running. Was running (session 3, background; logs /tmp/claude-0/q_*.log, s_*.log, queue.log)
 - Q1: dev_g2f_reveal (E9) -> release_soynam_loeo_reveal (E11). Q2: release_soynam_loeo (E3, restarted with fold checkpoints).
 - Q3: secondary calsize (E4) -> permec_dev (E6 dev). Q4: dev_g2f_lmmbase (E12) -> release_g2f_forward_lmmbase (E13, post hoc) -> release_soynam_loeo_lmmbase (E14, confirmatory).
 - scripts/autocommit.sh commits+pushes results/ every 15 min (incl. fold_k.json checkpoints). If the session dies, rerun:
@@ -14,6 +14,8 @@
   `NT=1 scripts/run_queue.sh "dev_g2f_lmmbase release_g2f_forward_lmmbase release_soynam_loeo_lmmbase"`;
   `scripts/run_secondary_queue.sh "calsize permec_dev"`; then `scripts/run_secondary_queue.sh "sens_g2f sens_soynam cv00_soynam"`;
   plus `nohup setsid scripts/autocommit.sh &`. SoyNAM folds take ~10+ min each under 4-job contention (18 folds/unit).
+## Status at stop
+- E9 dev_g2f_reveal DONE (5 seeds). E12 dev_g2f_lmmbase seeds 0-3 DONE (seed 4 pending). E4 calsize partially done (results/secondary/calsize). E3/E11/E13/E14 not finished (SoyNAM had no completed fold; ~10+ min per fold under load).
 ## Done this session
 - get_data.py builds processed arrays; Amendment 2 (LMM-centred env-level conformal) registered ec85c43 BEFORE any SoyNAM result.
 - Introduction, Methods (prior), statements drafted (manuscript/source); number pipeline: data_summary.py -> render_manuscript.py -> check_numbers.py (passes); style_lint passes.
