@@ -6,6 +6,7 @@
 | dev_g2f             | main_ridge | absolute | 37.724 |          0.34  |     43.161 |              0.351 |
 | dev_g2f             | rn_ridge   | absolute | 37.341 |          0.32  |     43.161 |              0.351 |
 | dev_g2f             | rn_ridge   | centred  | 26.386 |          0.371 |     27.278 |              0.352 |
+| dev_g2f_lmmbase     | lmm        | absolute | 42.994 |          0.354 |    nan     |            nan     |
 | release_g2f_forward | lgbm       | absolute | 41.771 |          0.509 |     44.292 |              0.393 |
 | release_g2f_forward | main_ridge | absolute | 61.127 |          0.267 |     44.292 |              0.393 |
 | release_g2f_forward | rn_ridge   | absolute | 55.337 |          0.32  |     44.292 |              0.393 |

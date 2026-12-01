@@ -26,6 +26,7 @@
 | dev_g2f             | rn_ridge   | centred  | E-CVplus   |      0.922 |        0.74 |    93.6 |            117.8 |
 | dev_g2f             | rn_ridge   | centred  | E-TOL-CV   |      0.958 |        0.91 |   112.8 |            126.3 |
 | dev_g2f             | rn_ridge   | centred  | EWN-TOL-CV |      0.964 |        0.94 |   120.6 |            132.2 |
+| dev_g2f_lmmbase     | lmm        | absolute | LMM-SEP    |      0.871 |        0.63 |   137.4 |            187.9 |
 | release_g2f_forward | lgbm       | absolute | LMM-SEP    |      0.881 |        0.68 |   139.7 |            175.6 |
 | release_g2f_forward | lgbm       | absolute | R-CVplus   |      0.589 |        0.05 |    78.2 |            229.6 |
 | release_g2f_forward | lgbm       | absolute | R-CQR      |      0.674 |        0.26 |    97.2 |            227.4 |

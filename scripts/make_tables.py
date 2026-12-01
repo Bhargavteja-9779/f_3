@@ -8,9 +8,10 @@ from gxecp.utils import ROOT
 RES, TAB = ROOT / "results", ROOT / "tables"
 ORDER = ["CHK-E-CVplus", "CHK-E-TOL-CV", "CHK-R-CVplus", "CHK-LMM", "E-TOL-CV (k=0)", "LMM-SEP (k=0)", "LMM-SEP", "BayesRidge", "Param2L", "QGBM", "R-SCP", "R-CVplus", "R-CQR",
          "E-SCP", "E-CVplus", "E-CQR", "E-TOL", "E-TOL-CV", "EN-SCP", "EN-TOL", "EW-SCP", "EW-TOL", "EWN-SCP",
-         "EWN-TOL", "EN-TOL-CV", "EW-TOL-CV", "EWN-TOL-CV"]
+         "EWN-TOL", "EN-TOL-CV", "EW-TOL-CV", "EWN-TOL-CV",
+         "LMM-R-CVplus", "LMM-E-CVplus", "LMM-E-TOL", "LMM-E-TOL-CV"]
 GROUP = {m: ("Model-based" if m in ("LMM-SEP", "BayesRidge", "Param2L", "CHK-LMM", "LMM-SEP (k=0)") else
-             "Row-level" if m in ("QGBM", "R-SCP", "R-CVplus", "R-CQR", "CHK-R-CVplus") else "Environment-level")
+             "Row-level" if m in ("QGBM", "R-SCP", "R-CVplus", "R-CQR", "CHK-R-CVplus", "LMM-R-CVplus") else "Environment-level")
          for m in ORDER}
 
 
@@ -43,6 +44,33 @@ def save(df, name, caption):
     df.to_csv(TAB / f"{name}.csv", index=False)
     with open(TAB / f"{name}.md", "w") as fh:
         fh.write(f"**{caption}**\n\n" + df.to_markdown(index=False) + "\n")
+
+
+def secondary_tables(SS):
+    """E4 calibration-size curve and E5 alpha x delta sensitivity (from results/secondary_summary.json)."""
+    keys = [("coverage_env_mean", "Coverage", 3), ("env_guarantee_rate", "Env. rate", 2),
+            ("coverage_env_min", "Min env. cov.", 2), ("width_env_mean", "Width", 1),
+            ("interval_score_env_mean", "Interval score", 1)]
+    if "calsize" in SS:
+        rows = []
+        for n, meths in SS["calsize"].items():
+            for m, d in meths.items():
+                r = {"Training env. groups": n, "Method": m}
+                r.update({lab: f"{f(d[k]['mean'], dd)} (SD {f(d[k]['sd'], dd)})" for k, lab, dd in keys})
+                rows.append(r)
+        save(pd.DataFrame(rows), "table_calsize", "Calibration-size curve, G2F development CV (mean and SD over seed x fold)")
+    for ds in ("g2f", "soynam"):
+        g = SS.get(f"sens_{ds}")
+        if not g:
+            continue
+        rows = []
+        for ad, meths in g["grid"].items():
+            a, dl = ad[1:].split("_d")
+            for m, d in meths.items():
+                r = {"alpha": a, "delta": dl, "Method": m}
+                r.update({lab: f(d[k], dd) for k, lab, dd in keys if k in d})
+                rows.append(r)
+        save(pd.DataFrame(rows), f"table_sensitivity_{ds}", f"Sensitivity to alpha and delta ({ds}, reaction-norm ridge)")
 
 
 def main():
@@ -86,6 +114,8 @@ def main():
                                          "p": f(t["p"], 4) if t.get("p") is not None else "NA",
                                          "p (Holm)": f(t["p_holm"], 4) if "p_holm" in t else "NA"})
         save(pd.DataFrame(rows), "table_statistics", "Paired Wilcoxon signed-rank tests over test environments")
+    if (RES / "secondary_summary.json").exists():
+        secondary_tables(json.load(open(RES / "secondary_summary.json")))
     print("tables written:", sorted(p.name for p in TAB.glob("*.md")))
 
 

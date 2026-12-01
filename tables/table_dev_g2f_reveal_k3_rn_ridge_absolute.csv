@@ -1,0 +1,7 @@
+Method,Family,Coverage (env mean),95% CI,Env. with cov. >= 0.90,95% CI (CP),Min env. cov.,Mean width,Interval score,n env,seeds
+CHK-E-CVplus,Environment-level,0.916,"[0.890, 0.938]",0.80,"[0.68, 0.89]",0.30,109.9,143.9,65,5
+CHK-E-TOL-CV,Environment-level,0.953,"[0.930, 0.970]",0.89,"[0.79, 0.96]",0.40,135.6,155.1,65,5
+CHK-R-CVplus,Row-level,0.885,"[0.857, 0.909]",0.54,"[0.41, 0.66]",0.30,96.0,142.7,65,5
+CHK-LMM,Model-based,0.903,"[0.877, 0.924]",0.72,"[0.60, 0.83]",0.30,100.4,134.9,65,5
+E-TOL-CV (k=0),Environment-level,0.972,"[0.960, 0.982]",0.92,"[0.83, 0.97]",0.80,174.3,181.1,65,5
+LMM-SEP (k=0),Model-based,0.866,"[0.817, 0.907]",0.63,"[0.50, 0.75]",0.11,137.2,188.1,65,5
