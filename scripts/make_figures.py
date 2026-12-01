@@ -173,7 +173,7 @@ def fig_calsize(name="figS4_calibration_size"):
     fig.tight_layout(rect=(0, 0.07, 1, 1)); save(fig, name)
 
 
-def fig_lmmbase(pe, exps, name="fig6_lmm_centred"):
+def fig_lmmbase(M, pe, exps, name="fig6_lmm_centred"):
     """Amendment 2: per-environment coverage when every interval is centred on the same REML mixed-model prediction."""
     exps = [e for e in exps if ((pe.experiment == e) & (pe.learner == "lmm")).any()]
     if not exps:
@@ -189,7 +189,7 @@ def fig_lmmbase(pe, exps, name="fig6_lmm_centred"):
             if not len(v):
                 continue
             ax.plot(i + rng.uniform(-0.18, 0.18, len(v)), v, MRK[fam], color=COL[fam], ms=3, alpha=0.6, mew=0)
-            rate = np.mean(v >= 0.9)
+            rate = M[e]["lmm"]["absolute"][m]["env_guarantee_rate"]  # same definition as tables/text
             ax.plot([i - 0.3, i + 0.3], [v.mean()] * 2, color="#191919", lw=1.2)
             ax.text(i, 1.03, f"{100 * rate:.0f}%", ha="center", fontsize=7, color="#191919")
         ax.axhline(0.9, color="#666666", lw=0.8, ls="--")
@@ -210,7 +210,7 @@ def main():
     fig_reveal(M, ["release_g2f_forward_reveal", "release_soynam_loeo_reveal"])
     fig_reveal(M, ["dev_g2f_reveal"], name="figS5_check_informed_dev")
     fig_calsize()
-    fig_lmmbase(pe, ["release_g2f_forward_lmmbase", "release_soynam_loeo_lmmbase", "dev_g2f_lmmbase"])
+    fig_lmmbase(M, pe, ["release_g2f_forward_lmmbase", "release_soynam_loeo_lmmbase", "dev_g2f_lmmbase"])
     print("figures:", sorted(p.name for p in FIG.glob("*.png")))
 
 
