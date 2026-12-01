@@ -45,7 +45,7 @@ def main():
     if em > pages: problems += 1; print(f"EMDASH  {em} em-dashes for ~{pages:.0f} pages (limit 1/page)")
     chains = len(CHAIN.findall(body))
     if chains > 3: problems += 1; print(f"CHAIN   Moreover/Furthermore/Additionally used {chains} times")
-    rq = [s for s in re.findall(r"[^.!?\n]*\?", body) if len(s.split()) > 3 and not s.strip().startswith("#")]
+    rq = [s for s in re.findall(r"[^.!?\n]*\?", re.sub(r"(?m)^#+ .*$", "", body)) if len(s.split()) > 3 and not s.strip().startswith("#")]
     if rq: problems += len(rq); print(f"RHETQ   {len(rq)} question sentences")
     sents = [s for s in re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", body)) if len(s.split()) > 2]
     lens = [len(s.split()) for s in sents]
@@ -56,7 +56,7 @@ def main():
     for o, c in openers.most_common(5):
         if c >= 4: problems += 1; print(f"OPENER  '{o}' starts {c} sentences")
     # Results / Discussion paragraphs without numbers or citations
-    m = re.search(r"\n#+\s*(\d+\s*)?Results\b(.*?)(\n#+\s*(\d+\s*)?Conclusion|\Z)", body, flags=re.S | re.I)
+    m = re.search(r"\n#+\s*(\d+\s*)?Results\b(.*?)(\n#+\s*(\d+\s*)?(Conclusion|Data availability)|\Z)", body, flags=re.S | re.I)
     if m:
         for para in re.split(r"\n\s*\n", m.group(2)):
             p = para.strip()
