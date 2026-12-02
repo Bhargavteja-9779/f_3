@@ -20,10 +20,10 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "STOPPED by user (usage limit, session 6). In the new session pick cloud environment \"f_3\" (allows zenodo.org, cran.r-project.org, api.crossref.org) or create it; then relaunch SoyNAM queues with the RELAUNCH commands in HANDOFF.md (fold checkpoints resume): release_soynam_loeo (rn_ridge abs seeds 0-1 done, seed 2 at 17/18 folds), release_soynam_loeo_reveal (seed 0 done, seed 1 partial), serial heavy: cv00_soynam (450 partial files) -> release_soynam_loeo_lmmbase -> sens_soynam. Then aggregate*, analysis_distance, make_tables, make_figures; fill 7 SoyNAM TODOs; grid-edge count; build_docx; supplementary; benchmark gate (b); reviews R0-R13 (R2 must check Mallick et al. 2026 arXiv:2608.15500 hierarchical CP).",
-  "target_journal": "Frontiers in Plant Science — Technical Advances in Plant Science (provisional section)",
-  "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G×E, CV0)",
-  "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G×E kernels, ridge, GBM",
+  "next_action": "Session 7: SoyNAM queues relaunched per HANDOFF RELAUNCH block (running). When done: aggregate*, analysis_distance, make_tables, make_figures; fill 7 SoyNAM TODOs; grid-edge count; build_docx; supplementary; reviews R0-R13 (R2 must check Mallick et al. 2026 arXiv:2608.15500 hierarchical CP). If jobs are found dead, relaunch per RELAUNCH block.",
+  "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
+  "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
+  "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
   "datasets": [
     "G2F maize hybrids 2014-2017, Improved G2F (Zenodo 10.5281/zenodo.6366736, CC-BY-4.0): 7731 plots, 707 hybrids, 84 environments, 56 EC",
     "SoyNAM soybean RILs (CRAN SoyNAM 1.6.1): 56042 records, 5143 lines, 18 environments 2011-2013; NASA POWER weather"
@@ -37,8 +37,8 @@
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
-  "session_seq": 6,
-  "working_branch": "claude/happy-fermi-90jt0m",
+  "session_seq": 7,
+  "working_branch": "claude/happy-lamport-63rpli",
   "last_commit": null,
-  "updated_utc": "2026-12-02T08:15Z"
+  "updated_utc": "2026-12-02T08:34Z"
 }

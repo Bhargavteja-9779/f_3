@@ -1,4 +1,5 @@
-# HANDOFF (updated 2026-12-02, session 6)
+# HANDOFF (updated 2026-12-02, session 7)
+## Session 7 (branch claude/happy-lamport-63rpli): env "f_3" recreated (new account), data rebuilt, queues relaunched per RELAUNCH block.
 ## STOPPED by user at end of session 6 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 2 units DONE + seed 2 at 17/18 folds; reveal seed 0 DONE + seed 1 partial; lmmbase 1 fold; cv00_soynam 450 partial files; sens_soynam 3 folds.
 - New account: create a personal cloud env 'f_3' allowing zenodo.org, cran.r-project.org, api.crossref.org (via create_environment with switch_session network_only), then get_data.py.

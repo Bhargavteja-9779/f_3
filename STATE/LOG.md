@@ -30,3 +30,4 @@
 - 2026-12-02T07:53Z References expanded 33 -> 59 (subagent; 26 added, all Crossref-verified; 15 DOIs re-checked by lead). build_references/check_numbers OK; style_lint unchanged (4 pre-existing).
 - 2026-12-02T08:08Z Worker restart (~07:58Z, apparently while the session was idle) killed all jobs; checkpoints committed (8848828); queues relaunched.
 - 2026-12-02T08:15Z Stopped by user (usage limit). All jobs killed; checkpoints, partial results and state committed.
+- 2026-12-02T08:34Z Resumed (session 7) on claude/happy-lamport-63rpli after ff-merge of happy-fermi (contains adoring-noether, charming-curie, adoring-mendel). Created personal env 'f_3' (zenodo.org, cran.r-project.org, api.crossref.org; user-approved) and switched. Data rebuilt (checksums ok); verify_state OK; 9 tests pass. SoyNAM queues relaunched.
