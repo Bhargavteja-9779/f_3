@@ -1,4 +1,12 @@
 # HANDOFF (updated 2026-12-02, session 9)
+## STOPPED by user at end of session 9 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
+- Status: release_soynam_loeo 4/15 units DONE + 11 fold checkpoints; reveal 2/5 DONE + 7 folds; lmmbase 5/5 DONE (E14 written up: pre-registered failure condition met); cv00_soynam COMPLETE; sens_soynam 3 folds.
+- Relaunch (2 jobs only; release_soynam_loeo and sens_soynam are heavy ~7 GB):
+    NT=1 nohup setsid scripts/run_queue.sh "release_soynam_loeo_reveal" >/dev/null 2>&1 &
+    NT=1 nohup setsid bash -c 'scripts/run_queue.sh release_soynam_loeo; scripts/run_secondary_queue.sh sens_soynam' >/dev/null 2>&1 &
+    nohup setsid scripts/autocommit.sh >/dev/null 2>&1 &
+- Keep the session active (re-arm a Monitor every 30 min): idle sessions get their worker restarted, which kills the jobs.
+- New account: the environment must allow zenodo.org and cran.r-project.org (and api.crossref.org for references).
 ## Session 9 (branch claude/charming-curie-xsxuy0): ff-merged trusting-galileo (session 8). Default env allows zenodo/CRAN; data rebuilt (checksums ok); verify_state OK; 9 tests pass. Status: release_soynam_loeo 3/15 units DONE; reveal 2/5 DONE; lmmbase 5/5 DONE; cv00_soynam COMPLETE; sens_soynam 3 folds. Relaunched: reveal (light) || release_soynam_loeo -> sens_soynam (heavy chain).
 ## Session 8 (branch claude/trusting-galileo-k9rs13): ff-merged happy-lamport (session 7 died ~10:04Z). Network already allows zenodo/CRAN/crossref; data rebuilt (checksums ok); `pip install -e .` needed for gxecp; verify_state OK; 9 tests pass.
 - 10:55Z relaunched per RELAUNCH block. Status at relaunch: release_soynam_loeo 3/15 units DONE; lmmbase 4/5 DONE (seed 4 at 6/18 folds); reveal 1/5 DONE (seed 1 at 16/18); cv00_soynam COMPLETE; sens_soynam 3 folds.
