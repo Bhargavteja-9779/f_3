@@ -1,4 +1,5 @@
-# HANDOFF (updated 2026-12-02, session 5)
+# HANDOFF (updated 2026-12-02, session 6)
+## Session 6 (branch claude/happy-fermi-90jt0m): env "f_3" recreated in new account; data rebuilt; SoyNAM queues relaunched per RELAUNCH block.
 ## STOPPED by user at end of session 5 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 2 units DONE (rn_ridge abs seeds 0,1) + 6 fold checkpoints; reveal 1 unit DONE (seed 0) + 1 fold; lmmbase 1 fold; cv00_soynam 391 partial files; sens_soynam 3 folds.
 - New account: create/choose a cloud env allowing zenodo.org, cran.r-project.org, api.crossref.org (session 5 used personal env "f_3"; a new account will not have it -> HUMAN BLOCKER only if hosts cannot be allowed: upload data/raw files).
