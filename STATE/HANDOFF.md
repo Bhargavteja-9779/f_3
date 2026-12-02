@@ -1,4 +1,5 @@
-# HANDOFF (updated 2026-12-02, session 4)
+# HANDOFF (updated 2026-12-02, session 5)
+## Session 5 (branch claude/adoring-noether-rlnkeg): personal cloud env "f_3" (zenodo.org + cran.r-project.org) created and used; future sessions should pick environment "f_3". Data rebuilt, checksums ok. SoyNAM queues relaunched per RELAUNCH block below.
 ## STOPPED by user at end of session 4 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo rn_ridge/absolute seed 0 DONE, seed 1 partly checkpointed; reveal seed 0 checkpointed (16 folds); lmmbase 1 fold; cv00_soynam partial (results/secondary/cv00_soynam); sens_soynam 3 folds.
 - New account: the Default environment network allowlist must include zenodo.org and cran.r-project.org for scripts/get_data.py (otherwise HUMAN BLOCKER: upload data/raw files).

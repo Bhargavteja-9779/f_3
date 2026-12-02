@@ -22,3 +22,4 @@
 - 2026-12-01T23:25Z Found LightGBM oversubscription (n_jobs=4 x 4 jobs): 432 s vs 3.2 s per fit. LGB threads now follow OMP_NUM_THREADS (identical predictions). Restarted SoyNAM queues from checkpoints.
 - 2026-12-02T03:51Z Worker restart killed all jobs; checkpoints committed; queues relaunched (fold ~110 s after thread fix).
 - 2026-12-02T03:58Z Stopped by user (usage limit). All jobs killed; checkpoints, partial results and state committed.
+- 2026-12-02T04:56Z Resumed (session 5) on claude/adoring-noether-rlnkeg after ff-merge of charming-curie. New account Default env blocked zenodo/CRAN -> created personal env 'f_3' (zenodo.org, cran.r-project.org; user-approved). Data rebuilt (checksums ok); verify_state OK; 9 tests pass.

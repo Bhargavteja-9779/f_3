@@ -7,7 +7,7 @@ while true; do
     if git add results/ 2>/dev/null && { git diff --cached --quiet || git commit -qm "[P9.3] autocommit finished result units | next: queue continues
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01CVvjt6Y5WWRpgjzjYbfG6Q"; }; then git push -q origin HEAD 2>/dev/null; break; fi
+Claude-Session: https://claude.ai/code/session_01X8Hq3A64qNfkTe89NiZGXe"; }; then git push -q origin HEAD 2>/dev/null; break; fi
     sleep 20
   done
 done
