@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "SoyNAM queues running (session 5); then aggregate*, analysis_distance, make_tables, make_figures; fill SoyNAM TODOs in Results/Discussion/Abstract; verify 6 pending references; DOCX; benchmark gate (b); reviews R0-R13.",
+  "next_action": "STOPPED by user (usage limit, session 5). In the new session pick cloud environment \"f_3\" (allows zenodo.org, cran.r-project.org, api.crossref.org) or allowlist those hosts; then relaunch SoyNAM queues with the RELAUNCH commands in HANDOFF.md (fold checkpoints resume): release_soynam_loeo (seeds 0-1 rn_ridge done), release_soynam_loeo_reveal (seed 0 done), serial heavy: cv00_soynam (partial) -> release_soynam_loeo_lmmbase -> sens_soynam. Then aggregate*, analysis_distance, make_tables, make_figures; fill 7 SoyNAM TODOs; grid-edge count; build_docx; supplementary; benchmark gate (b); reviews R0-R13.",
   "target_journal": "Frontiers in Plant Science — Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G×E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G×E kernels, ridge, GBM",
@@ -40,5 +40,5 @@
   "session_seq": 5,
   "working_branch": "claude/adoring-noether-rlnkeg",
   "last_commit": null,
-  "updated_utc": "2026-12-02T05:07Z"
+  "updated_utc": "2026-12-02T05:12Z"
 }
