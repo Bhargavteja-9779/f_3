@@ -39,3 +39,5 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-02T08:35:29.780216+00:00,21dd5b5,0.1.0,release_soynam_loeo_lmmbase,"prereg-v1_release_run_frozen_code"
 2026-12-02T08:37:48.454150+00:00,d09097a,0.1.0,release_soynam_loeo,"prereg-v1_release_run_frozen_code"
 2026-12-02T09:02:00.501932+00:00,1fcfccd,0.1.0,release_soynam_loeo,"prereg-v1_release_run_frozen_code"
+2026-12-02T15:22:58.879417+00:00,45d8313,0.1.0,release_soynam_loeo_lmmbase,"prereg-v1_release_run_frozen_code"
+2026-12-02T15:22:58.893139+00:00,45d8313,0.1.0,release_soynam_loeo_reveal,"prereg-v1_release_run_frozen_code"

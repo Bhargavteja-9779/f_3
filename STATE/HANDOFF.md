@@ -1,4 +1,6 @@
-# HANDOFF (updated 2026-12-02, session 7)
+# HANDOFF (updated 2026-12-02, session 8)
+## Session 8 (branch claude/trusting-galileo-k9rs13): ff-merged happy-lamport (session 7 died ~10:04Z). Network already allows zenodo/CRAN/crossref; data rebuilt (checksums ok); `pip install -e .` needed for gxecp; verify_state OK; 9 tests pass.
+- 10:55Z relaunched per RELAUNCH block. Status at relaunch: release_soynam_loeo 3/15 units DONE; lmmbase 4/5 DONE (seed 4 at 6/18 folds); reveal 1/5 DONE (seed 1 at 16/18); cv00_soynam COMPLETE; sens_soynam 3 folds.
 ## Session 7 (branch claude/happy-lamport-63rpli): env "f_3" recreated (new account), data rebuilt, queues relaunched per RELAUNCH block.
 - 08:37Z status: release_soynam_loeo rn_ridge abs seeds 0-2 DONE; cv00_soynam COMPLETE (450/450, exit 0); lmmbase running (heavy, then sens_soynam); reveal running. release_soynam_loeo was OOM-killed (exit 137) when lmmbase started -> relaunched ~08:50Z (fold checkpoints resume).
 - 09:06Z release_soynam_loeo OOM-killed again (seed 3 fold 0 peaks 7.6 GB beside lmmbase 6.9 GB). Moved into the serial heavy chain: lmmbase (running) -> release_soynam_loeo -> sens_soynam; reveal runs in parallel (light, 1.6 GB).
