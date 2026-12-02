@@ -1,6 +1,7 @@
 # HANDOFF (updated 2026-12-02, session 6)
 ## Session 6 (branch claude/happy-fermi-90jt0m): env "f_3" recreated in new account; data rebuilt; SoyNAM queues relaunched per RELAUNCH block.
 - 07:46Z queues relaunched + autocommit (every 15 min). New fold checkpoints confirmed by 07:51Z; expect ~4.5 h (release) and ~5.5 h (reveal), then lmmbase and sens_soynam serially. References expanded to 59 (Crossref-verified); rejected candidates incl. Mallick 2026 hierarchical CP (arXiv, unverifiable here) -> R2 should check it.
+- 08:09Z worker restarted ~07:58Z (session idle) and killed jobs; relaunched from checkpoints. Background jobs appear to survive only while the session is active.
 ## STOPPED by user at end of session 5 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 2 units DONE (rn_ridge abs seeds 0,1) + 6 fold checkpoints; reveal 1 unit DONE (seed 0) + 1 fold; lmmbase 1 fold; cv00_soynam 391 partial files; sens_soynam 3 folds.
 - New account: create/choose a cloud env allowing zenodo.org, cran.r-project.org, api.crossref.org (session 5 used personal env "f_3"; a new account will not have it -> HUMAN BLOCKER only if hosts cannot be allowed: upload data/raw files).
