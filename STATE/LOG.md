@@ -20,3 +20,4 @@
 - 2026-12-01T22:43Z release_soynam_loeo_lmmbase OOM-killed after fold 0 (7 GB peak; cgroup limit 14.3 GB). Serialised heavy jobs: sens_soynam -> cv00_soynam -> release_soynam_loeo_lmmbase (scripts/run_after.sh). release_soynam_loeo main_ridge/absolute unit started as separate process (compute-only parallelism; units independent).
 - 2026-12-01T22:44Z sens_soynam OOM-killed again; stopped parallel main_ridge unit (checkpoints kept). Heavy SoyNAM jobs now strictly one at a time beside 2 light release jobs: cv00_soynam -> release_soynam_loeo_lmmbase -> sens_soynam.
 - 2026-12-01T23:25Z Found LightGBM oversubscription (n_jobs=4 x 4 jobs): 432 s vs 3.2 s per fit. LGB threads now follow OMP_NUM_THREADS (identical predictions). Restarted SoyNAM queues from checkpoints.
+- 2026-12-02T03:51Z Worker restart killed all jobs; checkpoints committed; queues relaunched (fold ~110 s after thread fix).

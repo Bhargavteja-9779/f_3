@@ -30,8 +30,14 @@
 - Tag pushes refused by proxy (403): tags local, recorded in STATE/tags.md.
 - J.2b done (OpenReview reviews not retrievable: bot challenge). Subagent created a personal cloud environment 'f_3' allowing review hosts (user-approved).
 - G2F yield unit unverified (range consistent with bu/acre); SoyNAM coordinates assumed.
-## Time estimate (session 4, measured)
-- SoyNAM release fold ~6.5 min with 4 concurrent jobs (LightGBM quantile baselines dominate). release_soynam_loeo = 3 units x 5 seeds x 18 folds = 270 folds (~29 h serial); release_soynam_loeo_reveal = 90 folds (~10 h); release_soynam_loeo_lmmbase = 90 folds (time TBD); sens_soynam/cv00_soynam secondary. When a core frees, split release_soynam_loeo by unit: `python3 run_all.py --mode full --experiment release_soynam_loeo --learner main_ridge --target absolute --release --reason prereg-v1_release_run_frozen_code` (units are independent; DONE/fold checkpoints prevent double work only within a unit, so never run the same unit twice).
+## RELAUNCH after any worker restart / new session (background jobs die; fold checkpoints resume automatically)
+    NT=1 nohup setsid scripts/run_queue.sh "release_soynam_loeo_reveal" >/dev/null 2>&1 &
+    NT=1 nohup setsid scripts/run_queue.sh "release_soynam_loeo" >/dev/null 2>&1 &
+    NT=1 nohup setsid bash -c 'scripts/run_secondary_queue.sh cv00_soynam; scripts/run_queue.sh release_soynam_loeo_lmmbase; scripts/run_secondary_queue.sh sens_soynam' >/dev/null 2>&1 &
+    nohup setsid scripts/autocommit.sh >/dev/null 2>&1 &
+(skip any experiment already DONE; heavy jobs cv00/lmmbase/sens must stay serial: ~7 GB each, limit 14.3 GB)
+## Time estimate (session 4, measured; superseded below)
+- AFTER the LightGBM thread fix (commit 426d14f): SoyNAM release fold ~110 s (rn_ridge) -> release_soynam_loeo ~8 h, reveal ~3 h. BEFORE the fix: SoyNAM release fold ~6.5 min with 4 concurrent jobs (LightGBM quantile baselines dominate). release_soynam_loeo = 3 units x 5 seeds x 18 folds = 270 folds (~29 h serial); release_soynam_loeo_reveal = 90 folds (~10 h); release_soynam_loeo_lmmbase = 90 folds (time TBD); sens_soynam/cv00_soynam secondary. When a core frees, split release_soynam_loeo by unit: `python3 run_all.py --mode full --experiment release_soynam_loeo --learner main_ridge --target absolute --release --reason prereg-v1_release_run_frozen_code` (units are independent; DONE/fold checkpoints prevent double work only within a unit, so never run the same unit twice).
 - Memory (cgroup limit 14.3 GB): sens_soynam, cv00_soynam and release_soynam_loeo_lmmbase need ~7+ GB each; run only ONE of them at a time, with at most 2 other light (~1.7 GB) jobs. Parallel main_ridge unit was stopped for this reason (its fold checkpoints remain and will be resumed by the main release_soynam_loeo process).
 ## HUMAN BLOCKERS
 - None.
