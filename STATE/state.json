@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "Session 7: SoyNAM queues relaunched per HANDOFF RELAUNCH block (running). When done: aggregate*, analysis_distance, make_tables, make_figures; fill 7 SoyNAM TODOs; grid-edge count; build_docx; supplementary; reviews R0-R13 (R2 must check Mallick et al. 2026 arXiv:2608.15500 hierarchical CP). If jobs are found dead, relaunch per RELAUNCH block.",
+  "next_action": "Session 9: SoyNAM queues relaunched (reveal || release_soynam_loeo -> sens_soynam). When done: aggregate*, analysis_distance, grid_edge, make_tables, make_figures; fill SoyNAM TODOs; build_docx; supplementary; reviews R0-R13 (R2 must check Mallick et al. 2026 arXiv:2608.15500).",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -37,8 +37,8 @@
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
-  "session_seq": 8,
-  "working_branch": "claude/trusting-galileo-k9rs13",
+  "session_seq": 9,
+  "working_branch": "claude/charming-curie-xsxuy0",
   "last_commit": null,
-  "updated_utc": "2026-12-02T15:20Z"
+  "updated_utc": "2026-12-02T15:46Z"
 }

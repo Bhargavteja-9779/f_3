@@ -32,3 +32,4 @@
 - 2026-12-02T08:15Z Stopped by user (usage limit). All jobs killed; checkpoints, partial results and state committed.
 - 2026-12-02T08:34Z Resumed (session 7) on claude/happy-lamport-63rpli after ff-merge of happy-fermi (contains adoring-noether, charming-curie, adoring-mendel). Created personal env 'f_3' (zenodo.org, cran.r-project.org, api.crossref.org; user-approved) and switched. Data rebuilt (checksums ok); verify_state OK; 9 tests pass. SoyNAM queues relaunched.
 - 2026-12-02T15:20Z Resumed (session 8) on claude/trusting-galileo-k9rs13 after ff-merge of happy-lamport (session 7 stopped autocommitting at 10:04Z). 4 duplicate sessions launched by user; user chose this one to continue.
+- 2026-12-02T15:46Z Resumed (session 9) on claude/charming-curie-xsxuy0 after ff-merge of trusting-galileo (session 8; no other unmerged branches). Data ok; verify_state OK; 9 tests pass. Relaunching SoyNAM queues.

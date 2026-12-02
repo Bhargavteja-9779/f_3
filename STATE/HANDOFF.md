@@ -1,4 +1,5 @@
-# HANDOFF (updated 2026-12-02, session 8)
+# HANDOFF (updated 2026-12-02, session 9)
+## Session 9 (branch claude/charming-curie-xsxuy0): ff-merged trusting-galileo (session 8). Default env allows zenodo/CRAN; data rebuilt (checksums ok); verify_state OK; 9 tests pass. Status: release_soynam_loeo 3/15 units DONE; reveal 2/5 DONE; lmmbase 5/5 DONE; cv00_soynam COMPLETE; sens_soynam 3 folds. Relaunched: reveal (light) || release_soynam_loeo -> sens_soynam (heavy chain).
 ## Session 8 (branch claude/trusting-galileo-k9rs13): ff-merged happy-lamport (session 7 died ~10:04Z). Network already allows zenodo/CRAN/crossref; data rebuilt (checksums ok); `pip install -e .` needed for gxecp; verify_state OK; 9 tests pass.
 - 10:55Z relaunched per RELAUNCH block. Status at relaunch: release_soynam_loeo 3/15 units DONE; lmmbase 4/5 DONE (seed 4 at 6/18 folds); reveal 1/5 DONE (seed 1 at 16/18); cv00_soynam COMPLETE; sens_soynam 3 folds.
 ## Session 7 (branch claude/happy-lamport-63rpli): env "f_3" recreated (new account), data rebuilt, queues relaunched per RELAUNCH block.
