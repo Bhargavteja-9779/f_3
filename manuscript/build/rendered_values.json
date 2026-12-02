@@ -1020,6 +1020,22 @@
 "value": "97"
 },
 {
+"placeholder": "{{grid/by_run/release_soynam_loeo/rn_ridge/absolute/at_max}}",
+"value": "54"
+},
+{
+"placeholder": "{{grid/by_run/release_soynam_loeo/rn_ridge/absolute/n_folds}}",
+"value": "54"
+},
+{
+"placeholder": "{{grid/by_run/release_g2f_forward/rn_ridge/absolute/at_max}}",
+"value": "0"
+},
+{
+"placeholder": "{{grid/by_run/release_g2f_forward/rn_ridge/absolute/n_folds}}",
+"value": "10"
+},
+{
 "placeholder": "{{data/g2f/n_dev_env}}",
 "value": "65"
 },
