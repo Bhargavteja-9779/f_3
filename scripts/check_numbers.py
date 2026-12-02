@@ -11,6 +11,7 @@ NUM = re.compile(r"(?<![\w.])[-−]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?%?")
 
 
 def strip(text):
+    text = re.sub(r"^# References\s*$.*?(?=^# |\Z)", " ", text, flags=re.M | re.S)  # bibliography only
     text = re.sub(r"⟦[^⟧]*⟧", " ", text)                       # rendered values
     text = re.sub(r"^#+ .*$", " ", text, flags=re.M)                           # headings
     text = re.sub(r"\b(1[89]\d\d|20[0-3]\d)[a-z]?(?=[);,]|\s*[;)])", " ", text)  # citation years (Author, 2017)

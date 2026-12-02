@@ -17,7 +17,7 @@ Genomic prediction is now used routinely to decide which hybrids and lines advan
 
 A point prediction for an untested environment is of limited use to a breeder unless its uncertainty is known. Whether a hybrid's predicted advantage is large enough to act on depends on how wide the plausible range of its yield is, and the cost of a wrong decision is highest precisely in atypical environments, where predictions are least reliable. In plant breeding, uncertainty is almost always expressed through the fitted model: prediction error variances and reliabilities from mixed-model equations (Henderson, 1975; Rio et al., 2022), standard errors of prediction for new locations and years from random-coefficient models on environmental covariates (Buntaran et al., 2021; Ramakers et al., 2026), and posterior credible intervals from Bayesian regression or Bayesian neural networks (Pérez and de los Campos, 2014; Sun et al., 2026). These quantities are correct if the covariance model is correct. Their coverage for environments that were left out of model fitting is, to our knowledge, not evaluated in the plant-breeding literature, and the authors of a recent G×E study for untested rye environments named distribution-free intervals, such as the jackknife+ and conformal inference, as an open need (Eckhoff et al., 2026).
 
-Conformal prediction offers intervals whose coverage holds in finite samples under exchangeability alone, whatever the predictor (Vovk et al., 2005; Lei et al., 2018; Angelopoulos and Bates, 2023). Its standard form treats individual observations as exchangeable. In a multi-environment trial this assumption fails for a new environment: all plots of that environment share one unknown environmental deviation, so the residuals of a new environment are shifted together rather than drawn independently from the pooled residual distribution. Calibration on randomly held-out plots, or the cross-validation-based CV+ (Barber et al., 2021), then measures the much smaller error for environments already seen in training. Statistical work on grouped data provides the remedy in principle: treat groups as the exchangeable units and calibrate across groups (Dunn et al., 2023; Duchi et al., 2024; Lee et al., 2026). Calibration across groups also allows a stronger statement than average coverage. Because environment-level coverage varies widely, a breeder may want to know how likely it is that the new environment itself is covered at the nominal rate, a training-conditional or tolerance-type guarantee (Vovk, 2013; Park et al., 2021) that has not been applied at the environment level. None of these group-level methods has been tested on multi-environment trial data, with genomic predictors, or against mixed-model standard errors.
+Conformal prediction offers intervals whose coverage holds in finite samples under exchangeability alone, whatever the predictor (Vovk et al., 2005; Lei et al., 2018; Angelopoulos and Bates, 2023). Its standard form treats individual observations as exchangeable. In a multi-environment trial this assumption fails for a new environment: all plots of that environment share one unknown environmental deviation, so the residuals of a new environment are shifted together rather than drawn independently from the pooled residual distribution. Calibration on randomly held-out plots, or the cross-validation-based CV+ (Barber et al., 2021), then measures the much smaller error for environments already seen in training. Statistical work on grouped data provides the remedy in principle: treat groups as the exchangeable units and calibrate across groups (Dunn et al., 2023; Duchi et al., 2024; Lee et al., 2026). Calibration across groups also allows a stronger statement than average coverage. Because environment-level coverage varies widely, a breeder may want to know how likely it is that the new environment itself is covered at the nominal rate, a training-conditional or tolerance-type guarantee (Vovk, 2013; Park et al., 2020) that has not been applied at the environment level. None of these group-level methods has been tested on multi-environment trial data, with genomic predictors, or against mixed-model standard errors.
 
 Two further possibilities are specific to breeding. First, enviromic covariates describe how similar a new environment is to the training environments and could be used to weight calibration environments, as in weighted conformal prediction under covariate shift (Tibshirani et al., 2019; Barber et al., 2023). Second, a new trial is rarely completely unobserved: check varieties and early-harvested entries often provide a few yields before predictions for the remaining entries are needed. A few observed entries carry information about the shared environmental deviation, which dominates the error, and mixed models can use them through best linear unbiased prediction of the environment effect. How a distribution-free method should use them while keeping its guarantees, and how it then compares with the mixed model, is unknown.
 
@@ -34,7 +34,7 @@ We used the curated release of the Genomes to Fields (G2F) hybrid trials compile
 
 ### 2.1.2 SoyNAM soybean recombinant inbred lines (2011–2013)
 
-As an external dataset from a different species and breeding design, we used the quality-assured release of the soybean nested association mapping panel (SoyNAM; R package SoyNAM 1.6.1; Song et al., 2017; Diers et al., 2018). Forty bi-parental families share the common parent IA3023. Yield (kg ha⁻¹) was available for ⟦56042⟧ line-by-environment records of ⟦5143⟧ genotyped lines in ⟦18⟧ environments. Markers with a missing rate above 0.50 or a minor allele frequency below 0.05 were removed (⟦4082⟧ SNPs retained) and missing calls were imputed with the family mean. Because exact field coordinates are not published, daily NASA POWER weather was retrieved for the main agronomy research farm of each cooperating state university, from the environment's median planting date for 120 days, and summarised into ⟦32⟧ EC (eight variables × four 30-day periods). This dataset was not used for any development decision.
+As an external dataset from a different species and breeding design, we used the quality-assured release of the soybean nested association mapping panel (SoyNAM; R package SoyNAM 1.6.1, Xavier et al., 2021; Song et al., 2017; Diers et al., 2018). Forty bi-parental families share the common parent IA3023. Yield (kg ha⁻¹) was available for ⟦56042⟧ line-by-environment records of ⟦5143⟧ genotyped lines in ⟦18⟧ environments. Markers with a missing rate above 0.50 or a minor allele frequency below 0.05 were removed (⟦4082⟧ SNPs retained) and missing calls were imputed with the family mean. Because exact field coordinates are not published, daily NASA POWER weather was retrieved for the main agronomy research farm of each cooperating state university, from the environment's median planting date for 120 days, and summarised into ⟦32⟧ EC (eight variables × four 30-day periods). This dataset was not used for any development decision.
 
 ## 2.2 Prediction task and splits
 
@@ -207,3 +207,72 @@ The authors declare that the research was conducted in the absence of any commer
 # Generative AI statement
 
 The authors used generative AI (Claude, Anthropic; model Claude Opus 5.5, accessed through Claude Code in 2026) to help write analysis code, run the computational experiments, search and screen the literature, and draft and edit the manuscript text. All numerical results in the manuscript are generated by scripts from the archived results files. The authors checked the code, the analyses, the cited sources and the full text, and take full responsibility for the content.
+
+
+# References
+
+Angelopoulos, A. N., and Bates, S. (2023). Conformal Prediction: A Gentle Introduction. Foundations and Trends in Machine Learning 16, 494–591. doi: 10.1561/2200000101
+
+Barber, R. F., Candès, E. J., Ramdas, A., and Tibshirani, R. J. (2021). Predictive inference with the jackknife+. The Annals of Statistics 49, 486–507. doi: 10.1214/20-aos1965
+
+Barber, R. F., Candès, E. J., Ramdas, A., and Tibshirani, R. J. (2023). Conformal prediction beyond exchangeability. The Annals of Statistics 51, 816–845. doi: 10.1214/23-aos2276
+
+Buntaran, H., Forkman, J., and Piepho, H. P. (2021). Projecting results of zoned multi-environment trials to new locations using environmental covariates with random coefficient models: accuracy and precision. Theoretical and Applied Genetics 134, 1513–1530. doi: 10.1007/s00122-021-03786-2
+
+Costa-Neto, G., Fritsche-Neto, R., and Crossa, J. (2021). Nonlinear kernels, dominance, and envirotyping data increase the accuracy of genome-based prediction in multi-environment trials. Heredity 126, 92–106. doi: 10.1038/s41437-020-00353-1
+
+Diers, B. W., Specht, J., Rainey, K. M., Cregan, P., Song, Q., Ramasubramanian, V., et al. (2018). Genetic Architecture of Soybean Yield and Agronomic Traits. G3 Genes|Genomes|Genetics 8, 3367–3375. doi: 10.1534/g3.118.200332
+
+Duchi, J. C., Gupta, S., Jiang, K., and Sur, P. (2024). Predictive inference in multi-environment scenarios [Preprint]. arXiv: 2403.16336
+
+Dunn, R., Wasserman, L., and Ramdas, A. (2023). Distribution-Free Prediction Sets for Two-Layer Hierarchical Models. Journal of the American Statistical Association 118, 2491–2502. doi: 10.1080/01621459.2022.2060112
+
+Eckhoff, W., Parat, F., Bracho-Mujica, G., Flamm, C., Bustos-Korts, D., and Piepho, H. P. (2026). Tailoring AI and ML models for genotype-by-environment prediction leveraging environmental covariates: A European rye example. Theoretical and Applied Genetics 139, 206. doi: 10.1007/s00122-026-05280-z
+
+Gneiting, T., and Raftery, A. E. (2007). Strictly Proper Scoring Rules, Prediction, and Estimation. Journal of the American Statistical Association 102, 359–378. doi: 10.1198/016214506000001437
+
+Henderson, C. R. (1975). Best Linear Unbiased Estimation and Prediction under a Selection Model. Biometrics 31, 423. doi: 10.2307/2529430
+
+Heslot, N., Akdemir, D., Sorrells, M. E., and Jannink, J. L. (2014). Integrating environmental covariates and crop modeling into the genomic selection framework to predict genotype by environment interactions. Theoretical and Applied Genetics 127, 463–480. doi: 10.1007/s00122-013-2231-5
+
+Jarquín, D., Crossa, J., Lacaze, X., Du Cheyron, P., Daucourt, J., Lorgeou, J., et al. (2014). A reaction norm model for genomic selection using high-dimensional genomic and environmental data. Theoretical and Applied Genetics 127, 595–607. doi: 10.1007/s00122-013-2243-1
+
+Jarquín, D., Lemes da Silva, C., Gaynor, R. C., Poland, J., Fritz, A., Howard, R., et al. (2017). Increasing Genomic‐Enabled Prediction Accuracy by Modeling Genotype × Environment Interactions in Kansas Wheat. The Plant Genome 10, plantgenome2016.12.0130. doi: 10.3835/plantgenome2016.12.0130
+
+Ke, G., Meng, Q., Finley, T., Wang, T., Chen, W., Ma, W., et al. (2017). "LightGBM: a highly efficient gradient boosting decision tree," in Advances in Neural Information Processing Systems 30 (NeurIPS 2017), 3146–3154.
+
+Lee, Y., Barber, R., and Willett, R. (2026). Distribution-free inference with hierarchical data. ACM Journal of Data Science, 3786352. doi: 10.1145/3786352
+
+Lei, J., G’Sell, M., Rinaldo, A., Tibshirani, R. J., and Wasserman, L. (2018). Distribution-Free Predictive Inference for Regression. Journal of the American Statistical Association 113, 1094–1111. doi: 10.1080/01621459.2017.1307116
+
+Lima, D. C., Washburn, J. D., Varela, J. I., Chen, Q., Gage, J. L., Romay, M. C., et al. (2023). Genomes to Fields 2022 Maize genotype by Environment Prediction Competition. BMC Research Notes 16, 148. doi: 10.1186/s13104-023-06421-z
+
+Lopez-Cruz, M., Crossa, J., Bonnett, D., Dreisigacker, S., Poland, J., Jannink, J. L., et al. (2015). Increased Prediction Accuracy in Wheat Breeding Trials Using a Marker × Environment Interaction Genomic Selection Model. G3 Genes|Genomes|Genetics 5, 569–582. doi: 10.1534/g3.114.016097
+
+Park, S., Bastani, O., Matni, N., and Lee, I. (2020). "PAC confidence sets for deep neural networks via calibrated prediction," in International Conference on Learning Representations (ICLR 2020). arXiv: 2001.00106
+
+Pérez, P., and de los Campos, G. (2014). Genome-Wide Regression and Prediction with the BGLR Statistical Package. Genetics 198, 483–495. doi: 10.1534/genetics.114.164442
+
+Ramakers, J. J. C., Boer, M. P., Hemerik, J., Bustos-Korts, D., Gezan, S. A., Arief, V., et al. (2026). Reduced-rank random regression for improved yield prediction across the Australian wheatbelt. G3: Genes, Genomes, Genetics, jkag272. doi: 10.1093/g3journal/jkag272
+
+Rio, S., Akdemir, D., Carvalho, T., and Isidro y Sánchez, J. (2022). Assessment of genomic prediction reliability and optimization of experimental designs in multi-environment trials. Theoretical and Applied Genetics 135, 405–419. doi: 10.1007/s00122-021-03972-2
+
+Romano, Y., Patterson, E., and Candès, E. (2019). "Conformalized quantile regression," in Advances in Neural Information Processing Systems 32 (NeurIPS 2019). arXiv: 1905.03222
+
+Sarzaeim, P., Munoz-Arriola, F., and Jarquin, D. (2022). Large-scale and multi-dimensional climate, genetics, and phenotypes database for maize yield predictability in the U.S. and Canada [Dataset]. Zenodo. doi: 10.5281/zenodo.6366736
+
+Song, Q., Yan, L., Quigley, C., Jordan, B. D., Fickus, E., Schroeder, S., et al. (2017). Genetic Characterization of the Soybean Nested Association Mapping Population. The Plant Genome 10, plantgenome2016.10.0109. doi: 10.3835/plantgenome2016.10.0109
+
+Sun, J., Zhang, X., You, X., Montesinos-López, O. A., Montesinos-López, A., Crossa, J., et al. (2026). Bayesian neural networks for genomic prediction: uncertainty quantification and SNP interpretation with SHAP and GWAS. Theoretical and Applied Genetics 139, 29. doi: 10.1007/s00122-025-05127-z
+
+Tibshirani, R. J., Barber, R. F., Candès, E., and Ramdas, A. (2019). "Conformal prediction under covariate shift," in Advances in Neural Information Processing Systems 32 (NeurIPS 2019). arXiv: 1904.06019
+
+Vovk, V. (2013). Conditional validity of inductive conformal predictors. Machine Learning 92, 349–376. doi: 10.1007/s10994-013-5355-6
+
+Vovk, V., Gammerman, A., and Shafer, G. (2005). Algorithmic Learning in a Random World. New York, NY: Springer. doi: 10.1007/b106715
+
+Washburn, J. D., Cimen, E., Ramstein, G., Reeves, T., O’Briant, P., McLean, G., et al. (2021). Predicting phenotypes from genetic, environment, management, and historical data using CNNs. Theoretical and Applied Genetics 134, 3997–4011. doi: 10.1007/s00122-021-03943-7
+
+Washburn, J. D., Varela, J. I., Xavier, A., Chen, Q., Ertl, D., Gage, J. L., et al. (2025). Global genotype by environment prediction competition reveals that diverse modeling strategies can deliver satisfactory maize yield estimates. Genetics 229, iyae195. doi: 10.1093/genetics/iyae195
+
+Xavier, A., Beavis, W., Specht, J., Diers, B., Mian, R., Howard, R., et al. (2021). SoyNAM: Soybean Nested Association Mapping Dataset. R package version 1.6.1 [Software]. Available at: https://cran.r-project.org/package=SoyNAM

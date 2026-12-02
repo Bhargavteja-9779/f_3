@@ -23,3 +23,4 @@
 - 2026-12-02T03:51Z Worker restart killed all jobs; checkpoints committed; queues relaunched (fold ~110 s after thread fix).
 - 2026-12-02T03:58Z Stopped by user (usage limit). All jobs killed; checkpoints, partial results and state committed.
 - 2026-12-02T04:56Z Resumed (session 5) on claude/adoring-noether-rlnkeg after ff-merge of charming-curie. New account Default env blocked zenodo/CRAN -> created personal env 'f_3' (zenodo.org, cran.r-project.org; user-approved). Data rebuilt (checksums ok); verify_state OK; 9 tests pass.
+- 2026-12-02T05:05Z Reference list: scripts/fetch_crossref.py (Crossref cache, api.crossref.org allowlisted on env f_3) + build_references.py (Frontiers Harvard; 33 refs; checks unmapped/uncited/year mismatch). Fixed 'Park et al., 2021' -> 2020 (ICLR 2020 paper); cited SoyNAM R package (Xavier et al., 2021). check_numbers skips the bibliography.
