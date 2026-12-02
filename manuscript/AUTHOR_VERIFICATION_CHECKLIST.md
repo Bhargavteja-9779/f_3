@@ -15,3 +15,5 @@
 - [ ] References verified only via web-search summaries because doi.org/Crossref were blocked in the session (gneiting2007, ke2017, duchi2024, song2017, diers2018): resolve each DOI yourself. Decide whether to also cite Sarzaeim et al. (2022, J. Exp. Bot., 10.1093/jxb/erac146) for the G2F release; its link to the Zenodo record was not confirmed.
 - [ ] Note that the ridge penalty selected on SoyNAM folds sits at the upper end of the pre-registered grid (alpha = 1e6); check that the Methods/Limitations describe this.
 - [ ] Confirm the abstract word limit for the chosen article type in the submission system (draft is ~260 words).
+- [ ] Confirm venue/author metadata of non-Crossref references flagged "check" in manuscript/references/manual_refs.json (Vovk et al. 2005 authors; Ke et al. 2017 pages; Romano et al. 2019 and Tibshirani et al. 2019 NeurIPS; Park et al. 2020 ICLR; Duchi et al. 2024 author list).
+- [ ] Replace the generated DOCX styling with the official Frontiers Word template before upload if the editorial office requires it.

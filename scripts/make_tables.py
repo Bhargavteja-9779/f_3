@@ -46,6 +46,26 @@ def save(df, name, caption):
         fh.write(f"**{caption}**\n\n" + df.to_markdown(index=False) + "\n")
 
 
+CORE = ["LMM-SEP", "BayesRidge", "Param2L", "QGBM", "R-SCP", "R-CVplus", "R-CQR",
+        "E-SCP", "E-CVplus", "E-CQR", "E-TOL", "E-TOL-CV"]
+ENVIROMIC = ["EN-SCP", "EN-TOL", "EW-SCP", "EW-TOL", "EWN-SCP", "EWN-TOL", "EN-TOL-CV", "EW-TOL-CV", "EWN-TOL-CV"]
+DATASETS = [("release_g2f_forward", "G2F maize, locked test year 2017"), ("release_soynam_loeo", "SoyNAM soybean, external")]
+
+
+def manuscript_table(M, methods, name, caption):
+    """Compact editable table for the manuscript: one block per dataset (rows absent if not yet run)."""
+    rows = []
+    for exp, label in DATASETS:
+        df = main_table(M, exp, methods=methods)
+        for _, r in df.iterrows():
+            rows.append({"Dataset": label, "Method": r["Method"], "Family": r["Family"],
+                         "Coverage [95% CI]": f"{r['Coverage (env mean)']} {r['95% CI']}",
+                         "Env. rate [95% CI]": f"{r['Env. with cov. >= 0.90']} {r['95% CI (CP)']}",
+                         "Min. env. coverage": r["Min env. cov."], "Mean width": r["Mean width"],
+                         "Interval score": r["Interval score"]})
+    save(pd.DataFrame(rows), name, caption)
+
+
 def secondary_tables(SS):
     """E4 calibration-size curve and E5 alpha x delta sensitivity (from results/secondary_summary.json)."""
     keys = [("coverage_env_mean", "Coverage", 3), ("env_guarantee_rate", "Env. rate", 2),
@@ -80,6 +100,8 @@ def main():
             for tg in M[exp][lr]:
                 df = main_table(M, exp, lr, tg)
                 save(df, f"table_{exp}_{lr}_{tg}", f"{exp}: learner {lr}, target {tg}, alpha = 0.10, delta = 0.10")
+    manuscript_table(M, CORE, "table2_main", "Table 2 (manuscript)")
+    manuscript_table(M, ENVIROMIC, "tableS_enviromic", "Enviromic variants (supplementary)")
     # learner/target robustness: key methods only
     M = {k: v for k, v in M.items()}
     key = ["LMM-SEP", "R-CVplus", "R-CQR", "E-CVplus", "E-TOL-CV", "EWN-TOL-CV"]

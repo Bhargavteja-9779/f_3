@@ -1030,5 +1030,9 @@
 {
 "placeholder": "{{data/soynam/n_env}}",
 "value": "18"
+},
+{
+"placeholder": "{{supp/enviromic_table}}",
+"value": "5"
 }
 ]
