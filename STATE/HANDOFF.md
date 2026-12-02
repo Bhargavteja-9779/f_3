@@ -1,4 +1,7 @@
-# HANDOFF (updated 2026-12-01, session 4)
+# HANDOFF (updated 2026-12-02, session 4)
+## STOPPED by user at end of session 4 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
+- Status: release_soynam_loeo rn_ridge/absolute seed 0 DONE, seed 1 partly checkpointed; reveal seed 0 checkpointed (16 folds); lmmbase 1 fold; cv00_soynam partial (results/secondary/cv00_soynam); sens_soynam 3 folds.
+- New account: the Default environment network allowlist must include zenodo.org and cran.r-project.org for scripts/get_data.py (otherwise HUMAN BLOCKER: upload data/raw files).
 ## Session 4 (branch claude/charming-curie-xsxuy0): network allowlist on Default env now includes zenodo.org + cran.r-project.org (user env edit); data re-downloaded, checksums ok; 9 tests pass. Queues relaunched 22:20Z with same commands as below (NT=1 for each run_all queue); calsize finished (all units). Session 4 also: Results 3.3-3.8 (G2F) and Discussion drafted with placeholders (SoyNAM slots are <!-- TODO --> comments); new render namespaces point/diag/dist; make_tables adds calsize/sensitivity/LMM-centred tables. References cited but NOT yet in verification.csv: Gneiting & Raftery 2007, Ke et al. 2017 (LightGBM), Duchi et al. 2024, Song et al. 2017, Diers et al. 2018 (SoyNAM), Sarzaeim et al. (G2F release) -> verify before DOCX. Known: SoyNAM rn_ridge tuned penalty hit grid maximum (alpha=1e6) on fold 0 -> mention in Methods/limitations, do not change (frozen).
 ## Done
 - Journal: Frontiers in Plant Science (section: Technical Advances in Plant Science preferred; most GP/GxE papers
