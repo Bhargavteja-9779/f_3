@@ -82,5 +82,25 @@
     "lmm_within_env_r_mean": null
    }
   }
+ },
+ "release_soynam_loeo": {
+  "rn_ridge": {
+   "absolute": {
+    "rmse": 1108.2132741622277,
+    "within_env_r_mean": 0.08428117468296208,
+    "lmm_rmse": 1214.9382631530507,
+    "lmm_within_env_r_mean": 0.09789557298159714
+   }
+  }
+ },
+ "release_soynam_loeo_lmmbase": {
+  "lmm": {
+   "absolute": {
+    "rmse": 1214.9382631530507,
+    "within_env_r_mean": 0.09789557298159714,
+    "lmm_rmse": null,
+    "lmm_within_env_r_mean": null
+   }
+  }
  }
 }

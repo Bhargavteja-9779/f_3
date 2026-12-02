@@ -9491,3 +9491,903 @@ release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),80,0.928125,135.25
 release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),81,0.949090909090909,133.73457878078764,147.06643955834025,55,10
 release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),82,0.9428571428571428,186.7986010671289,202.21780143294473,84,10
 release_g2f_forward_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),83,0.9402597402597402,135.86791126821123,150.30193455916285,77,10
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,0,0.027978869105850127,3335.8760059223728,26670.52490713233,5111,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,1,0.8511764705882353,11259.863231250833,12865.52883543889,5100,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,10,0.017094017094017096,3963.5868270097435,41154.598699833536,819,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,11,0.9925373134328358,5349.081361096728,5409.655861798656,804,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,12,1.0,7792.238351571697,7792.238351571697,2500,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,13,0.9818607372732592,4432.904269401538,4533.670740628484,5127,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,14,0.4520547945205479,2604.628040609035,9896.425812623762,1606,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,15,0.8709079678814082,3464.0268583197117,4768.612383819057,1619,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,16,0.7373923739237392,2822.5492712054424,5628.989822718116,1626,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,17,0.6435391470401018,3783.0836474001717,7358.25193835896,1571,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,2,0.9996,5108.86942268863,5110.645058153352,2500,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,3,0.40463215258855584,3108.911189337006,10330.147654717426,5138,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,4,0.48082538446564144,2478.021375993653,6350.470218189722,5137,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,5,0.7098373661245537,3046.72649907245,5397.103725847106,5042,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,6,0.37889408099688476,2371.4809240587238,9595.53292281358,5136,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,7,0.05348101265822785,4025.4063804489656,25319.587212496175,3160,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,8,0.9984520123839009,12222.351379525297,12237.794060977336,3230,3
+release_soynam_loeo,rn_ridge,absolute,BayesRidge,9,0.9987745098039215,5304.884003474221,5308.713330863842,816,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,0,1.0,inf,,5111,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,1,1.0,inf,,5100,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,10,1.0,inf,,819,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,11,1.0,inf,,804,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,12,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,13,1.0,inf,,5127,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,14,1.0,inf,,1606,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,15,1.0,inf,,1619,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,16,1.0,inf,,1626,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,17,1.0,inf,,1571,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,2,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,3,1.0,inf,,5138,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,4,1.0,inf,,5137,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,5,1.0,inf,,5042,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,6,1.0,inf,,5136,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,7,1.0,inf,,3160,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,8,1.0,inf,,3230,3
+release_soynam_loeo,rn_ridge,absolute,E-CQR,9,1.0,inf,,816,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,0,0.9476292962890498,4224.47157259958,4521.244141736445,5111,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,1,0.9615686274509804,4235.817748514687,4427.848459633502,5100,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,10,0.9951159951159951,4313.952650614779,4352.415913887319,819,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,11,1.0,4385.606084959977,4385.606084959977,804,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,12,0.8308,4189.937558281258,5061.980283849937,2500,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,13,0.8247838241986867,4137.526916861563,5550.98501053253,5127,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,14,0.9906600249066001,4244.585914929823,4270.928486930843,1606,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,15,0.9713815112209182,4273.884942340507,4479.95016574901,1619,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,16,0.976219762197622,4230.337900980189,4297.320463609368,1626,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,17,0.9702949289200085,4300.834555612335,4495.684572660169,1571,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,2,0.9829333333333334,4249.407582825378,4331.789259267284,2500,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,3,0.9998053717399765,4283.627536676864,4283.909883605991,5138,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,4,0.9988320031146584,4330.061260580827,4335.272307095394,5137,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,5,0.9843977257701969,4376.460391671644,4463.74964940927,5042,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,6,0.7371495327102804,4204.646880611029,6027.411403349351,5136,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,7,0.9990506329113925,4376.445138280517,4382.576612557926,3160,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,8,0.9056759545923633,4272.978422311285,4905.176592971101,3230,3
+release_soynam_loeo,rn_ridge,absolute,E-CVplus,9,0.9701797385620915,4308.709857800131,4491.718821916174,816,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,0,1.0,inf,,5111,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,1,1.0,inf,,5100,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,10,1.0,inf,,819,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,11,1.0,inf,,804,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,12,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,13,1.0,inf,,5127,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,14,1.0,inf,,1606,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,15,1.0,inf,,1619,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,16,1.0,inf,,1626,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,17,1.0,inf,,1571,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,2,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,3,1.0,inf,,5138,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,4,1.0,inf,,5137,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,5,1.0,inf,,5042,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,6,1.0,inf,,5136,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,7,1.0,inf,,3160,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,8,1.0,inf,,3230,3
+release_soynam_loeo,rn_ridge,absolute,E-SCP,9,1.0,inf,,816,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,0,1.0,inf,,5111,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,1,1.0,inf,,5100,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,10,1.0,inf,,819,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,11,1.0,inf,,804,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,12,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,13,1.0,inf,,5127,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,14,1.0,inf,,1606,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,15,1.0,inf,,1619,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,16,1.0,inf,,1626,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,17,1.0,inf,,1571,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,2,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,3,1.0,inf,,5138,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,4,1.0,inf,,5137,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,5,1.0,inf,,5042,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,6,1.0,inf,,5136,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,7,1.0,inf,,3160,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,8,1.0,inf,,3230,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL,9,1.0,inf,,816,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,0,0.9653035935563817,4646.960426609231,4791.604967540642,5111,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,1,0.9779084967320261,4652.152876263893,4740.901365486155,5100,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,10,0.9975579975579976,4868.055288705014,4887.269503625408,819,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,11,1.0,4878.2395807348885,4878.2395807348885,804,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,12,0.9634666666666667,4963.521844458095,5118.815872098755,2500,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,13,0.9171705350757428,4908.494103319407,5459.167170467055,5127,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,14,0.9981320049813199,4762.957479150864,4767.968514310418,1606,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,15,0.9853819229977353,4809.447126968909,4901.2281722489415,1619,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,16,0.9963099630996309,4738.581897582338,4745.685029263303,1626,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,17,0.9913006577551453,4957.9986411200925,5042.488756199457,1571,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,2,0.9898666666666666,4647.586323494713,4690.621947449933,2500,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,3,1.0,4766.238850946092,4766.238850946092,5138,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,4,0.9990266692622153,4652.166031773014,4655.276380087654,5137,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,5,0.9951077614703161,4992.929295224367,5022.332476633316,5042,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,6,0.8940809968847353,4847.0376189759,5442.072749991173,5136,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,7,0.9993670886075949,4890.982760271237,4892.739643196489,3160,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,8,0.9396284829721363,4775.348008957987,5107.5097990380955,3230,3
+release_soynam_loeo,rn_ridge,absolute,E-TOL-CV,9,0.9844771241830065,4839.275727359422,4908.048534201789,816,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,0,1.0,inf,,5111,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,1,1.0,inf,,5100,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,10,1.0,inf,,819,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,11,1.0,inf,,804,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,12,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,13,1.0,inf,,5127,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,14,1.0,inf,,1606,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,15,1.0,inf,,1619,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,16,1.0,inf,,1626,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,17,1.0,inf,,1571,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,2,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,3,1.0,inf,,5138,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,4,1.0,inf,,5137,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,5,1.0,inf,,5042,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,6,1.0,inf,,5136,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,7,1.0,inf,,3160,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,8,1.0,inf,,3230,3
+release_soynam_loeo,rn_ridge,absolute,EN-SCP,9,1.0,inf,,816,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,0,1.0,inf,,5111,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,1,1.0,inf,,5100,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,10,1.0,inf,,819,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,11,1.0,inf,,804,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,12,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,13,1.0,inf,,5127,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,14,1.0,inf,,1606,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,15,1.0,inf,,1619,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,16,1.0,inf,,1626,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,17,1.0,inf,,1571,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,2,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,3,1.0,inf,,5138,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,4,1.0,inf,,5137,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,5,1.0,inf,,5042,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,6,1.0,inf,,5136,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,7,1.0,inf,,3160,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,8,1.0,inf,,3230,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL,9,1.0,inf,,816,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,0,1.0,7571.879623924086,7571.879623924086,5111,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,1,1.0,12209.989116731924,12209.989116731924,5100,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,10,0.9991859991859992,6034.398441158813,6036.821462560856,819,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,11,1.0,8008.6204294476765,8008.6204294476765,804,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,12,1.0,7632.058220223745,7632.058220223745,2500,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,13,0.8185423574540017,4176.961553991526,5657.0504253724985,5127,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,14,0.9973017849730178,5798.528781952158,5805.843328357979,1606,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,15,0.9993823347745522,7955.399636362621,7956.524350055224,1619,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,16,0.99179991799918,5316.897294929679,5342.433405014952,1626,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,17,0.9991512836834288,7869.017729151932,7878.087490452279,1571,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,2,1.0,6732.29277061961,6732.29277061961,2500,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,3,1.0,6337.689192775749,6337.689192775749,5138,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,4,1.0,8222.987926486043,8222.987926486043,5137,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,5,0.99940499801666,6299.38822455312,6301.10959555265,5042,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,6,0.9999350986500519,8635.649764947315,8635.698549411476,5136,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,7,1.0,5808.0340772661,5808.0340772661,3160,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,8,1.0,8236.859044046205,8236.859044046205,3230,3
+release_soynam_loeo,rn_ridge,absolute,EN-TOL-CV,9,1.0,7463.455795761046,7463.455795761046,816,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,0,1.0,inf,,5111,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,1,1.0,inf,,5100,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,10,1.0,inf,,819,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,11,1.0,inf,,804,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,12,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,13,1.0,inf,,5127,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,14,1.0,inf,,1606,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,15,1.0,inf,,1619,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,16,1.0,inf,,1626,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,17,1.0,inf,,1571,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,2,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,3,1.0,inf,,5138,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,4,1.0,inf,,5137,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,5,1.0,inf,,5042,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,6,1.0,inf,,5136,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,7,1.0,inf,,3160,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,8,1.0,inf,,3230,3
+release_soynam_loeo,rn_ridge,absolute,EW-SCP,9,1.0,inf,,816,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,0,1.0,inf,,5111,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,1,1.0,inf,,5100,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,10,1.0,inf,,819,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,11,1.0,inf,,804,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,12,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,13,1.0,inf,,5127,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,14,1.0,inf,,1606,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,15,1.0,inf,,1619,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,16,1.0,inf,,1626,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,17,1.0,inf,,1571,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,2,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,3,1.0,inf,,5138,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,4,1.0,inf,,5137,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,5,1.0,inf,,5042,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,6,1.0,inf,,5136,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,7,1.0,inf,,3160,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,8,1.0,inf,,3230,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL,9,1.0,inf,,816,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,0,0.9653035935563817,4646.960426609231,4791.604967540642,5111,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,1,0.9779084967320261,4652.152876263893,4740.901365486155,5100,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,10,0.9975579975579976,4868.055288705014,4887.269503625408,819,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,11,1.0,4878.2395807348885,4878.2395807348885,804,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,12,0.9634666666666667,4963.521844458095,5118.815872098755,2500,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,13,0.9171705350757428,4908.494103319407,5459.167170467055,5127,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,14,0.9981320049813199,4762.957479150864,4767.968514310418,1606,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,15,0.9853819229977353,4809.447126968909,4901.2281722489415,1619,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,16,0.9963099630996309,4738.581897582338,4745.685029263303,1626,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,17,0.9913006577551453,4957.9986411200925,5042.488756199457,1571,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,2,0.9898666666666666,4647.586323494713,4690.621947449933,2500,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,3,1.0,4766.238850946092,4766.238850946092,5138,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,4,0.9990266692622153,4652.166031773014,4655.276380087654,5137,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,5,0.9951077614703161,4992.929295224367,5022.332476633316,5042,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,6,0.8940809968847353,4847.0376189759,5442.072749991173,5136,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,7,0.9993670886075949,4890.982760271237,4892.739643196489,3160,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,8,0.9396284829721363,4775.348008957987,5107.5097990380955,3230,3
+release_soynam_loeo,rn_ridge,absolute,EW-TOL-CV,9,0.9844771241830065,4839.275727359422,4908.048534201789,816,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,0,1.0,inf,,5111,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,1,1.0,inf,,5100,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,10,1.0,inf,,819,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,11,1.0,inf,,804,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,12,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,13,1.0,inf,,5127,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,14,1.0,inf,,1606,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,15,1.0,inf,,1619,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,16,1.0,inf,,1626,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,17,1.0,inf,,1571,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,2,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,3,1.0,inf,,5138,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,4,1.0,inf,,5137,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,5,1.0,inf,,5042,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,6,1.0,inf,,5136,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,7,1.0,inf,,3160,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,8,1.0,inf,,3230,3
+release_soynam_loeo,rn_ridge,absolute,EWN-SCP,9,1.0,inf,,816,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,0,1.0,inf,,5111,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,1,1.0,inf,,5100,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,10,1.0,inf,,819,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,11,1.0,inf,,804,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,12,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,13,1.0,inf,,5127,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,14,1.0,inf,,1606,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,15,1.0,inf,,1619,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,16,1.0,inf,,1626,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,17,1.0,inf,,1571,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,2,1.0,inf,,2500,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,3,1.0,inf,,5138,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,4,1.0,inf,,5137,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,5,1.0,inf,,5042,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,6,1.0,inf,,5136,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,7,1.0,inf,,3160,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,8,1.0,inf,,3230,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL,9,1.0,inf,,816,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,0,1.0,7571.879623924086,7571.879623924086,5111,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,1,1.0,12209.989116731924,12209.989116731924,5100,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,10,0.9991859991859992,6034.398441158813,6036.821462560856,819,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,11,1.0,8008.6204294476765,8008.6204294476765,804,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,12,1.0,7632.058220223745,7632.058220223745,2500,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,13,0.8185423574540017,4176.961553991526,5657.0504253724985,5127,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,14,0.9973017849730178,5798.528781952158,5805.843328357979,1606,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,15,0.9993823347745522,7955.399636362621,7956.524350055224,1619,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,16,0.99179991799918,5316.897294929679,5342.433405014952,1626,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,17,0.9991512836834288,7869.017729151932,7878.087490452279,1571,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,2,1.0,6732.29277061961,6732.29277061961,2500,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,3,1.0,6337.689192775749,6337.689192775749,5138,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,4,1.0,8222.987926486043,8222.987926486043,5137,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,5,0.99940499801666,6299.38822455312,6301.10959555265,5042,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,6,0.9999350986500519,8635.649764947315,8635.698549411476,5136,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,7,1.0,5808.0340772661,5808.0340772661,3160,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,8,1.0,8236.859044046205,8236.859044046205,3230,3
+release_soynam_loeo,rn_ridge,absolute,EWN-TOL-CV,9,1.0,7463.455795761046,7463.455795761046,816,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,0,0.9270201526120133,3934.848771974593,4405.486983963027,5111,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,1,0.8468627450980392,4626.114721188066,5914.428441580032,5100,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,10,0.9975579975579976,4360.580044224868,4374.790319939779,819,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,11,1.0,4521.734354440649,4521.734354440649,804,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,12,0.4752,3676.3387714536675,8270.579384394508,2500,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,13,0.9153501072752097,3815.839905317314,4381.26699981839,5127,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,14,0.9919053549190536,4079.8419465808765,4129.102155556918,1606,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,15,0.9493514515132798,4288.755108738832,4632.887277832195,1619,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,16,0.9963099630996309,4124.8473228861085,4132.639482069605,1626,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,17,0.9516231699554424,4380.024818854743,4654.354257324491,1571,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,2,0.9272,4023.5968160293237,4401.566843421023,2500,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,3,0.9986376021798365,4230.009674302091,4235.43866743174,5138,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,4,0.9832587113101031,4063.149698591726,4120.140559291001,5137,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,5,0.7078540261800873,3723.3546239437915,6069.402407138397,5042,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,6,0.7626557632398754,3825.5371228638614,5394.786663585881,5136,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,7,0.9990506329113925,4545.73890025478,4547.435122557521,3160,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,8,0.5622291021671827,3989.1506312541733,9317.403018515093,3230,3
+release_soynam_loeo,rn_ridge,absolute,LMM-SEP,9,0.9436274509803922,3931.5539937982,4281.19984374824,816,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,0,0.903215287288854,3773.396138093096,4441.949500100262,5111,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,1,0.92359477124183,3760.7276661472565,4257.780323976668,5100,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,10,0.9873829873829875,3901.07746698564,3974.2547486928124,819,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,11,0.997927031509121,3878.182037891505,3880.3708014938816,804,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,12,0.6614666666666666,3641.452816671585,5925.624934978604,2500,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,13,0.7225147909758793,3681.2703212378365,6278.024771631736,5127,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,14,0.9809049398090495,3836.0421277645523,3917.808736555599,1606,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,15,0.9524397776405188,3821.961211431157,4202.202009324508,1619,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,16,0.9536695366953669,3811.858989554832,4019.1342146705397,1626,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,17,0.9180988754508806,3774.342865275308,4225.629945713399,1571,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,2,0.9602666666666666,3749.636993206647,3984.7832210671836,2500,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,3,0.9970157000129752,3834.2107140425674,3840.0955128530695,5138,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,4,0.9960417883330089,3839.1566170411584,3857.3304727884956,5137,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,5,0.9688615628718763,3870.6068476624346,4061.9361155561946,5042,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,6,0.5839823468328141,3629.4352058420586,7236.559027758357,5136,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,7,0.9984177215189872,3951.9855259052947,3962.2777151422356,3160,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,8,0.8316821465428276,3843.9969057914327,5181.977830363915,3230,3
+release_soynam_loeo,rn_ridge,absolute,Param2L,9,0.9215686274509803,3818.0002444970273,4265.402358217538,816,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,0,0.7089284549664123,2446.5715779510892,5044.00418878107,5111,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,1,0.8636601307189542,2605.0248444755916,3701.1132830441843,5100,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,10,0.8844118844118843,2349.2159862594403,3103.64585862296,819,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,11,0.33250414593698174,1758.2646492558745,9644.285611304815,804,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,12,0.025333333333333333,1520.1414653231702,27450.92963323588,2500,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,13,0.29393407450750925,1949.1645838654733,13983.469228995758,5127,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,14,0.6297218762972188,1558.5422794545218,4891.151921591731,1606,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,15,0.7739345274861025,2444.0477056173527,4777.858595597991,1619,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,16,0.9374743747437474,2778.09539707468,3039.1593019784564,1626,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,17,0.16189263738595375,1677.866961435496,17288.518379360772,1571,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,2,0.2616,1806.4648256643177,9662.774365382165,2500,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,3,0.8701180744777476,2161.8636841612056,3047.9958217841,5138,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,4,0.028551034975017844,1955.9606392307594,18073.42407266091,5137,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,5,0.617810392701309,2252.6732570753943,5653.638480494541,5042,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,6,0.03342419522326064,1464.1477867113224,27596.02477988428,5136,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,7,0.8827004219409282,1653.209240094893,2210.2266004029093,3160,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,8,0.33900928792569657,1942.451677711888,12914.21398965746,3230,3
+release_soynam_loeo,rn_ridge,absolute,QGBM,9,0.858251633986928,2336.157278481692,3159.479277302413,816,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,0,0.7631905041413943,2604.3869621644735,4623.073152040654,5111,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,1,0.8703267973856209,2737.331111215605,3768.5926946720197,5100,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,10,0.9035409035409036,2468.871609192295,3071.1901487097844,819,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,11,0.3619402985074627,1813.8271980106404,9211.576915711958,804,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,12,0.0332,1648.8641113336514,26005.278450691545,2500,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,13,0.325791561016839,2020.6944572938244,12921.56407054396,5127,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,14,0.6880448318804483,1854.140355376788,4622.243910918952,1606,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,15,0.7854642783611282,2525.089527480737,4753.316871798114,1619,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,16,0.9530545305453054,3015.9071549020186,3206.6952011437547,1626,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,17,0.21430086993422448,1844.4274671623525,15078.122866020329,1571,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,2,0.2946666666666667,1912.356840656242,9154.189689382378,2500,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,3,0.8658362527572336,2233.995325234401,3200.3712143062608,5138,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,4,0.04068522483940043,2032.9014291667365,16933.383915229548,5137,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,5,0.6652122173740579,2417.1442099327774,5226.687848901004,5042,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,6,0.04036863966770509,1623.1085412108666,25956.309463884507,5136,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,7,0.8859704641350211,1686.739360330089,2234.33393137116,3160,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,8,0.4069143446852425,2181.8389904946403,11291.739637372404,3230,3
+release_soynam_loeo,rn_ridge,absolute,R-CQR,9,0.8815359477124183,2557.711132634648,3213.691925500046,816,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,0,0.8619969999347812,3427.95423294399,4468.421539656509,5111,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,1,0.8991503267973856,3474.2972701635263,4218.020711320921,5100,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,10,0.9731379731379731,3483.0659619448725,3643.211727724883,819,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,11,0.9863184079601991,3488.2068105238263,3522.4709244320843,804,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,12,0.5893333333333333,3402.5214442448064,6489.874105995795,2500,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,13,0.6581496651713152,3365.8916575231783,6852.722223992746,5127,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,14,0.9645080946450809,3489.743710553779,3665.148888844326,1606,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,15,0.9252625077208153,3478.117292824625,4064.6403966865123,1619,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,16,0.918819188191882,3475.426561634124,3902.9540376165364,1626,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,17,0.8824527901548906,3489.369691226013,4217.609843107501,1571,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,2,0.9324,3467.594073102678,3840.7026823231226,2500,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,3,0.9904632152588556,3540.447569498734,3561.8978667023425,5138,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,4,0.9898773603270391,3511.8714970918577,3548.2413724063445,5137,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,5,0.9492926087531403,3543.717384147465,3858.9971271483787,5042,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,6,0.4944184839044652,3292.9654517142903,8326.580982936148,5136,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,7,0.9974683544303797,3526.0042171424443,3545.1995793580713,3160,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,8,0.7584107327141383,3400.9965598805816,5553.776300749872,3230,3
+release_soynam_loeo,rn_ridge,absolute,R-CVplus,9,0.8308823529411765,3463.174644769339,4310.172025704082,816,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,0,0.8649318463444858,3435.115439540877,4450.656224239072,5111,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,1,0.8979738562091503,3457.9556331102744,4211.588014303482,5100,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,10,0.9731379731379731,3503.7028799616037,3657.171075848695,819,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,11,0.9863184079601991,3507.953708507694,3540.42037452564,804,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,12,0.5989333333333333,3415.0410663225325,6408.617019792941,2500,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,13,0.6654313763734477,3378.513712852764,6746.944556727042,5127,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,14,0.9636778746367787,3486.128350932669,3663.5323633934804,1606,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,15,0.9258801729462632,3487.0794863920187,4065.853279673514,1619,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,16,0.9198441984419844,3487.106756378276,3905.9143651740856,1626,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,17,0.8843624018671759,3492.6605596816207,4211.373089976397,1571,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,2,0.9331999999999999,3461.852294189986,3831.284136679329,2500,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,3,0.9911768522122745,3554.0719903885183,3574.408282012971,5138,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,4,0.9904613587697099,3513.5821427693318,3547.6109206871974,5137,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,5,0.9502181673938913,3541.771296391434,3852.3773518946605,5042,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,6,0.5052570093457943,3312.0951158743956,8192.340859597038,5136,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,7,0.9974683544303797,3536.6877903817126,3555.8118452371637,3160,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,8,0.7631578947368421,3412.5440683993697,5496.032904975008,3230,3
+release_soynam_loeo,rn_ridge,absolute,R-SCP,9,0.8410947712418301,3473.523642679806,4288.284852576109,816,3
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,0,0.9959694775973391,7147.584583297025,7156.597644854943,5111,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,1,0.9923921568627451,7961.762897170879,8003.020085105447,5100,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,10,0.9992673992673993,5814.7190685348005,5816.282336250544,819,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,11,1.0,6886.065952844108,6886.065952844108,804,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,12,0.778,4818.851116189871,6141.909437184723,2500,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,13,0.9818607372732592,5550.8344350392945,5653.741983469421,5127,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,14,0.9995018679950187,5876.082108411756,5876.9038419809585,1606,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,15,0.9940704138357009,5837.159441046341,5873.755230980155,1619,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,16,1.0,5926.236845421272,5926.236845421272,1626,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,17,0.9959261616804582,6351.627643793121,6392.375102821689,1571,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,2,0.99168,6660.089897787855,6700.065315154211,2500,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,3,0.9999221486959907,5584.714812598148,5585.316654390331,5138,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,4,0.9986762701966129,5604.076640010108,5608.22340229883,5137,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,5,0.9082110273700913,5192.309425214298,5785.787993061114,5042,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,6,0.9745716510903428,5561.519603918829,5689.808485534937,5136,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,7,1.0,6831.084351612299,6831.084351612299,3160,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,8,0.8655108359133127,6069.737746489673,7138.0999880580375,3230,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-CVplus,9,0.991421568627451,5825.0272860649475,5871.283162776266,816,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,0,1.0,inf,,5111,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,1,1.0,inf,,5100,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,10,1.0,inf,,819,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,11,1.0,inf,,804,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,12,1.0,inf,,2500,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,13,1.0,inf,,5127,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,14,1.0,inf,,1606,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,15,1.0,inf,,1619,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,16,1.0,inf,,1626,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,17,1.0,inf,,1571,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,2,1.0,inf,,2500,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,3,1.0,inf,,5138,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,4,1.0,inf,,5137,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,5,1.0,inf,,5042,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,6,1.0,inf,,5136,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,7,1.0,inf,,3160,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,8,1.0,inf,,3230,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL,9,1.0,inf,,816,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,0,1.0,9302.980255202387,9302.980255202387,5111,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,1,0.9979607843137256,7455.7076808165,7461.626161767463,5100,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,10,1.0,7149.843756585358,7149.843756585358,819,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,11,1.0,7377.348863699944,7377.348863699944,804,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,12,0.9332,5743.96522301722,6069.015457167883,2500,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,13,0.9974253949678176,7293.821548338386,7304.705303400098,5127,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,14,1.0,7570.769975125302,7570.769975125302,1606,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,15,0.9987646695491044,7402.182502625469,7406.302496490122,1619,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,16,1.0,7558.267851612426,7558.267851612426,1626,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,17,0.9992361553150859,8353.906751259445,8359.271292780282,1571,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,2,0.9991199999999999,8412.070983061363,8415.288073397194,2500,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,3,0.9999221486959907,7037.3176645989515,7037.688767990982,5138,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,4,0.9995328012458634,6947.113505403899,6949.196259991362,5137,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,5,0.9717969059896866,6023.611602003448,6195.0562997844945,5042,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,6,0.996417445482866,6661.434772355366,6679.020192548443,5136,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,7,1.0,7602.087807157739,7602.087807157739,3160,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,8,0.9406811145510836,6829.078623453225,7238.42346086102,3230,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-E-TOL-CV,9,0.9987745098039216,7911.066907436182,7917.9952275155865,816,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,0,0.6010565447074936,2227.886060220819,6098.492792449544,5111,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,1,0.16341176470588237,2239.2076542787254,14280.975102562112,5100,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,10,0.8534798534798534,2206.5385603857612,3072.6494550062744,819,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,11,0.8524875621890547,2213.78174864435,3033.5752187329904,804,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,12,0.1236,2224.2827363358,17354.132608314183,2500,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,13,0.5918860932319095,2134.4382657692345,6427.984439291044,5127,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,14,0.8193026151930262,2196.1908809492006,3554.056172652442,1606,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,15,0.7105620753551575,2178.906276599468,5410.33324018949,1619,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,16,0.7899138991389913,2212.5174194451965,3523.9606893770333,1626,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,17,0.5029917250159134,2200.484070291173,7490.0233906054955,1571,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,2,0.39703999999999995,2233.3439828411747,7817.049307534677,2500,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,3,0.879641884001557,2211.7213040959973,2905.482038455143,5138,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,4,0.5627408993576017,2276.2787536970523,5133.432838111434,5137,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,5,0.29297897659658867,2200.8975482417363,12151.900557420111,5042,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,6,0.29953271028037387,2221.377823878555,11347.181104777876,5136,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,7,0.9555696202531646,2236.0960794755556,2455.718914213314,3160,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,8,0.18594427244582043,2174.198207569591,18946.688086314367,3230,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-R-CVplus,9,0.3553921568627451,2220.4665575907397,7497.726566315823,816,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,0,0.9270201526120132,3934.8487719745926,4405.486983963027,5111,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,1,0.8468627450980393,4626.114721188066,5914.428441580032,5100,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,10,0.9975579975579976,4360.580044224868,4374.790319939779,819,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,11,1.0,4521.734354440649,4521.734354440649,804,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,12,0.47519999999999996,3676.338771453667,8270.579384394508,2500,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,13,0.9153501072752096,3815.839905317314,4381.26699981839,5127,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,14,0.9919053549190535,4079.8419465808765,4129.102155556918,1606,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,15,0.9493514515132798,4288.755108738832,4632.887277832195,1619,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,16,0.996309963099631,4124.8473228861085,4132.639482069605,1626,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,17,0.9516231699554425,4380.024818854743,4654.354257324491,1571,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,2,0.9272,4023.596816029324,4401.566843421023,2500,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,3,0.9986376021798365,4230.009674302091,4235.43866743174,5138,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,4,0.9832587113101032,4063.1496985917265,4120.140559291001,5137,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,5,0.7078540261800873,3723.354623943792,6069.402407138397,5042,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,6,0.7626557632398754,3825.5371228638614,5394.786663585881,5136,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,7,0.9990506329113924,4545.73890025478,4547.435122557521,3160,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,8,0.5622291021671827,3989.1506312541737,9317.403018515093,3230,5
+release_soynam_loeo_lmmbase,lmm,absolute,LMM-SEP,9,0.9436274509803921,3931.5539937982003,4281.19984374824,816,5
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,0,0.9535225048923679,3636.0596334138017,3878.865422445797,5110,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,1,0.9997058246715043,3657.8826805563667,3658.1889483605546,5099,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,10,0.8918092909535452,3793.4256302169524,4599.5491078360155,818,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,11,0.9613947696139478,3787.467806670657,4074.0783669157718,803,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,12,0.9597839135654261,3796.0986107713225,3969.0091492461306,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,13,0.8888997268825595,3677.9405852901373,4786.74622313688,5126,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,14,0.9626168224299065,3740.3359730118664,3912.077919805777,1605,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,15,0.7311495673671199,3876.598467126468,7667.337690967227,1618,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,16,0.988,3985.356572196497,4065.913810133955,1625,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,17,0.9028662420382165,3969.0037369880365,5248.778719543743,1570,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,2,0.9965986394557823,3707.8150107164142,3722.555294793713,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,3,0.7091687755499319,3673.232275714776,6921.660449769499,5137,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,4,0.9953271028037383,3674.332666150468,3685.59870626975,5136,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,5,0.934140051577068,3627.022973913542,4059.598919948324,5041,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,6,0.9875365141187926,3660.181322487286,3784.990397843164,5135,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,7,0.9981006647673314,3752.989535212534,3766.74285578163,3159,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,8,0.9365128522762465,3692.9787734103465,4101.044785432928,3229,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-CVplus,9,0.9975460122699387,3858.2489771454507,3867.4765917764257,815,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,0,0.989041095890411,4415.884299480707,4439.532990440004,5110,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,1,1.0,4414.293622289564,4414.293622289564,5099,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,10,0.9529339853300733,4412.990884101646,4724.08230098173,818,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,11,0.9813200498132004,4413.101780708209,4548.265616019058,803,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,12,0.9867947178871548,4413.8381765954455,4460.828422857131,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,13,0.9404994147483419,4354.142618384089,4893.331869452428,5126,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,14,0.9959501557632399,4983.25072295552,4993.180298140159,1605,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,15,0.8714462299134734,5212.364210927035,6704.547960809483,1618,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,16,0.9972307692307693,5216.135076774701,5229.418645625682,1625,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,17,0.9570063694267517,5211.839373990152,5796.424773707244,1570,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,2,0.9993997599039616,4414.390219175098,4417.62518458899,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,3,0.827039127895659,4418.329084155615,5889.649244420535,5137,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,4,0.9998052959501558,4414.632269320536,4415.338628030135,5136,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,5,0.9795675461218012,4415.590958482222,4537.072284478531,5041,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,6,0.9946445959104186,4415.410287850172,4478.631220112009,5135,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,7,0.9992086103197214,4411.16360407,4415.239792526534,3159,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,8,0.9786311551563952,4413.336737414593,4534.071502891613,3229,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-E-TOL-CV,9,0.9993865030674847,4412.287587260456,4414.822354511587,815,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,0,0.8741682974559687,3107.2463283022025,4070.6416801347123,5110,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,1,0.9853892920180427,3997.504529373352,4056.4338132238604,5099,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,10,0.9315403422982885,3521.767851756631,3998.7802546913367,818,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,11,0.9831880448318804,3710.2953725974066,3829.0497422853573,803,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,12,0.7038815526210485,3093.850061042329,5111.449074781666,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,13,0.9253804135778385,3218.41900284691,3808.797521684817,5126,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,14,0.9442367601246106,3172.7119895628302,3456.2621392831807,1605,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,15,0.796353522867738,3439.762416394866,5807.848428787365,1618,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,16,0.9769230769230769,3253.218505470237,3385.4016228839246,1625,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,17,0.9264331210191084,3590.0334673124144,4261.957651601811,1570,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,2,0.988795518207283,3279.2942195237342,3330.2727673815584,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,3,0.8669456881448316,3362.428527860706,4325.8262101973305,5137,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,4,0.9967873831775701,3284.3908319572092,3297.3809572771697,5136,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,5,0.8806784368180915,3071.893623990505,3926.001212504246,5041,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,6,0.9577409931840312,3087.341729708631,3328.1663571542604,5135,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,7,0.9981006647673314,3736.224080969737,3750.0761444054842,3159,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,8,0.8912976153607928,3311.5527912172365,4110.286754432185,3229,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-LMM,9,0.9840490797546012,3169.200033096481,3270.570722640794,815,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,0,0.890802348336595,2903.337154729608,3678.771983344527,5110,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,1,0.9919592076877819,2943.3283158769264,2961.5315237810187,5099,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,10,0.7915647921760391,3092.6895564352526,4991.279756130473,818,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,11,0.9084682440846825,3087.9550589378255,3795.6915064936143,803,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,12,0.881952781112445,3120.8206774931705,3786.0459097599914,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,13,0.8125243854857589,2966.4029086010078,5130.988016987492,5126,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,14,0.9137071651090343,3113.0442198760666,3665.5713407054236,1605,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,15,0.6106304079110012,3160.0758331676634,9478.650677195175,1618,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,16,0.9667692307692308,3212.9345952098993,3479.2068864656226,1625,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,17,0.786624203821656,3206.9999353814733,5728.230981527643,1570,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,2,0.9801920768307323,2980.805081498209,3074.1508981671486,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,3,0.5802997858672376,2918.4620750757676,9301.177603813188,5137,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,4,0.9779984423676013,2933.8826112807874,3017.8792836493576,5136,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,5,0.8398135290616942,2825.8790386359324,4078.1709480796626,5041,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,6,0.9618305744888023,2888.2994138338863,3190.4048860350604,5135,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,7,0.9865463754352644,3043.930965340686,3104.2361451494426,3159,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,8,0.853360173428306,2985.2948569890837,4075.1939239182357,3229,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,CHK-R-CVplus,9,0.9895705521472393,3110.406559966852,3155.100864602139,815,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),0,0.9658512720156556,4670.648809373499,4808.266509573963,5110,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),1,0.9784271425769759,4669.469794245793,4755.883416973731,5099,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),10,0.9975550122249389,4857.575842795159,4877.069768147235,818,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),11,1.0,4850.44510392333,4850.44510392333,803,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),12,0.9657863145258103,4986.025467255475,5132.904770487805,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),13,0.9185524775653531,4933.287779047227,5463.27061733952,5126,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),14,0.9981308411214953,4789.268968308679,4793.791322072859,1605,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),15,0.9857849196538937,4836.389450264947,4924.248488638645,1618,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),16,0.9969230769230769,4777.88382328982,4783.430871370487,1625,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),17,0.9920382165605095,4997.998230017415,5079.080262154676,1570,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),2,0.9897959183673469,4667.807916036511,4709.556613065155,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),3,1.0,4787.550739360035,4787.550739360035,5137,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),4,0.999123831775701,4721.059084101944,4723.478411175045,5136,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),5,0.9954374132116643,5039.809067865106,5066.885796054132,5041,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),6,0.8918208373904577,4838.853199088191,5447.55838695602,5135,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),7,0.9993668882557771,4822.212567563716,4824.405398807132,3159,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),8,0.936203158872716,4726.291476580422,5087.259400212683,3229,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,E-TOL-CV (k=0),9,0.9840490797546012,4820.581288109022,4892.272162305409,815,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),0,0.9270058708414873,3934.8487274042855,4405.5790408040675,5110,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),1,0.8468327122965287,4626.114765441429,5914.681145907996,5099,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),10,0.9975550122249389,4360.580322781065,4374.807970471176,818,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),11,1.0,4521.734074840373,4521.734074840373,803,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),12,0.47498999599839936,3676.3386377540774,8272.417682312742,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),13,0.9153335934451814,3815.839773114448,4381.377173330409,5126,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),14,0.9919003115264797,4079.8418040284305,4129.13270472346,1605,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),15,0.9493201483312732,4288.755148953358,4633.1000078916495,1618,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),16,0.9963076923076923,4124.847438066026,4132.644392424405,1625,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),17,0.9515923566878981,4380.024769082234,4654.528939678396,1570,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),2,0.927170868347339,4023.596736623901,4401.71801252596,2499,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),3,0.9987346700408799,4230.009661996694,4235.348692015539,5137,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),4,0.9832554517133957,4063.1496564601134,4120.151613510771,5136,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),5,0.707895258877207,3723.3546200684577,6069.067188220752,5041,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),6,0.7626095423563778,3825.537065563082,5395.092205027209,5135,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),7,0.9990503323836657,4545.738881023079,4547.435640274951,3159,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),8,0.5622483741096315,3989.150330882821,9316.925485737644,3229,2
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,LMM-SEP (k=0),9,0.9441717791411043,3931.5539900734893,4281.13851573007,815,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,0,0.9830425406782983,3033.000498649916,3078.2401283903055,5101,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,1,0.9858546168958742,3027.7513730079736,3081.4410656063014,5090,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,10,0.9406674907292953,2978.17100774501,3308.6314452572615,809,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,11,0.9741813602015114,3018.1850355732367,3137.675914935011,794,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,12,0.9811244979919678,3020.1778196161267,3130.885799633365,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,13,0.9001367989056087,2951.7467899092508,3732.937494567742,5117,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,14,0.9210526315789473,2961.471616703997,3382.2194371982105,1596,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,15,0.8626476072094469,2898.6333821819712,4139.489995361291,1609,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,16,0.9613242574257426,2986.6943646756627,3226.902023906122,1616,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,17,0.9298526585522101,2927.029465358745,3728.733318381057,1561,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,2,0.9893574297188755,3042.7691177056286,3089.6680316421016,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,3,0.9777691107644306,3024.474312188078,3115.3987896524413,5128,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,4,0.9985371562317145,3047.3516438668103,3055.019730295194,5127,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,5,0.9649244833068362,3013.969205880794,3225.37282760394,5032,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,6,0.9709325009754195,3004.595323237078,3234.4442061179607,5126,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,7,0.9895238095238095,3037.6590814513893,3083.9859727969097,3150,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,8,0.9296583850931677,2970.0403362050856,3341.043695348295,3220,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-CVplus,9,0.9962779156327544,3020.964262322232,3045.5296280001457,806,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,0,0.9949029602038817,3350.0660790491156,3360.7481424230946,5101,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,1,0.9932220039292732,3351.0165129154148,3372.182117275278,5090,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,10,0.9684796044499382,3353.728987934026,3517.2101289091233,809,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,11,0.9855163727959698,3353.9088593172028,3412.207548326616,794,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,12,0.9907630522088353,3352.4052489194187,3417.795189848991,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,13,0.9368770764119602,3351.90799816238,3811.2154256312365,5117,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,14,0.9598997493734336,3351.672921735905,3543.5856270148124,1596,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,15,0.8747669359850838,2989.2684059115536,4111.304227528235,1609,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,16,0.9848391089108911,3571.2838424502675,3661.7702084655666,1616,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,17,0.9599615631005766,3568.6250758625847,4031.9754702577443,1561,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,2,0.993574297188755,3351.6805274622557,3372.7652846721303,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,3,0.9892745709828393,3352.589094983725,3392.025177964303,5128,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,4,0.9989272479032573,3353.7022148957267,3357.4759643267835,5127,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,5,0.9796303656597775,3355.4465707504746,3473.652445933453,5032,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,6,0.9833203277409286,3351.722334793205,3505.1572128535927,5126,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,7,0.9946031746031746,3353.649052047707,3377.626907477416,3150,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,8,0.9652173913043478,3351.7789377974386,3528.6106240861836,3220,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-E-TOL-CV,9,0.9975186104218362,3354.867634276805,3369.3493955649633,806,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,0,0.9573613017055479,2627.865782447227,2811.522472301216,5101,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,1,0.9933202357563851,3644.3179318848265,3668.387630451265,5090,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,10,0.9548825710754016,3096.969714598113,3345.0575564256455,809,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,11,0.9867758186397986,3306.879479289266,3362.6473548064905,794,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,12,0.9722891566265061,2675.7294475595927,2820.3011931308524,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,13,0.8899745944889583,2832.2250074626013,3683.358624834286,5117,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,14,0.9006892230576442,2696.9348288336396,3313.0958130277213,1596,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,15,0.8778744561839652,3013.1487698474984,4069.196043018699,1609,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,16,0.9520420792079207,2789.8739560588892,3095.0608703047537,1616,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,17,0.9465086483023702,3183.954885507549,3756.7127739262855,1561,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,2,0.9823293172690764,2839.0598200346767,2929.528872867525,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,3,0.9710413416536661,2912.86787274594,3035.824954466727,5128,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,4,0.9967817437097718,2824.0380738058047,2837.4070490539116,5127,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,5,0.9330286168521462,2638.5542196842525,3039.211345729602,5032,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,6,0.9523995317986734,2630.4906756470755,2958.5968080253415,5126,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,7,0.9946031746031746,3329.8591269629205,3357.5535501855684,3150,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,8,0.9214285714285715,2903.7032335003596,3325.6244037003744,3220,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-LMM,9,0.9869727047146402,2714.986529790333,2782.757366901404,806,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,0,0.9443246422270143,2413.2631805268347,2678.7680313101596,5101,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,1,0.9449901768172888,2393.260495353349,2640.951432697882,5090,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,10,0.8541409147095179,2358.1804353073776,3275.4392642868643,809,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,11,0.924433249370277,2369.459725356379,2782.6386689588685,794,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,12,0.9451807228915663,2381.735545192296,2699.1098404079003,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,13,0.802423294899355,2295.1917515142186,4025.1063910000557,5117,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,14,0.8405388471177945,2345.119136137641,3474.7569291172686,1596,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,15,0.7728402734617775,2326.6837622052135,4590.779644115302,1609,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,16,0.9022277227722773,2361.9517830036166,2998.0841521524862,1616,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,17,0.856181934657271,2341.4948441701517,3739.838848558219,1561,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,2,0.9706827309236947,2394.1697509363553,2570.8182734622715,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,3,0.9159516380655226,2370.3375037569285,2776.9585843847844,5128,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,4,0.9925882582406866,2438.421470821385,2468.0865006596223,5127,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,5,0.9004372019077902,2366.3814776281715,2984.1980234616067,5032,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,6,0.9245025360905189,2349.223179661969,2897.126159320488,5126,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,7,0.9606349206349207,2397.6309467672963,2584.2798944910555,3150,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,8,0.8318322981366459,2331.4186416509892,3432.028375143647,3220,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,CHK-R-CVplus,9,0.9789081885856079,2370.687184659158,2458.131722847231,806,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),0,0.9659870613605175,4670.648809373499,4808.361087843145,5101,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),1,0.9784872298624754,4669.469794245792,4755.812643883316,5090,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),10,0.9975278121137207,4857.575842795159,4877.2866350547365,809,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),11,1.0,4850.445103923329,4850.445103923329,794,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),12,0.9656626506024096,4986.025467255475,5133.435659535632,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),13,0.9186046511627908,4933.287779047227,5463.697742613176,5117,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),14,0.9981203007518797,4789.268968308679,4793.81682406777,1596,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),15,0.9857054070851461,4836.389450264947,4924.739931364165,1609,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),16,0.9969059405940595,4777.88382328982,4783.461764583808,1616,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),17,0.9919923126201153,4997.998230017416,5079.547743441823,1561,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),2,0.9897590361445783,4667.8079160365105,4709.7075119700785,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),3,1.0,4787.550739360035,4787.550739360035,5128,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),4,0.9991222937390287,4721.059084101945,4723.4826580920835,5127,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),5,0.995429252782194,5039.809067865106,5066.934224224581,5032,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),6,0.8917284432305892,4838.853199088191,5448.505921606098,5126,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),7,0.9993650793650793,4822.212567563715,4824.411664039255,3150,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),8,0.9361801242236025,4726.291476580422,5088.008658115263,3220,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,E-TOL-CV (k=0),9,0.9838709677419355,4820.581288109022,4893.072680751771,806,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),0,0.9272691629092334,3934.848589630048,4404.270983108475,5101,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),1,0.8470530451866405,4626.113611108999,5912.24528702255,5090,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),10,0.9975278121137207,4360.578633330071,4374.964561402396,809,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),11,1.0,4521.737276532709,4521.737276532709,794,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),12,0.4748995983935743,3676.3381405763666,8275.322884538888,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),13,0.9153801055305844,3815.8401833515063,4381.471751561947,5117,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),14,0.9921679197994987,4079.8414636224325,4126.18757753395,1596,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),15,0.9493474207582349,4288.753890221695,4634.683339767804,1609,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),16,0.9962871287128713,4124.846940519291,4132.687318509616,1616,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),17,0.9516335682254965,4380.024651754958,4654.986787000253,1561,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),2,0.9271084337349398,4023.596491900961,4402.593949936752,2490,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),3,0.9986349453978159,4230.009993476229,4235.44957356596,5128,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),4,0.983226058123659,4063.1497810842716,4120.251800084111,5127,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),5,0.7076709062003179,3723.3545573937217,6071.257999751674,5032,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),6,0.7626804525946156,3825.5371599974487,5396.331015725309,5126,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),7,0.9990476190476191,4545.738568604316,4547.4401757397645,3150,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),8,0.5624223602484473,3989.1483562390767,9314.710411594064,3220,2
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,LMM-SEP (k=0),9,0.9435483870967742,3931.5546529163607,4284.701017380142,806,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,0,0.9943226311667972,3432.199623637958,3451.593156125088,5108,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,1,0.9833235236413577,3436.174894745978,3510.87584160165,5097,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,10,0.9797794117647058,3458.670648421049,3572.002407522872,816,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,11,0.9862671660424469,3446.7141253274203,3496.554575306764,801,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,12,0.9785742891469764,3398.852078587036,3537.643335504835,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,13,0.8769516003122559,3254.62349184119,4137.586134107745,5124,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,14,0.9388646288209608,3360.7022371343232,3724.9278076641112,1603,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,15,0.8895420792079208,3439.150543495317,4492.830509891033,1616,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,16,0.9510166358595193,3505.2343969001386,3908.081932716148,1623,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,17,0.9457908163265305,3454.966683558207,4154.793140666727,1568,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,2,0.9949939927913496,3440.176774307574,3460.4419961899857,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,3,0.9004868549172347,3433.201451659876,4116.2807754202495,5135,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,4,0.9997078301519283,3461.6322058134465,3462.45438082044,5134,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,5,0.9820400873189125,3431.8464047720763,3535.8640106503417,5039,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,6,0.9727255016559517,3441.697590244535,3620.0279256653703,5133,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,7,0.9879632562559393,3452.5065786207597,3504.0158694044976,3157,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,8,0.964828013634955,3340.371740368575,3505.7105575193295,3227,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-CVplus,9,0.998769987699877,3484.353154316227,3491.60275143949,813,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,0,0.9973570869224746,3995.665201070563,4004.850080219876,5108,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,1,0.998234255444379,3995.214420511318,3999.2838225198593,5097,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,10,0.9871323529411764,3909.395840711015,3979.2143302375066,816,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,11,0.9950062421972534,3909.429781695402,3920.7564390396437,801,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,12,0.9879855826992391,3909.2058725128554,3983.0501063124802,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,13,0.9324746291959407,3789.71830015282,4229.523921189268,5124,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,14,0.982532751091703,4191.665584403307,4270.70352917966,1603,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,15,0.9421410891089109,4192.4923071284475,4679.843039109655,1616,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,16,0.9768946395563771,4190.498934700501,4359.170379889124,1623,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,17,0.9661989795918366,4192.566267238535,4590.77586671845,1568,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,2,0.999199038846616,3995.2418197318757,3997.793172035182,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,3,0.9347614410905549,3993.530504572308,4466.2663091380255,5135,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,4,0.9999026100506427,3995.892686937472,3996.000601386041,5134,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,5,0.9924588211946814,3995.0457025521955,4036.733367652544,5039,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,6,0.98548607052406,3995.819678095257,4092.7764195669597,5133,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,7,0.9976243268926196,3997.5968932128612,4005.9838193744417,3157,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,8,0.9838859621939882,3881.329475956055,3946.9943914779997,3227,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-E-TOL-CV,9,0.998769987699877,3908.2449706325565,3910.2806462759136,813,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,0,0.971025841816758,2800.0694835619734,2907.253582860706,5108,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,1,0.9860702373945458,3769.530953517827,3837.1341185841356,5097,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,10,0.9699754901960784,3244.5300036054155,3403.655391380737,816,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,11,0.9881398252184769,3446.293479238625,3491.827575944476,801,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,12,0.9801762114537445,2833.6499239657132,2941.04268777813,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,13,0.8324551131928182,2974.1221548308577,4276.710304736744,5124,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,14,0.9045539613225203,2864.011004400477,3480.946172168449,1603,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,15,0.8641707920792079,3161.1451753334227,4516.3482324883025,1616,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,16,0.9319162045594578,2952.91606581648,3484.944720530071,1623,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,17,0.9477040816326531,3325.3643096933365,3941.3862987219973,1568,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,2,0.9821786143372047,2997.619740448794,3086.275638365022,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,3,0.8734177215189873,3070.0237845556962,4014.3623249708166,5135,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,4,0.9986365407089989,2989.9231387446353,2994.2509081228454,5134,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,5,0.9368922405239135,2799.2039781451904,3175.0016982942852,5039,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,6,0.8970387687512176,2797.0383321110776,3426.7134516783935,5133,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,7,0.9900221729490022,3470.5867278685605,3510.772099636467,3157,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,8,0.9192748682987295,3051.0490342139256,3531.063589647234,3227,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-LMM,9,0.9895448954489545,2879.0146179226,2936.24711518625,813,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,0,0.9629992169146437,2781.1150956099373,2923.0504405513157,5108,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,1,0.9585050029429076,2791.902538065143,3041.035279542578,5097,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,10,0.9387254901960784,2804.1406905212643,3180.823192040718,816,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,11,0.9544319600499376,2796.70520680729,3028.6789800780034,801,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,12,0.9457348818582298,2770.9944303090087,3134.0675809920676,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,13,0.7572209211553473,2591.1000108057324,4654.8951517541345,5124,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,14,0.8671241422333126,2751.7761851615987,3688.6933623389364,1603,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,15,0.8115717821782178,2785.122119560377,4798.461439410554,1616,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,16,0.8915588416512631,2808.514738009585,3751.863530017654,1623,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,17,0.9059311224489796,2793.060290229241,3981.721505273118,1568,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,2,0.9821786143372047,2776.3842681683673,2864.5556533399053,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,3,0.7940603700097371,2794.421419360184,4436.542058024726,5135,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,4,0.9967861316712114,2876.0379764267705,2884.40186854284,5134,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,5,0.9478071045842429,2797.940713914898,3102.0751368068973,5039,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,6,0.9238262224819793,2832.902377265472,3325.660683661395,5133,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,7,0.9608805828318023,2822.0865108439893,3009.5560461452214,3157,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,8,0.9002169197396963,2702.0222827085254,3277.2827244002365,3227,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,CHK-R-CVplus,9,0.9944649446494465,2811.71475489172,2838.7768134116395,813,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),0,0.9658379013312451,4670.648809373499,4808.32039277686,5108,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),1,0.9784186776535218,4669.469794245792,4755.917324614589,5097,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),10,0.9975490196078431,4857.575842795159,4877.1175473760395,816,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),11,1.0,4850.44510392333,4850.44510392333,801,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),12,0.9659591509811774,4986.025467255474,5133.010223732061,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),13,0.9185206869633099,4933.287779047227,5463.477480274061,5124,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),14,0.9981285090455396,4789.268968308679,4793.796964435634,1603,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),15,0.9857673267326733,4836.389450264947,4924.3572250722755,1616,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),16,0.9969192852741836,4777.88382328982,4783.437706919571,1623,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),17,0.9920280612244898,4997.998230017415,5079.183683114035,1568,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),2,0.9897877452943532,4667.807916036511,4709.590052149681,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),3,1.0,4787.550739360035,4787.550739360035,5135,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),4,0.999123490455785,4721.059084101944,4723.479353647609,5134,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),5,0.9954356023020441,5039.809067865106,5066.896542919855,5039,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),6,0.8917786869277226,4838.853199088191,5447.795560222285,5133,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),7,0.9993664871713652,4822.212567563716,4824.406787993854,3157,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),8,0.9361636194607995,4726.291476580421,5087.48311754992,3227,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,E-TOL-CV (k=0),9,0.984009840098401,4820.581288109022,4892.448523619545,813,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),0,0.9269772905246672,3934.848758137061,4405.763382544439,5108,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),1,0.8467726113400039,4626.115081172975,5915.187079210846,5097,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),10,0.9975490196078431,4360.579447485492,4374.841966861119,816,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),11,1.0,4521.733853254689,4521.733853254689,801,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),12,0.47537044453344013,3676.338804429661,8266.71456104531,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),13,0.9153005464480874,3815.8400416674904,4381.598182476821,5124,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),14,0.991890205864005,4079.8416243236034,4129.194023335158,1603,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),15,0.9492574257425742,4288.755399020747,4633.526427338911,1616,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),16,0.9963031423290203,4124.847396911746,4132.653959346968,1623,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),17,0.951530612244898,4380.025064583802,4654.879368050622,1568,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),2,0.9271125350420505,4023.5967650402936,4402.020901395617,2497,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),3,0.9986368062317429,4230.009597772214,4235.4417626602635,5135,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),4,0.983248928710557,4063.1497472020083,4120.173909923508,5134,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),5,0.7078785473308196,3723.3546618702785,6069.687925225019,5039,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),6,0.7627118644067796,3825.537099843522,5395.2503599477295,5133,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),7,0.9990497307570478,4545.738737025271,4547.436571195894,3157,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),8,0.562286953827084,3989.1514136624965,9318.033513834373,3227,2
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,LMM-SEP (k=0),9,0.9434194341943419,3931.5542387443647,4282.490294782781,813,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,0,0.9833529181355268,3214.356758209722,3260.010351386338,5106,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,1,0.9796859666339548,3225.100328035977,3317.397694103767,5095,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,10,0.9680589680589681,3119.0222709862574,3280.343846218906,814,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,11,0.9799749687108886,3135.313082884847,3241.8854550058995,799,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,12,0.9617234468937876,3142.7334071263476,3390.202338433417,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,13,0.9057985162046076,3000.7264176436893,3682.0862265634883,5122,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,14,0.8972517176764523,3006.23837391328,3780.3052040893417,1601,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,15,0.8584262701363073,2960.5697874441043,4230.778438574822,1614,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,16,0.9626773596545342,3039.0526206321356,3230.3687056187036,1621,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,17,0.7397828863346104,2968.740955909492,5652.511851337893,1566,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,2,0.9917835671342685,3228.236151962558,3259.796329478396,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,3,0.9384375608805766,3216.9742619458675,3626.776868897623,5133,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,4,0.9989282930631334,3242.1898349689877,3244.973355742986,5132,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,5,0.973198332340679,3224.856081400285,3386.4369845819374,5037,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,6,0.9770025336191775,3210.4748537399228,3369.8622866921946,5131,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,7,0.993660855784469,3216.652596227613,3249.7053230524825,3155,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,8,0.9167441860465116,3158.1132893307963,3697.5395099391117,3225,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-CVplus,9,0.9975339087546239,3198.0271692357333,3207.5187749857705,811,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,0,0.9940266353309832,3691.710351530194,3704.3749519901194,5106,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,1,0.9878312070657507,3692.3727611856234,3742.598581978961,5095,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,10,0.9889434889434889,3692.4878404506794,3755.8780662858517,814,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,11,0.9924906132665832,3692.6970227668094,3746.1395803127834,799,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,12,0.9773547094188377,3692.4043410258887,3843.4726795980005,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,13,0.9416243654822335,3407.757214684516,3780.318990988899,5122,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,14,0.9344159900062461,3409.557831626097,3869.524118629123,1601,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,15,0.8965303593556382,3327.9533985787775,4175.256597789726,1614,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,16,0.9808760024676126,3370.165611214149,3463.746386695301,1621,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,17,0.789272030651341,3238.88694823869,5275.387140955226,1566,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,2,0.996993987975952,3689.7907248264723,3698.462414097031,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,3,0.9563608026495227,3690.6554851273195,3961.7346749942963,5133,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,4,0.9997077162899455,3690.5702980824635,3691.4840181854133,5132,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,5,0.9847131228906095,3693.332758854173,3780.513312903241,5037,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,6,0.9902553108555837,3690.623837809466,3782.885842137536,5131,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,7,0.9966719492868463,3692.3538087122806,3708.631285333117,3155,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,8,0.9520930232558139,3693.3197230913647,3970.9726368142437,3225,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-E-TOL-CV,9,0.999383477188656,3691.0527133820324,3695.6722784787135,811,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,0,0.9521151586368978,2707.9277928635256,2954.4987483953105,5106,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,1,0.9853778213935231,3702.2567639714966,3762.3916582033953,5095,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,10,0.9723587223587224,3164.8673760883694,3307.3685391242184,814,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,11,0.9874843554443054,3370.9218963636786,3424.6028479096435,799,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,12,0.9549098196392785,2750.281193534518,2985.15756463476,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,13,0.8909605622803592,2898.619294607698,3668.07174321605,5122,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,14,0.8741411617738912,2774.0875469837547,3747.5519057856095,1601,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,15,0.8785625774473358,3081.2248600303974,4088.1111866070114,1614,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,16,0.9503392967304134,2865.1990946763353,3126.5283375233876,1621,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,17,0.8039591315453385,3249.0626978848836,5145.63080213552,1566,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,2,0.9829659318637274,2912.8141693905236,2999.2819941465477,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,3,0.9356127021235146,2985.3253055846053,3386.7712969082613,5133,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,4,0.9976617303195635,2901.217256461886,2906.455778448649,5132,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,5,0.94530474488783,2713.9548146172747,3049.873652093581,5037,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,6,0.9302280257259794,2708.2620466688395,3132.306412318121,5131,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,7,0.9961965134706814,3394.5473156440366,3416.8031546973843,3155,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,8,0.8841860465116279,2972.2971513184143,3811.287103503706,3225,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-LMM,9,0.9919852034525277,2791.3556888769494,2833.119250684623,811,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,0,0.9475127301214258,2537.405121362969,2813.7295668941742,5106,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,1,0.944946025515211,2544.00285980258,2872.8246682266617,5095,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,10,0.8980343980343981,2475.1590330194194,3038.511312057707,814,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,11,0.937421777221527,2475.1768719458787,2812.570291788111,799,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,12,0.9138276553106213,2486.982318741887,3138.697352903865,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,13,0.8075946895743851,2322.2644134039447,3951.780864887074,5122,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,14,0.7985633978763274,2373.4532094053584,4091.76460125039,1601,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,15,0.7586741016109046,2356.473686011345,4789.691234263215,1614,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,16,0.8957433682911782,2387.316372249652,3015.6612050698513,1621,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,17,0.620051085568327,2364.923871615324,7026.073358352483,1566,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,2,0.9729458917835672,2526.864970792848,2672.984797573763,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,3,0.8611922852133256,2520.201949829586,3573.473682958122,5133,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,4,0.9875292283710054,2594.4305897611584,2634.24733586448,5132,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,5,0.9211832439944412,2546.0911980750525,3039.0906481462976,5037,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,6,0.9249658935879945,2530.4503467343948,2994.93169990012,5131,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,7,0.9692551505546751,2538.57295737279,2675.9921972547345,3155,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,8,0.8128682170542636,2469.8665482179,3909.1126375238237,3225,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,CHK-R-CVplus,9,0.9895191122071516,2497.2306964188137,2545.6886398078786,811,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),0,0.9658245201723463,4670.648809373499,4808.374318191432,5106,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),1,0.9784102060843964,4669.469794245792,4755.951258875773,5095,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),10,0.9975429975429976,4857.575842795159,4877.1655613922085,814,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),11,1.0,4850.44510392333,4850.44510392333,799,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),12,0.965931863727455,4986.025467255475,5133.018807404284,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),13,0.9186841077704022,4933.287779047227,5462.148916778631,5122,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),14,0.9981261711430356,4789.268968308679,4793.802620895505,1601,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),15,0.9857496902106567,4836.389450264946,4924.466230989012,1614,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),16,0.9969154842689698,4777.88382328982,4783.444559336141,1621,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),17,0.9920178799489144,4997.998230017415,5079.287368239318,1566,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),2,0.9897795591182366,4667.807916036511,4709.62354484396,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),3,1.0,4787.550739360035,4787.550739360035,5133,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),4,0.9991231488698363,4721.059084101944,4723.480296854758,5132,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),5,0.995433789954338,5039.809067865106,5066.907298319916,5037,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),6,0.8918339504969791,4838.853199088191,5446.677035686876,5131,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),7,0.9993660855784469,4822.212567563716,4824.40817894183,3155,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),8,0.9362790697674419,4726.291476580422,5087.3979386044175,3225,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,E-TOL-CV (k=0),9,0.9839704069050554,4820.581288109022,4892.625754779867,811,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),0,0.926948687818253,3934.848985427683,4405.948065230442,5106,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),1,0.8468105986261041,4626.114010713938,5915.568149413082,5095,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),10,0.9975429975429976,4360.579225826155,4374.87678824693,814,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),11,1.0,4521.732867360965,4521.732867360965,799,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),12,0.47515030060120245,3676.3385894151484,8268.190400124755,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),13,0.9154627098789535,3815.839944573744,4380.3258609849145,5122,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),14,0.9918800749531543,4079.842210061974,4129.2562610398145,1601,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),15,0.9491945477075588,4288.755360018991,4633.953613898889,1614,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),16,0.9962985811227637,4124.847279799773,4132.663474020849,1621,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),17,0.9514687100893997,4380.024568013638,4655.2298986879505,1566,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),2,0.9270541082164329,4023.596697723092,4402.324180079502,2495,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),3,0.9986362750827976,4230.009657307119,4235.443938760486,5133,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),4,0.9832424006235386,4063.1497243405456,4120.1961100405015,5132,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),5,0.7078618225134008,3723.354862216949,6067.586847714696,5037,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),6,0.7626193724420192,3825.537186701251,5394.263454548574,5131,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),7,0.9990491283676703,4545.738710233738,4547.437620685929,3155,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),8,0.5621705426356589,3989.1520139465592,9320.524592773567,3225,2
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,LMM-SEP (k=0),9,0.9438964241676941,3931.55460136677,4279.667443184657,811,2
