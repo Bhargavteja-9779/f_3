@@ -1,1 +1,2 @@
 fold 0: 97.8s {'n_train': 50931, 'n_test': 5111, 'learner': 'lmm', 'seed': 0, 'target': 'absolute', 'lmm_var_components': {'s2e': 462656.3706331807, 's2ENV': 836412.861532228, 'converged': True}, 'n_cal_env_split': 5}
+fold 1: 89.7s {'n_train': 50942, 'n_test': 5100, 'learner': 'lmm', 'seed': 0, 'target': 'absolute', 'lmm_var_components': {'s2e': 465105.01712145796, 's2ENV': 794236.5096413832, 'converged': True}, 'n_cal_env_split': 5}
