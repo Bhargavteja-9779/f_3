@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Build manuscript/Supplementary_Material.docx (Tables S1-S5, Figures S1-S5) from machine-generated files only.
+
+Numbering follows manuscript/supp_numbering.json (the main text cites the same keys via {{supp/...}}).
+Sources: S1 results/test_access_log.csv; S2 the tuning grids in src/gxecp/models.py; S3 tables/table_point_accuracy.csv;
+S4 tables/table_sensitivity_<dataset>.csv; S5 tables/tableS_enviromic.csv; figures figures/figS*.png.
+Missing inputs are reported as pending; with --final a pending item makes the build fail. --pdf also writes a PDF."""
+import json, re, subprocess, sys, tempfile
+from pathlib import Path
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+from gxecp.models import RIDGE_GRID, LGB_GRID, TUNING_BUDGET  # noqa: E402
+
+sys.path.insert(0, str(ROOT / "scripts"))
+from build_docx import style, line_numbers_and_footer, csv_table  # noqa: E402
+
+OUT = ROOT / "manuscript/Supplementary_Material.docx"
+NUM = json.load(open(ROOT / "manuscript/supp_numbering.json"))
+LEARNER = {"rn_ridge": "Reaction-norm ridge", "main_ridge": "Main-effects ridge", "lgbm": "LightGBM", "lmm": "REML mixed model"}
+pending = []
+
+
+def md_table(df):
+    return df.to_markdown(index=False, tablefmt="pipe") if len(df) else "*[pending]*"
+
+
+def csv_or_pending(rel):
+    p = ROOT / rel
+    if not p.exists():
+        pending.append(rel)
+        return f"*[pending: {rel}]*"
+    return csv_table(re.match(r"(.+)", rel))  # same renderer as the main-text tables
+
+
+def table_access():
+    d = pd.read_csv(ROOT / "results/test_access_log.csv", dtype=str)
+    d["timestamp_utc"] = d["timestamp_utc"].str.slice(0, 19).str.replace("T", " ")
+    d.insert(0, "No.", range(1, len(d) + 1))
+    d = d.rename(columns={"timestamp_utc": "Time (UTC)", "commit": "Code commit", "method_version": "Version",
+                          "experiment": "Run", "reason": "Logged reason"})
+    return (f"**Table S{NUM['access_table']}.** Every logged access to locked evaluation data (G2F 2017 test year and "
+            f"SoyNAM), in time order ({len(d)} rows). A row is written before any locked data are loaded, so runs that "
+            "stopped early, and runs resumed from fold checkpoints after an interruption, each appear as separate rows; "
+            "Code commits differ between rows only by additions registered before the corresponding runs (Amendment 2 "
+            "pipeline, secondary analyses) and two numerically equivalent speed changes (ridge tuning with Gram-matrix "
+            "reuse, checked by an equivalence test; LightGBM thread count, identical predictions); no method or "
+            "hyper-parameter grid used by an earlier run was changed.\n\n" + md_table(d))
+
+
+def table_hyper():
+    rows = [{"Predictor": "Ridge (reaction-norm and main-effects)", "Configuration": f"{i + 1}",
+             "Settings": f"penalty α = {a:g}"} for i, a in enumerate(RIDGE_GRID)]
+    rows += [{"Predictor": "LightGBM (point and quantile)", "Configuration": f"{i + 1}",
+              "Settings": ", ".join(f"{k} = {v}" for k, v in g.items())} for i, g in enumerate(LGB_GRID)]
+    return (f"**Table S{NUM['hyper_table']}.** Hyper-parameter configurations. Each predictor was tuned over its "
+            f"{TUNING_BUDGET} configurations by five-fold environment-grouped cross-validation within the training "
+            "environments of each outer fold (selection by mean squared error). The mixed model has no tuned "
+            "hyper-parameters (variance components by REML).\n\n" + md_table(pd.DataFrame(rows)))
+
+
+def table_learner():
+    p = ROOT / "tables/table_point_accuracy.csv"
+    d = pd.read_csv(p)
+    d["learner"] = d["learner"].map(LEARNER).fillna(d["learner"])
+    d = d.rename(columns={"experiment": "Run", "learner": "Predictor", "target": "Target", "rmse": "RMSE",
+                          "within_env_r": "Within-env. r", "lmm_rmse": "LMM RMSE", "lmm_within_env_r": "LMM within-env. r"})
+    return (f"**Table S{NUM['learner_table']}.** Point accuracy of the predictors and of the REML mixed model on the "
+            "same folds (mean over folds and seeds): root mean squared error in yield units and the Pearson correlation "
+            "between predicted and observed yield within environments. Centred: environment means removed before "
+            "evaluation.\n\n" + md_table(d))
+
+
+def table_sens():
+    parts = [f"**Table S{NUM['sens_table']}.** Sensitivity of the environment-level methods to the miscoverage level "
+             "α and the tolerance level δ (reaction-norm ridge predictor, absolute yield)."]
+    for ds, lab in [("g2f", "G2F maize, locked test year 2017"), ("soynam", "SoyNAM soybean, leave-one-environment-out")]:
+        parts.append(f"*{lab}*\n\n" + csv_or_pending(f"tables/table_sensitivity_{ds}.csv"))
+    return "\n\n".join(parts)
+
+
+def table_enviromic():
+    return (f"**Table S{NUM['enviromic_table']}.** Enviromic variants of the environment-level methods: N, "
+            "normalisation of residual scores by an EC-based scale model; W, weighting calibration environments by "
+            "enviromic similarity to the test environment; WN, both (reaction-norm ridge predictor, absolute yield; "
+            "columns as in Table 2).\n\n" + csv_or_pending("tables/tableS_enviromic.csv"))
+
+
+FIGS = [("dev_coverage_fig", "figS1_dev_coverage", "Mean coverage of all interval methods in development "
+         "cross-validation over the 2014–2016 G2F environments (five environment-grouped folds, five seeds; "
+         "reaction-norm ridge predictor, absolute yield). Error bars: 95% environment-block bootstrap intervals."),
+        ("dev_env_coverage_fig", "figS2_dev_env_coverage", "Coverage of each development environment (averaged over "
+         "seeds) for the methods of Supplementary Figure S1; black bars are medians and the dashed line is the 0.90 target."),
+        ("centred_fig", "figS3_coverage_centred", "Mean coverage when environment means are removed before modelling "
+         "(centred target), isolating the within-environment component of the error."),
+        ("calsize_fig", "figS4_calibration_size", "Effect of the number of training environment groups on mean coverage, "
+         "the share of held-out environments with coverage of at least 0.90, and mean width (development folds, "
+         "sub-sampled training groups; mean ± SD over folds and seeds)."),
+        ("reveal_dev_fig", "figS5_check_informed_dev", "Check-informed intervals as a function of the number k of "
+         "revealed entries in development cross-validation (G2F 2014–2016), as in Figure 5.")]
+
+
+def main():
+    final = "--final" in sys.argv
+    body = ["# Supplementary Material\n",
+            "Environment-level conformal prediction intervals for genomic prediction in untested environments.\n",
+            "# Supplementary Tables\n", table_access(), table_hyper(), table_learner(), table_sens(), table_enviromic(),
+            "# Supplementary Figures\n"]
+    figs = sorted(FIGS, key=lambda f: NUM[f[0]])
+    for key, stem, legend in figs:
+        png = ROOT / "figures" / f"{stem}.png"
+        if png.exists():
+            body.append(f"![]({png}){{width=6.5in}}\n\n**Figure S{NUM[key]}.** {legend}")
+        else:
+            pending.append(str(png.relative_to(ROOT)))
+            body.append(f"**Figure S{NUM[key]}.** {legend} *[pending]*")
+    if pending and final:
+        sys.exit(f"pending supplementary items: {pending}")
+    with tempfile.TemporaryDirectory() as tmp:
+        src = Path(tmp) / "supp.md"
+        src.write_text("\n\n".join(body))
+        subprocess.run(["pandoc", str(src), "-f", "markdown+pipe_tables", "-o", str(OUT)], check=True)
+    import docx
+    doc = docx.Document(OUT)
+    style(doc)
+    line_numbers_and_footer(doc)
+    doc.save(OUT)
+    print(f"wrote {OUT.relative_to(ROOT)}; pending: {pending or 'none'}")
+    if "--pdf" in sys.argv:
+        subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(OUT.parent), str(OUT)],
+                       check=True, capture_output=True)
+        print("wrote", OUT.with_suffix(".pdf").relative_to(ROOT))
+
+
+if __name__ == "__main__":
+    main()
