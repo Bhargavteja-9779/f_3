@@ -1,5 +1,7 @@
 # HANDOFF (updated 2026-12-02, session 7)
 ## Session 7 (branch claude/happy-lamport-63rpli): env "f_3" recreated (new account), data rebuilt, queues relaunched per RELAUNCH block.
+- 08:37Z status: release_soynam_loeo rn_ridge abs seeds 0-2 DONE; cv00_soynam COMPLETE (450/450, exit 0); lmmbase running (heavy, then sens_soynam); reveal running. release_soynam_loeo was OOM-killed (exit 137) when lmmbase started -> relaunched ~08:50Z (fold checkpoints resume).
+- New this session: scripts/build_supplementary.py (manuscript/Supplementary_Material.docx/.pdf; only Table S4 SoyNAM pending; --final fails on pending); scripts/grid_edge.py -> results/grid_edge.json (SoyNAM rn_ridge penalty at grid max in 54/54 folds; G2F 0/10), rendered into Limitations (grid namespace). Rerun grid_edge.py before render after runs finish.
 ## STOPPED by user at end of session 6 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 2 units DONE + seed 2 at 17/18 folds; reveal seed 0 DONE + seed 1 partial; lmmbase 1 fold; cv00_soynam 450 partial files; sens_soynam 3 folds.
 - New account: create a personal cloud env 'f_3' allowing zenodo.org, cran.r-project.org, api.crossref.org (via create_environment with switch_session network_only), then get_data.py.
