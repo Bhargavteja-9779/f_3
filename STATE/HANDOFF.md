@@ -1,4 +1,8 @@
 # HANDOFF (updated 2026-12-02, session 6)
+## STOPPED by user at end of session 6 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
+- Status: release_soynam_loeo 2 units DONE + seed 2 at 17/18 folds; reveal seed 0 DONE + seed 1 partial; lmmbase 1 fold; cv00_soynam 450 partial files; sens_soynam 3 folds.
+- New account: create a personal cloud env 'f_3' allowing zenodo.org, cran.r-project.org, api.crossref.org (via create_environment with switch_session network_only), then get_data.py.
+- Worker restarts appear to happen when the session is idle; relaunch per RELAUNCH block whenever jobs are found dead.
 ## Session 6 (branch claude/happy-fermi-90jt0m): env "f_3" recreated in new account; data rebuilt; SoyNAM queues relaunched per RELAUNCH block.
 - 07:46Z queues relaunched + autocommit (every 15 min). New fold checkpoints confirmed by 07:51Z; expect ~4.5 h (release) and ~5.5 h (reveal), then lmmbase and sens_soynam serially. References expanded to 59 (Crossref-verified); rejected candidates incl. Mallick 2026 hierarchical CP (arXiv, unverifiable here) -> R2 should check it.
 - 08:09Z worker restarted ~07:58Z (session idle) and killed jobs; relaunched from checkpoints. Background jobs appear to survive only while the session is active.

@@ -29,3 +29,4 @@
 - 2026-12-02T07:46Z Resumed (session 6) on claude/happy-fermi-90jt0m after ff-merge of adoring-noether. New account: created personal env 'f_3' (zenodo.org, cran.r-project.org, api.crossref.org; user-approved) and switched session to it. Data rebuilt (checksums ok); verify_state OK; 9 tests pass. Relaunching SoyNAM queues.
 - 2026-12-02T07:53Z References expanded 33 -> 59 (subagent; 26 added, all Crossref-verified; 15 DOIs re-checked by lead). build_references/check_numbers OK; style_lint unchanged (4 pre-existing).
 - 2026-12-02T08:08Z Worker restart (~07:58Z, apparently while the session was idle) killed all jobs; checkpoints committed (8848828); queues relaunched.
+- 2026-12-02T08:15Z Stopped by user (usage limit). All jobs killed; checkpoints, partial results and state committed.
