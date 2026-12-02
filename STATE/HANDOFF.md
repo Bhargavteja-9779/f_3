@@ -1,6 +1,7 @@
 # HANDOFF (updated 2026-12-02, session 7)
 ## Session 7 (branch claude/happy-lamport-63rpli): env "f_3" recreated (new account), data rebuilt, queues relaunched per RELAUNCH block.
 - 08:37Z status: release_soynam_loeo rn_ridge abs seeds 0-2 DONE; cv00_soynam COMPLETE (450/450, exit 0); lmmbase running (heavy, then sens_soynam); reveal running. release_soynam_loeo was OOM-killed (exit 137) when lmmbase started -> relaunched ~08:50Z (fold checkpoints resume).
+- 09:06Z release_soynam_loeo OOM-killed again (seed 3 fold 0 peaks 7.6 GB beside lmmbase 6.9 GB). Moved into the serial heavy chain: lmmbase (running) -> release_soynam_loeo -> sens_soynam; reveal runs in parallel (light, 1.6 GB).
 - New this session: scripts/build_supplementary.py (manuscript/Supplementary_Material.docx/.pdf; only Table S4 SoyNAM pending; --final fails on pending); scripts/grid_edge.py -> results/grid_edge.json (SoyNAM rn_ridge penalty at grid max in 54/54 folds; G2F 0/10), rendered into Limitations (grid namespace). Rerun grid_edge.py before render after runs finish.
 ## STOPPED by user at end of session 6 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 2 units DONE + seed 2 at 17/18 folds; reveal seed 0 DONE + seed 1 partial; lmmbase 1 fold; cv00_soynam 450 partial files; sens_soynam 3 folds.
@@ -51,8 +52,8 @@
 - G2F yield unit unverified (range consistent with bu/acre); SoyNAM coordinates assumed.
 ## RELAUNCH after any worker restart / new session (background jobs die; fold checkpoints resume automatically)
     NT=1 nohup setsid scripts/run_queue.sh "release_soynam_loeo_reveal" >/dev/null 2>&1 &
-    NT=1 nohup setsid scripts/run_queue.sh "release_soynam_loeo" >/dev/null 2>&1 &
-    NT=1 nohup setsid bash -c 'scripts/run_secondary_queue.sh cv00_soynam; scripts/run_queue.sh release_soynam_loeo_lmmbase; scripts/run_secondary_queue.sh sens_soynam' >/dev/null 2>&1 &
+    NT=1 nohup setsid bash -c 'scripts/run_queue.sh release_soynam_loeo_lmmbase; scripts/run_queue.sh release_soynam_loeo; scripts/run_secondary_queue.sh sens_soynam' >/dev/null 2>&1 &
+(session 7: cv00_soynam COMPLETE; release_soynam_loeo is HEAVY too (fold 0 of a new seed peaks ~7.6 GB; OOM-killed twice beside lmmbase) -> now in the serial heavy chain)
     nohup setsid scripts/autocommit.sh >/dev/null 2>&1 &
 (skip any experiment already DONE; heavy jobs cv00/lmmbase/sens must stay serial: ~7 GB each, limit 14.3 GB)
 ## Time estimate (session 4, measured; superseded below)
