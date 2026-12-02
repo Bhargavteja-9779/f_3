@@ -10369,6 +10369,75 @@
   "type": "journal-article",
   "volume": "17"
  },
+ "10.1214/26-ejs2506": {
+  "DOI": "10.1214/26-ejs2506",
+  "article-number": null,
+  "author": [
+   {
+    "affiliation": [
+     {
+      "name": "Department of Statistics, University of Chicago"
+     }
+    ],
+    "family": "Bhattacharyya",
+    "given": "Aabesh",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "first"
+   },
+   {
+    "affiliation": [
+     {
+      "name": "Department of Statistics, University of Chicago"
+     }
+    ],
+    "family": "Barber",
+    "given": "Rina Foygel",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "additional"
+   }
+  ],
+  "container-title": [
+   "Electronic Journal of Statistics"
+  ],
+  "editor": null,
+  "issue": "1",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     1
+    ]
+   ]
+  },
+  "page": "1171-1199",
+  "published-online": null,
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     1
+    ]
+   ]
+  },
+  "publisher": "Institute of Mathematical Statistics",
+  "title": [
+   "Group-weighted conformal prediction"
+  ],
+  "type": "journal-article",
+  "volume": "20"
+ },
  "10.1371/journal.pone.0003395": {
   "DOI": "10.1371/journal.pone.0003395",
   "article-number": null,

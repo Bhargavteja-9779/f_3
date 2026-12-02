@@ -5,7 +5,7 @@ verification.csv (key -> DOI), crossref_cache.json (DOI metadata, from fetch_cro
 manual_refs.json (entries without Crossref records).
 Output: manuscript/source/10_references.md. Exit 1 if any citation is unmapped/unverified or any mapped
 reference is never cited, or if the year in the text disagrees with the publication year."""
-import csv, glob, json, os, re, sys
+import csv, glob, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = os.path.join(ROOT, "manuscript/references")
@@ -29,27 +29,31 @@ def authors(m, n=6):
     for a in m.get("author") or []:
         fam = a.get("family") or a.get("name", "")
         giv = a.get("given", "")
-        ini = " ".join(p[0] + "." for p in re.split(r"[\s\-]+", giv) if p)
+        ini = " ".join(p[0].upper() + "." for p in re.split(r"[\s\-]+", giv) if p)
         out.append(f"{fam}, {ini}".strip(", "))
     if len(out) > n:
         return ", ".join(out[:n]) + ", et al."
     return out[0] if len(out) == 1 else ", ".join(out[:-1]) + ", and " + out[-1]
 
 
-FIX_AUTHOR = {("10.1007/s00122-021-03972-2", "Sánchez"): "Isidro y Sánchez"}  # Crossref splits the compound surname
+FIX_AUTHOR = {("10.1007/s00122-021-03972-2", "Sánchez"): ("Isidro y Sánchez", "J."),  # Crossref splits the compound surname
+              ("10.1093/g3journal/jkag257", "Antonio de Godoy Filho"): ("de Godoy Filho", "Marcos Antonio")}  # middle name filed under family
 FIX_JOURNAL = {"GENETICS": "Genetics"}
 
 
 def fmt_crossref(m):
     for a in m.get("author") or []:
-        fam = FIX_AUTHOR.get((m["DOI"].lower(), a.get("family")))
-        if fam:
-            a["family"], a["given"] = fam, "J."
+        fix = FIX_AUTHOR.get((m["DOI"].lower(), a.get("family")))
+        if fix:
+            a["family"], a["given"] = fix
     title = re.sub(r"\s+", " ", (m.get("title") or [""])[0]).strip().rstrip(".")
-    title = re.sub(r"<[^>]+>", "", title)
-    jour = (m.get("container-title") or [""])[0].replace("®", "")
+    title = html.unescape(re.sub(r"<[^>]+>", "", title))
+    ct = m.get("container-title") or [""]
+    jour = html.unescape(ct[0].replace("®", ""))
     jour = FIX_JOURNAL.get(jour, jour)
     vol, pages = m.get("volume"), m.get("page") or m.get("article-number")
+    if m.get("type") == "book-chapter" and len(ct) > 1:  # proceedings volume in a book series
+        jour = f"In {html.unescape(ct[1])}, {jour}" + (f" (Berlin, Heidelberg: {m['publisher'].replace(' Berlin Heidelberg', '')})" if m.get("publisher") else "")
     s = f"{authors(m)} ({pub_year(m)}). {title}. {jour}"
     if vol:
         s += f" {vol}"

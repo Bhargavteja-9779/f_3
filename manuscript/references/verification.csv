@@ -70,7 +70,7 @@ rrrr2026,10.1093/g3journal/jkag272,Reduced-rank random regression for improved y
 zoned2021,10.1007/s00122-021-03786-2,Projecting results of zoned multi-environment trials to new locations using environmental covariates with random coefficient models: accuracy and precision,2021,Theoretical and Applied Genetics,Crossref API; OpenAlex abstract,2026-11-29,verified
 multienvpi,arXiv:2403.16336,Predictive Inference in Multi-environment Scenarios,2024,arXiv,arXiv API,2026-11-29,verified
 genhier2026,arXiv:2608.15500,Generalized Hierarchical Conformal Prediction,2026,arXiv,arXiv API,2026-11-29,verified
-groupweighted,arXiv:2401.17452,Group-Weighted Conformal Prediction,2024,arXiv,arXiv API,2026-11-29,verified
+groupweighted,10.1214/26-ejs2506,Group-weighted conformal prediction,2026,Electronic Journal of Statistics,Crossref API (authors Bhattacharyya and Barber; published version of arXiv:2401.17452),2026-12-02,verified
 multisource,arXiv:2405.09331,Multi-Source Conformal Inference Under Distribution Shift,2024,arXiv,arXiv API,2026-11-29,verified
 cropweed,arXiv:2308.15094,Group-Conditional Conformal Prediction via Quantile Regression Calibration for Crop and Weed Classification,2023,arXiv,arXiv API,2026-11-29,verified
 multiomicsrev,10.1186/s12859-026-06438-8,Machine learning for multi-omics data integration in crop improvement: a systematic review,2026,BMC Bioinformatics,Crossref API; OpenAlex abstract,2026-11-29,verified
