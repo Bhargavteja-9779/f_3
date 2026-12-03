@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "Session 20: review rounds R0-R13 running (5 fresh reviewer subagents, grouped roles; reports REVIEW/review_Rnn.md). Then author mode (fix FATAL/MAJOR), verifier, response_Rnn.md.",
+  "next_action": "STOPPED by user (session 20). R0-R13 reports written (REVIEW/review_R00-R13.md; issues in REVIEW/raw/issues_[ABCE].csv; group D (R04/R06/R08) has no CSV -> extract its issues from the md files). NEXT: merge raw CSVs into REVIEW/issues.csv; then author mode per HANDOFF \"R0-R13 remediation plan\" (fatal: null baseline, integrity disclosure, LOYO, abstract outcome switching); J.5 -> E.6.5 novelty loop (reframe as evaluation).",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -28,7 +28,7 @@
     "G2F maize hybrids 2014-2017, Improved G2F (Zenodo 10.5281/zenodo.6366736, CC-BY-4.0): 7731 plots, 707 hybrids, 84 environments, 56 EC",
     "SoyNAM soybean RILs (CRAN SoyNAM 1.6.1): 56042 records, 5143 lines, 18 environments 2011-2013; NASA POWER weather"
   ],
-  "review_round": 0,
+  "review_round": 1,
   "open_fatal": 0,
   "open_major": 0,
   "open_moderate": 0,
@@ -40,6 +40,6 @@
   "session_seq": 20,
   "working_branch": "claude/modest-lamport-wg44hw",
   "last_commit": null,
-  "updated_utc": "2026-12-03T18:58Z",
+  "updated_utc": "2026-12-03T19:45Z",
   "benchmark_gate": "passed v3_novelty1"
 }

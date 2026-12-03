@@ -57,3 +57,4 @@
 2026-12-03T15:48:47Z S19 E15 shift_dev done (25 splits); manuscript updated (8243 words); check_numbers OK
 2026-12-03T15:50:28Z S19 rescoring v3_novelty1: GATE PASSED; fixed p=0.0000 render and sens_soynam aggregation
 - 2026-12-03T18:58Z Resumed (session 20) on claude/modest-lamport-wg44hw after ff-merge of charming-curie (session 19; contains all branches). Same container (data present). Starting R0-R13 with 5 fresh reviewer subagents (roles grouped to save tokens: R0/R9/R13, R1/R2/R10, R3/R11/R12, R4/R6/R8, R5/R7).
+- 2026-12-03T19:45Z R0-R13 written by 5 fresh subagents (R04/R06/R08 agent stopped before writing its issues CSV). Key findings: null-mean baseline matches/beats primary intervals; integrity disclosure gaps (Table S1 lists 38/63 accesses; Amendment 3 post hoc; G2F primary test unreported); LOYO E-TOL-CV pooled 0.762. Stopped by user (usage limit, session 20); remediation plan in HANDOFF.

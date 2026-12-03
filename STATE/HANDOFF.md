@@ -1,4 +1,19 @@
 # HANDOFF (updated 2026-12-03, session 18)
+## STOPPED by user at end of session 20 (usage limit; continuing in a new account). Nothing running. All review reports committed.
+- R0-R13 DONE as 5 fresh subagents (grouped roles; decision in DECISIONS.md). Reports: REVIEW/review_R00..R13.md. Issues: REVIEW/raw/issues_A/B/C/E.csv (group D = R04/R06/R08 was stopped before writing its CSV: extract issues from those md files). Reviewer null-baseline script: REVIEW/raw/null_baseline_R11.py. Not yet merged into REVIEW/issues.csv; no fixes made yet.
+- Verdicts: Reject from R00, R05, R07, R11, R12, R13; Major revision (borderline reject) from R01, R02, R03, R09, R10. Same container; data present.
+### R0-R13 remediation plan (author mode; user instruction: fix FATAL/MAJOR only)
+1. NULL BASELINE (R00-2, R07-1, R11-1 FATAL): add grand-mean (and genotype-mean) learner as a reported, disclosed POST HOC comparator on G2F 2017 and SoyNAM (release_*_null). Grand mean + E-TOL calibration: G2F 94.7% env rate, width 184.5 vs primary E-TOL-CV 73.7% / 170.3; SoyNAM 100% / 4676 vs 94.4% / 4810. Rewrite the claims accordingly.
+2. INTEGRITY (R12-1..4 FATAL): Table S1 must list ALL 63 test accesses with why they were repeated (resumes after usage-limit stops; only src change was LightGBM thread count, per R07); disclose Amendment 3 as post hoc (registered after locked results, triggered by a novelty check); report the non-significant pre-registered G2F primary test (Holm p=0.36) and the full test table in the Supplement; AI statement must not claim verification while AUTHOR_VERIFICATION_CHECKLIST is unticked (state it is pending author verification) -> HUMAN item.
+3. ABSTRACT OUTCOME SWITCHING (R13-2, R03-3, R07-3): lead with pre-registered primary E-TOL-CV ridge 74% (CI 49-91%); state that all well-covering intervals exceed the pre-registered width rule (2x SD); report the failed confirmatory tests (R11-2).
+4. LOYO (R05-1 FATAL, R03-1): leave-one-year-out on development years (R05 found E-TOL-CV 0.905/0.714/0.696, pooled 0.762; E-TOL pooled 0.893). Run it as a disclosed post hoc analysis and report it.
+5. WIDTH-MATCHED analysis (R07-2): rate-versus-width frontier, no refitting.
+6. Infinite intervals shown as 100% coverage (R09-2): mark them as infinite/NA in Table 2 and Figs 2, 3, 6. E-CQR results must be discussed (R09-1, R01-5).
+7. "Plot" -> "entry mean" throughout; fix the last limitation (R03-8, R05-3, R01-3).
+8. NOVELTY (R02-1..3, R11-3, R10-3): cite Duchi et al. 2024, Park et al. 2022 (PAC prediction sets), Fisch et al. 2021; drop the "first per-environment guarantee" claim; describe E-TOL guarantee correctly (marginal over envs; E-TOL-CV has none). Reframe as the first MET/genomic-prediction EVALUATION, with the honest negative finding that the coverage comes from width spanning environment-mean spread. J.5 says a MAJOR novelty concern -> E.6.5 novelty loop before more reviews.
+9. SoyNAM genomic signal (R01-2, R05-2, R07-5): ridge penalty at grid edge in 90/90 folds, r=0.08. Options: full-marker GBLUP baseline (release_*_gblup), or state as a limitation; also report the SoyNAM forward split already defined in data/splits.
+10. Mixed-model comparator misspecified (R01-4, R10-1): heterogeneous-variance LMM, or a limitation.
+11. HUMAN items: authors/affiliations, CRediT, funding, code DOI (R00-1); verify G2F yield unit (R00-3); tick AUTHOR_VERIFICATION_CHECKLIST (R00-4/R12-4).
 ## Session 19 (branch claude/charming-curie-xsxuy0): E.6.5 novelty iteration 1 DONE -> BENCHMARK GATE PASSED (v3_novelty1, novelty 3 = P75).
 - Amendment 3 / E15 shift_dev (dev only): CHK-E-TOL-CV rate 0.909 at every common shift m (invariance proposition, Methods 2.4); E-TOL-CV 0.92->0.41, LMM-SEP 0.65->0.27 at m=2. Results 3.6 + Discussion 4.3 paragraphs; shift namespace in render.
 - Fixed: p-values rendered as "0.0000" (now peq); sens_soynam rate/min now aggregated like the main analysis (seed-averaged env coverage; 94% not 97%).
