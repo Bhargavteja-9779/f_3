@@ -113,6 +113,14 @@ def main():
             m: {k: float(np.mean([r["results"][m][k] for r in cv])) for k in METRICS}
             for m in cv[0]["results"]}
         out["cv00_soynam_units"] = len(cv)
+    sh = load("shift_dev")
+    if sh:  # E15 (Amendment 3): split files hold per-split summaries only; estimand = mean over fold-seed splits
+        keys = ["coverage_env_mean", "env_guarantee_rate", "width_env_mean", "interval_score_env_mean", "coverage_env_min"]
+        summ = {"n_splits": len(sh)}
+        for m_ in sh[0]["results"]:
+            summ[m_] = {meth: {k: float(np.mean([r["results"][m_][meth][k] for r in sh])) for k in keys}
+                        for meth in sh[0]["results"][m_]}
+        json.dump(summ, open(ROOT / "results/secondary/shift_dev_summary.json", "w"), indent=1)
     json.dump(out, open(ROOT / "results" / "secondary_summary.json", "w"), indent=1)
     print("wrote results/secondary_summary.json:", list(out))
 
