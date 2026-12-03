@@ -93,6 +93,10 @@ def load(dataset):
     else:
         env_group = np.arange(len(envs))
     gpc = GenotypePCs(100).fit(d["H"]).scores_
+    # E16 GBLUP kernel: marker PCs of all genotypes, up to 1000 (G2F: full rank; SoyNAM: share of variance logged)
+    gfull = GenotypePCs(1000).fit(d["H"])
+    from gxecp import models as _M
+    _M.set_genomic(gfull.scores_); _M.GENO_VAR_EXPLAINED = float(gfull.var_ratio_.sum())
     return d, sp, envs, env_group, gpc
 
 

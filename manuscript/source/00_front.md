@@ -2,7 +2,11 @@
 
 Running title: Prediction intervals for untested environments
 
-[AUTHOR NAMES AND AFFILIATIONS TO BE ADDED BY THE AUTHORS]
+P N Bhargav Teja¹, [SECOND AUTHOR NAME]¹*
+
+¹ Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India
+
+\* Correspondence: [SECOND AUTHOR NAME], [CORRESPONDING AUTHOR EMAIL]
 
 Keywords: genomic prediction, genotype-by-environment interaction, prediction intervals, conformal prediction, multi-environment trials, uncertainty quantification, maize, soybean
 

@@ -69,7 +69,53 @@ class NullModel:
         return np.full(len(X), self.mu_)
 
 
+GENO_FULL = None  # (n_genotypes x r) marker principal-component scores (all genotypes, label-free), set by run_all.load
+
+
+def set_genomic(scores):
+    global GENO_FULL
+    GENO_FULL = np.asarray(scores, dtype=np.float64)
+
+
+class GBLUPModel:
+    """POST HOC (Amendment 4, E16): two-stage GBLUP for untested environments.
+    X columns: [genotype index, environment index]. Stage 1: within-environment centred yields are averaged per
+    genotype. Stage 2: REML ridge (GBLUP with kernel Z Z', Z = marker PC scores of all genotypes) on the genotype
+    means; the variance ratio is estimated by REML via the SVD of the centred design (no tuning grid).
+    Prediction for an untested environment: mean of the training environment means + genomic BLUP."""
+
+    def fit(self, X, y):
+        g = X[:, 0].astype(int); e = X[:, 1].astype(int)
+        ue, ie = np.unique(e, return_inverse=True)
+        em = np.bincount(ie, y) / np.bincount(ie)
+        self.mu_env_ = float(em.mean())
+        yc = y - em[ie]
+        ug, ig = np.unique(g, return_inverse=True)
+        mg = np.bincount(ig, yc) / np.bincount(ig)
+        Z = GENO_FULL[ug]; zc = Z.mean(0); Zc = Z - zc; m0 = mg.mean(); yv = mg - m0
+        U, d, Vt = np.linalg.svd(Zc, full_matrices=False)
+        d2 = d ** 2; w = U.T @ yv; ss0 = max(float(yv @ yv - w @ w), 0.0); n = len(yv); r = len(d)
+        def nll(loglam):
+            lam = np.exp(loglam)
+            q = float((w ** 2 / (d2 + lam)).sum() + ss0 / lam)
+            return (n - 1) * np.log(q / (n - 1)) + np.log(d2 + lam).sum() + (n - 1 - r) * np.log(lam)
+        from scipy.optimize import minimize_scalar
+        grid = np.linspace(-12, 18, 61) + np.log(np.mean(d2))
+        x0 = grid[int(np.argmin([nll(v) for v in grid]))]
+        res = minimize_scalar(nll, bounds=(x0 - 0.5, x0 + 0.5), method="bounded")
+        self.lambda_ = float(np.exp(res.x))
+        self.beta_ = Vt.T @ (d / (d2 + self.lambda_) * w)
+        self.zc_, self.m0_ = zc, float(m0)
+        return self
+
+    def predict(self, X):
+        g = X[:, 0].astype(int)
+        return self.mu_env_ + self.m0_ + (GENO_FULL[g] - self.zc_) @ self.beta_
+
+
 def make(learner, params, seed=0):
+    if learner == "gblup":
+        return GBLUPModel()
     if learner == "null":
         return NullModel()
     if learner in ("rn_ridge", "main_ridge"):
@@ -80,7 +126,7 @@ def make(learner, params, seed=0):
 
 
 def grid(learner):
-    if learner == "null":
+    if learner in ("null", "gblup"):
         return [dict()]
     if learner in ("rn_ridge", "main_ridge"):
         return [dict(alpha=a) for a in RIDGE_GRID]

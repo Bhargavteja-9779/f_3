@@ -13,7 +13,7 @@ CAL_FRAC = 0.30    # fraction of training environment groups used for calibratio
 ROW_CAL_FRAC = 0.30
 K_ROW = 5
 
-BASELINES = ["LMM-SEP", "BayesRidge", "Param2L", "QGBM", "R-SCP", "R-CVplus", "R-CQR"]
+BASELINES = ["LMM-SEP", "LMM-SEP-het", "BayesRidge", "Param2L", "QGBM", "R-SCP", "R-CVplus", "R-CQR"]
 PROPOSED = ["E-SCP", "E-CVplus", "E-CQR", "E-TOL", "E-TOL-CV", "EN-SCP", "EN-TOL", "EW-SCP", "EW-TOL",
             "EWN-SCP", "EWN-TOL", "EN-TOL-CV", "EW-TOL-CV", "EWN-TOL-CV"]
 
@@ -21,6 +21,17 @@ PROPOSED = ["E-SCP", "E-CVplus", "E-CQR", "E-TOL", "E-TOL-CV", "EN-SCP", "EN-TOL
 # Learner-independent baselines (LMM-SEP, quantile-boosting family) depend only on the data split, target and seed.
 # They are cached within a process so that running several base learners does not refit them (identical results).
 _CACHE = {}
+
+
+def _mixture_halfwidth(v0, s2_list, alpha, iters=60):
+    """Half-width h with mean_j P(|N(0, v0 + s2_j)| <= h) = 1 - alpha, per row (bisection)."""
+    sd = np.sqrt(np.maximum(v0[:, None] + np.asarray(s2_list)[None, :], 1e-12))
+    lo, hi = np.zeros(len(v0)), 10 * sd.max(1)
+    for _ in range(iters):
+        mid = (lo + hi) / 2
+        cov = (2 * norm.cdf(mid[:, None] / sd) - 1).mean(1)
+        lo, hi = np.where(cov < 1 - alpha, mid, lo), np.where(cov < 1 - alpha, hi, mid)
+    return (lo + hi) / 2
 
 
 def _key(kind, train_envs, test_envs, target, seed, alpha, delta):
@@ -43,8 +54,8 @@ def run_split(data, gpc, train_envs, test_envs, learner, seed, alpha=0.1, delta=
     tr = np.isin(e_all, train_envs); te = np.isin(e_all, test_envs)
     sc = ECScaler().fit(data["EC"], np.asarray(train_envs), n_pc=n_ec_pc)
     ecz = sc.transform(data["EC"]); zpc = sc.pcs(data["EC"])
-    kind = {"rn_ridge": "rn", "main_ridge": "main", "lgbm": "tree", "null": "main"}[learner]
-    X = design(gpc, ecz, g_all, e_all, kind)
+    kind = {"rn_ridge": "rn", "main_ridge": "main", "lgbm": "tree", "null": "main", "gblup": "ids"}[learner]
+    X = np.column_stack([g_all, e_all]).astype(float) if kind == "ids" else design(gpc, ecz, g_all, e_all, kind)
     y = y_all.copy()
     if target == "centred":
         for e in np.unique(e_all):
@@ -83,15 +94,17 @@ def run_split(data, gpc, train_envs, test_envs, learner, seed, alpha=0.1, delta=
     iv["Param2L"] = (yhat - z * math.sqrt(s2), yhat + z * math.sqrt(s2))
 
     # BayesRidge (same design as ridge learners; iid residual)
-    br = M.BayesRidgeModel().fit(Xtr if learner != "lgbm" else design(gpc, ecz, g_all, e_all, "rn")[tri], ytr)
-    Xb = Xte if learner != "lgbm" else design(gpc, ecz, g_all, e_all, "rn")[tei]
+    br = M.BayesRidgeModel().fit(Xtr if learner not in ("lgbm", "gblup") else design(gpc, ecz, g_all, e_all, "rn")[tri], ytr)
+    Xb = Xte if learner not in ("lgbm", "gblup") else design(gpc, ecz, g_all, e_all, "rn")[tei]
     mu_b, sd_b = br.predict(Xb, return_std=True)
     iv["BayesRidge"] = (mu_b - z * sd_b, mu_b + z * sd_b)
 
     # LMM-SEP: REML multi-block mixed model (G + GxEC + ENV random, EC fixed); new-environment SEP interval
     lkey = _key("lmm", train_envs, test_envs, target, seed, alpha, delta)
     if "LMM-SEP" in (methods or BASELINES) and lkey in _CACHE:
-        iv["LMM-SEP"], out["info"]["lmm_var_components"], out["point_lmm"] = _CACHE[lkey]
+        iv["LMM-SEP"], out["info"]["lmm_var_components"], out["point_lmm"], het = _CACHE[lkey]
+        if het is not None:
+            iv["LMM-SEP-het"] = het
     elif "LMM-SEP" in (methods or BASELINES):
         Xrn = design(gpc, ecz, g_all, e_all, "rn"); ng, ne = gpc.shape[1], ecz.shape[1]
         envs_tr_u = np.unique(etr); eloc = {e: i for i, e in enumerate(envs_tr_u)}
@@ -107,7 +120,15 @@ def run_split(data, gpc, train_envs, test_envs, learner, seed, alpha=0.1, delta=
                                                  s2GE=float(lmm.s2b_[1]), s2ENV=float(lmm.s2b_[2]),
                                                  converged=lmm.reml_converged_)
         out["point_lmm"] = point_metrics(yte, mu_l, ete)
-        _CACHE[lkey] = (iv["LMM-SEP"], out["info"]["lmm_var_components"], out["point_lmm"])
+        # POST HOC (Amendment 4, E17): heteroscedastic model-based interval. The residual variance of the new
+        # environment is unknown; it is drawn from the within-environment residual variances of the training
+        # environments (in-sample LMM residuals incl. the environment BLUP), giving a normal mixture per row.
+        r_in = ytr - lmm.predict(Ftr, Ztr)
+        s2e_env = np.array([r_in[etr == e].var() for e in envs_tr_u])
+        v0 = v_l - lmm.s2e_
+        h = _mixture_halfwidth(v0, s2e_env, alpha)
+        iv["LMM-SEP-het"] = (mu_l - h, mu_l + h)
+        _CACHE[lkey] = (iv["LMM-SEP"], out["info"]["lmm_var_components"], out["point_lmm"], iv["LMM-SEP-het"])
 
     # E-CVplus: environment-level CV+ with environment-balanced weights
     lo, hi = C.cv_plus(Pte, fold, r_oof, w_env_bal, alpha)
