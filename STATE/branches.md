@@ -1,12 +1,16 @@
-# Branch survey (session 11, 2026-12-03)
-| branch | last commit | completed | session_seq |
-|---|---|---|---|
-| wonderful-fermi-j8cw70 | 2026-12-03 06:15 | 16 | 10 |
-| charming-curie-xsxuy0 | 2026-12-02 20:52 | 16 | 9 |
-| trusting-galileo-k9rs13 | 2026-12-02 15:39 | 16 | 8 |
-| happy-lamport-63rpli | 2026-12-02 10:04 | 16 | 7 |
-| happy-fermi-90jt0m | 2026-12-02 08:15 | 16 | 6 |
-| adoring-noether-rlnkeg | 2026-12-02 05:12 | 16 | 5 |
-| adoring-mendel-kz1i1k | 2026-12-01 22:05 | 16 | 3 |
-| modest-wright-slrnku | 2026-11-30 09:09 | 16 | 2 |
-Chosen: wonderful-fermi-j8cw70 (highest session_seq; contains all others). Fast-forwarded claude/nifty-hypatia-5azqn9; no unmerged branches remain.
+# Branch table (session 12, 2026-12-03T07:28Z)
+| branch | session_seq | updated_utc |
+|---|---|---|
+| nifty-hypatia-5azqn9 | 11 | 2026-12-03T06:25Z | <- chosen (contains all others)
+| wonderful-fermi-j8cw70 | 10 | 2026-12-03T06:15Z |
+| charming-curie-xsxuy0 | 9 | 2026-12-02T20:52Z |
+| trusting-galileo-k9rs13 | 8 | 2026-12-02T15:20Z |
+| happy-lamport-63rpli | 7 | 2026-12-02T08:34Z |
+| happy-fermi-90jt0m | 6 | 2026-12-02T08:15Z |
+| adoring-noether-rlnkeg | 5 | 2026-12-02T05:12Z |
+| adoring-mendel-kz1i1k | 3 | 2026-12-01T22:05Z |
+| fervent-ramanujan / modest-wright | 2 | 2026-11-30T09:09Z |
+All have 16 completed_steps; none unmerged into nifty-hypatia.
+
+## Session 14 (2026-12-03T10:08Z)
+All 11 remote branches are ancestors of origin/claude/charming-curie-xsxuy0 (session_seq 13, 16 completed steps, updated 2026-12-03T08:33Z) -> ff-merged into claude/modest-lamport-wg44hw.
