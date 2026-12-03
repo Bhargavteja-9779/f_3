@@ -39,3 +39,4 @@
 - 2026-12-03T06:15Z Stopped by user (usage limit, session 10). All jobs killed; checkpoints, partial results and state committed.
 - 2026-12-03T06:25Z Resumed (session 11) on claude/nifty-hypatia-5azqn9 after ff-merge of wonderful-fermi (contains all branches). Switched session to env 'f_3'; data rebuilt (checksums ok); verify_state OK; 9 tests pass. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit.
 - 2026-12-03T07:28Z Resumed (session 12) on claude/fervent-ramanujan-vc7wtc after ff-merge of nifty-hypatia. Data rebuilt (checksums ok); verify_state OK; 9 tests pass. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit.
+- 2026-12-03T07:28Z Verified Mallick et al. 2026 (arXiv:2608.15500, GHCP) via OpenAlex (authors + abstract); cited in Methods (check-informed) as the closest method for partially observed new groups; references 60, check_numbers OK. Resolves the R2 'must check' item.
