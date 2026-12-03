@@ -1,0 +1,1 @@
+fold 0: 94.2s {'n_train': 50931, 'n_test': 5111, 'n_train_env': 17, 'n_test_env': 1, 'learner': 'main_ridge', 'seed': 2, 'target': 'absolute', 'params': {'alpha': 1000000.0}, 'inner_rmse': 1159.8793149854494, 'lmm_var_components': {'s2e': 462656.3706331807, 's2G': 123.15054296454562, 's2GE': 124.48093923941884, 's2ENV': 836412.861532228, 'converged': True}, 'n_cal_env_split': 5}
