@@ -1,0 +1,179 @@
+{
+ "n_splits": 25,
+ "0.0": {
+  "CHK-E-CVplus": {
+   "coverage_env_mean": 0.9179645248261966,
+   "env_guarantee_rate": 0.747948717948718,
+   "width_env_mean": 105.48519217111408,
+   "interval_score_env_mean": 128.9640014475891,
+   "coverage_env_min": 0.6826856587623261
+  },
+  "CHK-E-TOL-CV": {
+   "coverage_env_mean": 0.9613064432130038,
+   "env_guarantee_rate": 0.909047619047619,
+   "width_env_mean": 123.95102643113343,
+   "interval_score_env_mean": 137.27071078190207,
+   "coverage_env_min": 0.8269452539130565
+  },
+  "CHK-R-CVplus": {
+   "coverage_env_mean": 0.8837106188857277,
+   "env_guarantee_rate": 0.5826739926739927,
+   "width_env_mean": 91.56891834092167,
+   "interval_score_env_mean": 127.78462958511582,
+   "coverage_env_min": 0.6301543613413373
+  },
+  "CHK-LMM": {
+   "coverage_env_mean": 0.9055669499436984,
+   "env_guarantee_rate": 0.6726373626373626,
+   "width_env_mean": 97.26652353363326,
+   "interval_score_env_mean": 125.50666888798114,
+   "coverage_env_min": 0.6715550964691809
+  },
+  "E-TOL-CV (k=0)": {
+   "coverage_env_mean": 0.9733343721590805,
+   "env_guarantee_rate": 0.915934065934066,
+   "width_env_mean": 174.2762146822073,
+   "interval_score_env_mean": 181.1422375758808,
+   "coverage_env_min": 0.8550436153055537
+  },
+  "LMM-SEP (k=0)": {
+   "coverage_env_mean": 0.8635299310509424,
+   "env_guarantee_rate": 0.6497069597069597,
+   "width_env_mean": 137.23056945965493,
+   "interval_score_env_mean": 189.3088728885494,
+   "coverage_env_min": 0.3906464190965736
+  }
+ },
+ "0.5": {
+  "CHK-E-CVplus": {
+   "coverage_env_mean": 0.9179645248261966,
+   "env_guarantee_rate": 0.747948717948718,
+   "width_env_mean": 105.48519217111408,
+   "interval_score_env_mean": 128.9640014475891,
+   "coverage_env_min": 0.6826856587623261
+  },
+  "CHK-E-TOL-CV": {
+   "coverage_env_mean": 0.9613064432130038,
+   "env_guarantee_rate": 0.909047619047619,
+   "width_env_mean": 123.95102643113343,
+   "interval_score_env_mean": 137.27071078190207,
+   "coverage_env_min": 0.8269452539130565
+  },
+  "CHK-R-CVplus": {
+   "coverage_env_mean": 0.8837106188857277,
+   "env_guarantee_rate": 0.5826739926739927,
+   "width_env_mean": 91.56891834092167,
+   "interval_score_env_mean": 127.78462958511582,
+   "coverage_env_min": 0.6301543613413373
+  },
+  "CHK-LMM": {
+   "coverage_env_mean": 0.9042823522525086,
+   "env_guarantee_rate": 0.6578754578754578,
+   "width_env_mean": 97.26652353363325,
+   "interval_score_env_mean": 125.05900001061283,
+   "coverage_env_min": 0.6694792722685822
+  },
+  "E-TOL-CV (k=0)": {
+   "coverage_env_mean": 0.968011979618703,
+   "env_guarantee_rate": 0.8891208791208791,
+   "width_env_mean": 174.2762146822073,
+   "interval_score_env_mean": 182.8347648707958,
+   "coverage_env_min": 0.8099472516966061
+  },
+  "LMM-SEP (k=0)": {
+   "coverage_env_mean": 0.8582795563420511,
+   "env_guarantee_rate": 0.6404029304029304,
+   "width_env_mean": 137.23056945965493,
+   "interval_score_env_mean": 196.36279543328422,
+   "coverage_env_min": 0.4207005541039412
+  }
+ },
+ "1.0": {
+  "CHK-E-CVplus": {
+   "coverage_env_mean": 0.9179645248261966,
+   "env_guarantee_rate": 0.747948717948718,
+   "width_env_mean": 105.48519217111408,
+   "interval_score_env_mean": 128.9640014475891,
+   "coverage_env_min": 0.6826856587623261
+  },
+  "CHK-E-TOL-CV": {
+   "coverage_env_mean": 0.9613064432130038,
+   "env_guarantee_rate": 0.909047619047619,
+   "width_env_mean": 123.95102643113347,
+   "interval_score_env_mean": 137.27071078190207,
+   "coverage_env_min": 0.8269452539130565
+  },
+  "CHK-R-CVplus": {
+   "coverage_env_mean": 0.8837106188857277,
+   "env_guarantee_rate": 0.5826739926739927,
+   "width_env_mean": 91.56891834092167,
+   "interval_score_env_mean": 127.78462958511582,
+   "coverage_env_min": 0.6301543613413373
+  },
+  "CHK-LMM": {
+   "coverage_env_mean": 0.9025835840562496,
+   "env_guarantee_rate": 0.6583516483516483,
+   "width_env_mean": 97.26652353363325,
+   "interval_score_env_mean": 124.90386922021183,
+   "coverage_env_min": 0.6619887601470877
+  },
+  "E-TOL-CV (k=0)": {
+   "coverage_env_mean": 0.936631399770036,
+   "env_guarantee_rate": 0.8168498168498168,
+   "width_env_mean": 174.2762146822073,
+   "interval_score_env_mean": 194.44492000218335,
+   "coverage_env_min": 0.6523749391234785
+  },
+  "LMM-SEP (k=0)": {
+   "coverage_env_mean": 0.8062976982986185,
+   "env_guarantee_rate": 0.5493406593406593,
+   "width_env_mean": 137.23056945965493,
+   "interval_score_env_mean": 230.99355690480508,
+   "coverage_env_min": 0.2672362821601251
+  }
+ },
+ "2.0": {
+  "CHK-E-CVplus": {
+   "coverage_env_mean": 0.9179645248261966,
+   "env_guarantee_rate": 0.747948717948718,
+   "width_env_mean": 105.48519217111408,
+   "interval_score_env_mean": 128.96400144758914,
+   "coverage_env_min": 0.6826856587623261
+  },
+  "CHK-E-TOL-CV": {
+   "coverage_env_mean": 0.9613064432130038,
+   "env_guarantee_rate": 0.909047619047619,
+   "width_env_mean": 123.95102643113347,
+   "interval_score_env_mean": 137.27071078190207,
+   "coverage_env_min": 0.8269452539130565
+  },
+  "CHK-R-CVplus": {
+   "coverage_env_mean": 0.8837106188857277,
+   "env_guarantee_rate": 0.5826739926739927,
+   "width_env_mean": 91.56891834092167,
+   "interval_score_env_mean": 127.78462958511582,
+   "coverage_env_min": 0.6301543613413373
+  },
+  "CHK-LMM": {
+   "coverage_env_mean": 0.8992481311629438,
+   "env_guarantee_rate": 0.6234065934065934,
+   "width_env_mean": 97.26652353363325,
+   "interval_score_env_mean": 125.71459651603826,
+   "coverage_env_min": 0.675414419765153
+  },
+  "E-TOL-CV (k=0)": {
+   "coverage_env_mean": 0.7357772612104877,
+   "env_guarantee_rate": 0.41227106227106225,
+   "width_env_mean": 174.2762146822073,
+   "interval_score_env_mean": 284.42840842269226,
+   "coverage_env_min": 0.20978050185161723
+  },
+  "LMM-SEP (k=0)": {
+   "coverage_env_mean": 0.5620967173508933,
+   "env_guarantee_rate": 0.2739194139194139,
+   "width_env_mean": 137.23056945965493,
+   "interval_score_env_mean": 410.2538177592313,
+   "coverage_env_min": 0.04234116122626329
+  }
+ }
+}

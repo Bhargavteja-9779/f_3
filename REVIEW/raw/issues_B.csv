@@ -1,0 +1,23 @@
+id,round,severity,summary,needs_experiment
+R01-1,1,MAJOR,"Primary target (absolute yield) irrelevant to selection; recommended E-TOL-CV intervals uninformatively wide by own rule (G2F 170 vs 80; SoyNAM 4810 vs 2170 kg/ha); decision analysis selects zero hybrids",yes
+R01-2,1,MAJOR,"SoyNAM predictor non-genomic: ridge penalty at grid max in 90/90 folds, within-env r 0.08, RMSE 1108 > test SD 1085; 100-PC truncation in NAM panel; external validation does not test GP intervals",yes
+R01-3,1,MAJOR,"Records are entry means (Ismean.x; SoyNAM duplicates averaged) not plots; final limitation inverted; G2F yield unit unverified ('yield units'); no h2/replication/subset selection reported",no
+R01-4,1,MAJOR,"LMM-SEP comparator misspecified (homoscedastic residual, no year, no residual GxE) and targets marginal not per-env coverage; need heterogeneous-variance LMM and model-based (alpha,delta) interval",yes
+R01-5,1,MAJOR,"Headline per-env result variant-selected (abstract uses E-TOL 84% not pre-registered E-TOL-CV 74% = 14/19 vs LMM 13/19); E-CQR (0.95 rate, best score) never discussed",no
+R01-6,1,MODERATE,"Check-informed reveal assumes random entries; real checks/early entries non-exchangeable; no full LMM refit competitor",yes
+R01-7,1,MODERATE,"Year-shift explanation untested; single forward year; SoyNAM LOEO is not a new-year design; add leave-one-year-out",yes
+R01-8,1,MODERATE,"No variance components/h2/GxE share reported or linked to interval width",no
+R02-1,1,MAJOR,"Claim that per-environment tolerance guarantee not applied at environment level is false: Duchi et al. 2024 (alpha,delta)-coverage; Park et al. 2022 PAC meta-learning; authors' own novelty map concedes",no
+R02-2,1,MAJOR,"Guarantee mis-described: E-TOL is marginal not training-conditional/tolerance; E-TOL-CV (OOF thresholds around full fit) has no guarantee; E-CVplus pooling validity only asymptotic",no
+R02-3,1,MAJOR,"Check-informed intervals anticipated (Fisch et al. 2021; Park et al. 2022; Mallick 2026; Duchi 2024); invariance proposition elementary, E15 cannot fail; Amendment 3 post hoc novelty-driven, undisclosed",no
+R02-4,1,MAJOR,"Missing related work incl. items in authors' own matrix: Melki 2023, potato CQR 2026, ProtCOVER, Allohibi/Shahbazi 2026, Ding 2023, possible FPS 2026 conformal-GP sesame paper",no
+R02-5,1,MODERATE,"Row-level undercoverage predictable from residual ICC; present as quantification with analytic expectation",no
+R02-6,1,MODERATE,"Enviromic weighting is a direct port with pre-predicted null result; demote to supplement",no
+R10-1,1,MAJOR,"Unfair central comparison with mixed model (misspecified, target mismatch, one-environment margin, E-CQR ignored)",yes
+R10-2,1,MAJOR,"External SoyNAM validation does not test genomic prediction",yes
+R10-3,1,MAJOR,"Methodological novelty overclaimed; reframe as first MET/GP evaluation and cite prior work",no
+R10-4,1,MAJOR,"Breeding relevance not demonstrated; units, means-vs-plots and h2 issues",yes
+R10-5,1,MAJOR,"Test-lock integrity: 43 SoyNAM release accesses from 26 commits labelled frozen; changes/metric effects undisclosed; Amendment 3 post hoc",no
+R10-6,1,MODERATE,"19/18 environments; H2 failure rule nearly unfalsifiable (fails only at <=13/19); one forward year",yes
+R10-7,1,MODERATE,"Check-informed scenario realism (random reveal)",yes
+R10-8,1,MODERATE,"No variance-component interpretation or year-shift diagnosis",partly

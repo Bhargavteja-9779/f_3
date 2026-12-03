@@ -50,7 +50,8 @@ def offsets(resid, env, revealed):
 
 
 def run_split_reveal(data, gpc, train_envs, test_envs, learner, seed, ks=(1, 3, 5, 10), alpha=0.1, delta=0.1,
-                     target="absolute", env_group=None, n_ec_pc=5):
+                     target="absolute", env_group=None, n_ec_pc=5, shifts=None):
+    """shifts (Amendment 3, E15): list of m; test yields get + m*sqrt(s2ENV) after all fitting; results under by_shift."""
     e_all, g_all, y = data["e_idx"], data["g_idx"], data["y"].astype(float)
     if env_group is None:
         env_group = np.arange(len(data["envs"]))
@@ -83,29 +84,33 @@ def run_split_reveal(data, gpc, train_envs, test_envs, learner, seed, ks=(1, 3, 
     s2env, s2e = float(lmm.s2b_[2]), float(lmm.s2e_)
     z = norm.ppf(1 - alpha / 2)
     out = {"info": dict(learner=learner, seed=seed, target=target, params=params, s2ENV=s2env, s2e=s2e), "by_k": {}}
-    for k in ks:
-        rng = np.random.default_rng(seed * 1000 + k)
-        rev_tr = reveal_mask(etr, k, rng); rev_te = reveal_mask(ete, k, rng)
-        b_tr = offsets(r_tr, etr, rev_tr)
-        s = np.abs(r_tr - np.array([b_tr[e] for e in etr]))[~rev_tr]; es = etr[~rev_tr]
-        thr_pool = C.env_pooled_threshold(s, es, alpha)
-        thr_tol = C.env_tolerance_threshold(s, es, alpha, delta)
-        rr = np.abs(ytr - oof_r - np.array([offsets(ytr - oof_r, etr, rev_tr)[e] for e in etr]))[~rev_tr]
-        thr_row = C.split_conformal_threshold(rr, alpha)
-        b_te = offsets(yte - yhat, ete, rev_te); bt = np.array([b_te[e] for e in ete])
-        bl = offsets(yte - mu_l, ete, rev_te); nrev = {e: int(((ete == e) & rev_te).sum()) for e in np.unique(ete)}
-        shrink = np.array([s2env / (s2env + s2e / max(nrev[e], 1)) if nrev[e] > 0 else 0.0 for e in ete])
-        mu_c = mu_l + shrink * np.array([bl[e] for e in ete])
-        sd_c = np.sqrt(v_l + s2env * (1 - shrink))
-        ivs = {"CHK-E-CVplus": (yhat + bt - thr_pool, yhat + bt + thr_pool),
-               "CHK-E-TOL-CV": (yhat + bt - thr_tol, yhat + bt + thr_tol),
-               "CHK-R-CVplus": (yhat + bt - thr_row, yhat + bt + thr_row),
-               "CHK-LMM": (mu_c - z * sd_c, mu_c + z * sd_c)}
-        # no-reveal references evaluated on the same unrevealed plots
-        thr0 = C.env_tolerance_threshold(np.abs(r_tr), etr, alpha, delta)
-        ivs["E-TOL-CV (k=0)"] = (yhat - thr0, yhat + thr0)
-        sd0 = np.sqrt(v_l + s2env); ivs["LMM-SEP (k=0)"] = (mu_l - z * sd0, mu_l + z * sd0)
-        keep = ~rev_te
-        out["by_k"][str(k)] = {n: {"summary": summarise(pe := per_env_metrics(yte[keep], lo[keep], hi[keep], ete[keep], alpha), alpha),
-                                   "per_env": pe} for n, (lo, hi) in ivs.items()}
+    yte0 = yte
+    for m in (shifts if shifts is not None else [None]):
+      yte = yte0 + (0.0 if m is None else m * math.sqrt(s2env))
+      dest = out["by_k"] if m is None else out.setdefault("by_shift", {}).setdefault(str(m), {})
+      for k in ks:
+          rng = np.random.default_rng(seed * 1000 + k)
+          rev_tr = reveal_mask(etr, k, rng); rev_te = reveal_mask(ete, k, rng)
+          b_tr = offsets(r_tr, etr, rev_tr)
+          s = np.abs(r_tr - np.array([b_tr[e] for e in etr]))[~rev_tr]; es = etr[~rev_tr]
+          thr_pool = C.env_pooled_threshold(s, es, alpha)
+          thr_tol = C.env_tolerance_threshold(s, es, alpha, delta)
+          rr = np.abs(ytr - oof_r - np.array([offsets(ytr - oof_r, etr, rev_tr)[e] for e in etr]))[~rev_tr]
+          thr_row = C.split_conformal_threshold(rr, alpha)
+          b_te = offsets(yte - yhat, ete, rev_te); bt = np.array([b_te[e] for e in ete])
+          bl = offsets(yte - mu_l, ete, rev_te); nrev = {e: int(((ete == e) & rev_te).sum()) for e in np.unique(ete)}
+          shrink = np.array([s2env / (s2env + s2e / max(nrev[e], 1)) if nrev[e] > 0 else 0.0 for e in ete])
+          mu_c = mu_l + shrink * np.array([bl[e] for e in ete])
+          sd_c = np.sqrt(v_l + s2env * (1 - shrink))
+          ivs = {"CHK-E-CVplus": (yhat + bt - thr_pool, yhat + bt + thr_pool),
+                 "CHK-E-TOL-CV": (yhat + bt - thr_tol, yhat + bt + thr_tol),
+                 "CHK-R-CVplus": (yhat + bt - thr_row, yhat + bt + thr_row),
+                 "CHK-LMM": (mu_c - z * sd_c, mu_c + z * sd_c)}
+          # no-reveal references evaluated on the same unrevealed plots
+          thr0 = C.env_tolerance_threshold(np.abs(r_tr), etr, alpha, delta)
+          ivs["E-TOL-CV (k=0)"] = (yhat - thr0, yhat + thr0)
+          sd0 = np.sqrt(v_l + s2env); ivs["LMM-SEP (k=0)"] = (mu_l - z * sd0, mu_l + z * sd0)
+          keep = ~rev_te
+          dest[str(k)] = {n: {"summary": summarise(pe := per_env_metrics(yte[keep], lo[keep], hi[keep], ete[keep], alpha), alpha),
+                                     "per_env": pe} for n, (lo, hi) in ivs.items()}
     return out

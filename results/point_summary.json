@@ -5,7 +5,9 @@
     "rmse": 40.35342196426869,
     "within_env_r_mean": 0.46407677542752906,
     "lmm_rmse": 43.16105749521074,
-    "lmm_within_env_r_mean": 0.350877864947283
+    "lmm_within_env_r_mean": 0.350877864947283,
+    "n_cal_env_split_min": 15,
+    "n_cal_env_split_max": 16
    }
   },
   "main_ridge": {
@@ -13,7 +15,9 @@
     "rmse": 37.72353303522274,
     "within_env_r_mean": 0.3403710329655735,
     "lmm_rmse": 43.16105749521074,
-    "lmm_within_env_r_mean": 0.350877864947283
+    "lmm_within_env_r_mean": 0.350877864947283,
+    "n_cal_env_split_min": 15,
+    "n_cal_env_split_max": 16
    }
   },
   "rn_ridge": {
@@ -21,13 +25,17 @@
     "rmse": 37.340931989351326,
     "within_env_r_mean": 0.3204524011017337,
     "lmm_rmse": 43.16105749521074,
-    "lmm_within_env_r_mean": 0.350877864947283
+    "lmm_within_env_r_mean": 0.350877864947283,
+    "n_cal_env_split_min": 15,
+    "n_cal_env_split_max": 16
    },
    "centred": {
     "rmse": 26.385604355657627,
     "within_env_r_mean": 0.3709963734968723,
     "lmm_rmse": 27.277763604976258,
-    "lmm_within_env_r_mean": 0.3520632286205413
+    "lmm_within_env_r_mean": 0.3520632286205413,
+    "n_cal_env_split_min": 15,
+    "n_cal_env_split_max": 16
    }
   }
  },
@@ -37,7 +45,9 @@
     "rmse": 43.16118817929865,
     "within_env_r_mean": 0.3508754164321092,
     "lmm_rmse": null,
-    "lmm_within_env_r_mean": null
+    "lmm_within_env_r_mean": null,
+    "n_cal_env_split_min": 15,
+    "n_cal_env_split_max": 16
    }
   }
  },
@@ -47,7 +57,9 @@
     "rmse": 41.77106059062156,
     "within_env_r_mean": 0.508886200021288,
     "lmm_rmse": 44.292209869953474,
-    "lmm_within_env_r_mean": 0.3930561981295329
+    "lmm_within_env_r_mean": 0.3930561981295329,
+    "n_cal_env_split_min": 19,
+    "n_cal_env_split_max": 20
    }
   },
   "main_ridge": {
@@ -55,7 +67,9 @@
     "rmse": 61.12718935184078,
     "within_env_r_mean": 0.26743584082779714,
     "lmm_rmse": 44.292209869953474,
-    "lmm_within_env_r_mean": 0.3930561981295329
+    "lmm_within_env_r_mean": 0.3930561981295329,
+    "n_cal_env_split_min": 19,
+    "n_cal_env_split_max": 20
    }
   },
   "rn_ridge": {
@@ -63,13 +77,17 @@
     "rmse": 55.337383696396174,
     "within_env_r_mean": 0.3201121420440138,
     "lmm_rmse": 44.292209869953474,
-    "lmm_within_env_r_mean": 0.3930561981295329
+    "lmm_within_env_r_mean": 0.3930561981295329,
+    "n_cal_env_split_min": 19,
+    "n_cal_env_split_max": 20
    },
    "centred": {
     "rmse": 25.913849549491964,
     "within_env_r_mean": 0.4113928505720318,
     "lmm_rmse": 26.95486906175585,
-    "lmm_within_env_r_mean": 0.39877756974836753
+    "lmm_within_env_r_mean": 0.39877756974836753,
+    "n_cal_env_split_min": 19,
+    "n_cal_env_split_max": 20
    }
   }
  },
@@ -79,17 +97,39 @@
     "rmse": 44.29227614586223,
     "within_env_r_mean": 0.39305412838751147,
     "lmm_rmse": null,
-    "lmm_within_env_r_mean": null
+    "lmm_within_env_r_mean": null,
+    "n_cal_env_split_min": 19,
+    "n_cal_env_split_max": 20
    }
   }
  },
  "release_soynam_loeo": {
+  "main_ridge": {
+   "absolute": {
+    "rmse": 1108.3032902724617,
+    "within_env_r_mean": 0.07375166532190831,
+    "lmm_rmse": 1214.9382631530507,
+    "lmm_within_env_r_mean": 0.09789557298159714,
+    "n_cal_env_split_min": 5,
+    "n_cal_env_split_max": 5
+   }
+  },
   "rn_ridge": {
    "absolute": {
     "rmse": 1108.2132741622277,
     "within_env_r_mean": 0.08428117468296208,
     "lmm_rmse": 1214.9382631530507,
-    "lmm_within_env_r_mean": 0.09789557298159714
+    "lmm_within_env_r_mean": 0.09789557298159714,
+    "n_cal_env_split_min": 5,
+    "n_cal_env_split_max": 5
+   },
+   "centred": {
+    "rmse": 675.4111399302233,
+    "within_env_r_mean": 0.10326393298335594,
+    "lmm_rmse": 676.822604506809,
+    "lmm_within_env_r_mean": 0.09788488762883259,
+    "n_cal_env_split_min": 5,
+    "n_cal_env_split_max": 5
    }
   }
  },
@@ -99,7 +139,9 @@
     "rmse": 1214.9382631530507,
     "within_env_r_mean": 0.09789557298159714,
     "lmm_rmse": null,
-    "lmm_within_env_r_mean": null
+    "lmm_within_env_r_mean": null,
+    "n_cal_env_split_min": 5,
+    "n_cal_env_split_max": 5
    }
   }
  }

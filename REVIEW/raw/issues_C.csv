@@ -1,0 +1,29 @@
+id,round,severity,summary,needs_experiment
+R03-1,1,MAJOR,"19 G2F test environments share one year shift and one calibration threshold; Clopper-Pearson/bootstrap CIs assume independence; effective n for new-year claim is 1; need leave-one-year-out (G2F, SoyNAM) and two-level bootstrap",yes
+R03-2,1,MAJOR,"H2 failure criterion (CP upper <0.90) cannot fail unless rate <=68% at n=19 (observed primary 74%); no power analysis; 'did not differ'/'statistically indistinguishable' used as equivalence",no
+R03-3,1,MAJOR,"Abstract reports the best-performing variant per predictor (E-TOL 84% for ridge, E-TOL-CV 100% for LGBM, LMM-E-TOL-CV 95%) instead of pre-registered primary E-TOL-CV (74%, CI 49-91%)",no
+R03-4,1,MAJOR,"Pre-registered primary test E-TOL-CV vs LMM-SEP per-env coverage on locked G2F (HL 0.02, Holm p=0.36) computed but unreported, while significant SoyNAM analogue is reported; full statistics table not in Supplement",no
+R03-5,1,MODERATE,"env_guarantee_rate thresholds seed-averaged coverage, not the per-realisation event of the guarantee; per-seed rate ranges 0.74-0.95 for E-TOL and is not shown",no
+R03-6,1,MODERATE,"Holm only within small families; dozens of uncorrected secondary p-values used for claims (e.g. distance rho=-0.26 p=0.04 as warning flag)",no
+R03-7,1,MODERATE,"SoyNAM LOEO keeps same-year environments in training (no new-year test) and its ridge penalty is at grid edge in 90/90 folds (within-env r 0.08); cannot confirm G2F new-year result",yes
+R03-8,1,MAJOR,"Responses are entry means (G2F Ismean.x; SoyNAM duplicates averaged) but manuscript says plot-level and Limitations claims plot-level evaluation; replication and h2 not reported",no
+R03-9,1,MINOR,"Infinite intervals shown as coverage 1.00 in Table 2",no
+R03-10,1,MINOR,"Hodges-Lehmann estimates diverge from mean differences (e.g. 2.6 vs 28.1); report both",no
+R03-11,1,MINOR,"G2F yield unit not stated ('yield units'; bu/acre unverified)",no
+R12-1,1,FATAL,"Methods claim all 63 test accesses listed in Table S1, but Supplement lists only 38; 25 later SoyNAM release/secondary accesses undisclosed; prereg 'run once' violated (23/20/4 runs) without per-row explanation",no
+R12-2,1,FATAL,"Selective reporting: non-significant pre-registered primary G2F test omitted while SoyNAM analogue reported; abstract picks best variants per predictor",no
+R12-3,1,FATAL,"Amendment 3 (2026-12-03, after all locked results seen, triggered by failed novelty gate) described as 'pre-registered simulation' and used to 'explain' test-year results; timing not disclosed",no
+R12-4,1,FATAL,"AI statement claims authors checked code, analyses, sources and text, but AUTHOR_VERIFICATION_CHECKLIST.md is entirely unchecked (incl. 5 references verified only via web summaries)",no
+R12-5,1,MODERATE,"SoyNAM release runs started (21:25-21:26) before Amendment 2 commit (21:34); 'before any SoyNAM result computed' unverifiable; stale fold checkpoints in release dirs",no
+R12-6,1,MODERATE,"SoyNAM licence unconfirmed/not stated; soynam_pkg citation missing from verification.csv; Sarzaeim 2022 link unconfirmed",no
+R12-7,1,MINOR,"Pre-registration deviations list not reproduced in manuscript",no
+R12-8,1,MINOR,"Access-log reason field identical for all rows; no outcome/resume flag",no
+R11-1,1,FATAL,"Predictor-free baseline (training grand mean + same env-level tolerance calibration) beats primary E-TOL-CV: G2F 2017 rate 94.7% vs 73.7%, IS 190.7 vs 229.4; SoyNAM rate 100% vs 94.4%, width 4676 vs 4810, IS 4782 vs 4934; no shown value of genomic prediction for intervals",yes
+R11-2,1,MAJOR,"Confirmatory pre-registered evidence largely failed (H1 SoyNAM, Amendment 2, H3, width rule, n.s. primary G2F test) yet Abstract/Conclusions read positive",no
+R11-3,1,MAJOR,"Novelty overstated: grouped/hierarchical conformal and tolerance bounds are known; check offset = classical check adjustment/BLUP; invariance trivial; Amendment 3 added to pass novelty gate",no
+R11-4,1,MAJOR,"'Check-informed' intervals reveal random entries, not fixed check genotypes or early-maturing entries; environments with 5 entries unhandled; practical claim untested",yes
+R11-5,1,MODERATE,"E-CQR beats recommended E-TOL/E-TOL-CV on locked G2F (rate 94.7%, IS 187.4 vs 212.6/229.4) but is not discussed",no
+R11-6,1,MODERATE,"Model-based competitor limited to one homoscedastic LMM without year effect or heterogeneous residual variances",yes
+R11-7,1,MODERATE,"Missing unit, replication/h2, runtime, calibration curves across alpha",no
+R11-8,1,MODERATE,"Year-shift limitation evaluated on a single test year; no leave-one-year-out on either dataset",yes
+R11-9,1,MINOR,"'Forty families' vs 39 in data",no

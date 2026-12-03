@@ -156,14 +156,44 @@
   },
   "release_soynam_loeo": {
    "rn_ridge": {
-    "absolute": {
-     "n_folds": 54,
-     "at_max": 54,
+    "centred": {
+     "n_folds": 90,
+     "at_max": 0,
      "at_min": 0,
      "seeds": [
       "seed_0",
       "seed_1",
-      "seed_2"
+      "seed_2",
+      "seed_3",
+      "seed_4"
+     ],
+     "share_at_max": 0.0
+    },
+    "absolute": {
+     "n_folds": 90,
+     "at_max": 90,
+     "at_min": 0,
+     "seeds": [
+      "seed_0",
+      "seed_1",
+      "seed_2",
+      "seed_3",
+      "seed_4"
+     ],
+     "share_at_max": 1.0
+    }
+   },
+   "main_ridge": {
+    "absolute": {
+     "n_folds": 90,
+     "at_max": 90,
+     "at_min": 0,
+     "seeds": [
+      "seed_0",
+      "seed_1",
+      "seed_2",
+      "seed_3",
+      "seed_4"
      ],
      "share_at_max": 1.0
     }
@@ -172,12 +202,15 @@
   "release_soynam_loeo_reveal": {
    "rn_ridge": {
     "absolute": {
-     "n_folds": 20,
-     "at_max": 20,
+     "n_folds": 90,
+     "at_max": 90,
      "at_min": 0,
      "seeds": [
       "seed_0",
-      "seed_1"
+      "seed_1",
+      "seed_2",
+      "seed_3",
+      "seed_4"
      ],
      "share_at_max": 1.0
     }
