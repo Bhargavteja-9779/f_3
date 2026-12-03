@@ -41,3 +41,13 @@ result, cheap, no test access); (3) adaptive k selection rule; (4) Mondrian per-
 Choice (2) -> Amendment 3 / E15. Result: CHK-E-TOL-CV rate 0.909 at all m (invariance confirmed); E-TOL-CV 0.916->0.412,
 LMM-SEP 0.650->0.274, CHK-LMM 0.673->0.623 at m=2. Manuscript: Methods 2.4 proposition, Results 3.6 para, Discussion 4.3.
 - R0-R13 grouping decision (session 20): 14 roles run as 5 independent fresh subagents (presentation; domain/novelty/AE; statistics/rejector/integrity; code/compute/reproduction; data/competitor). Alternative: 14 separate agents. Reason: user asked to use tokens wisely; each agent still gets only manuscript+repo (J.1).
+
+## 2026-12-03 (session 21) Reframing after R0-R13 and post hoc analyses
+- Decision: reframe the paper as an evaluation study. Reason: the predictor-free reference (D4) and leave-one-year-out (D5) show that for absolute yield the per-environment coverage of environment-level tolerance calibration is governed by the spread of environment means, not by the genomic predictor; the novelty of the constructions themselves is limited (Duchi 2024, Dunn 2023). Alternatives considered: (a) keep the method framing (rejected: contradicted by D4 and by R02/R10/R11); (b) drop absolute yield and report only centred yield (rejected: selective reporting).
+- Title (H.2, recheck): top candidates (statement titles, scored on finding/clarity/search terms/specificity/no hype/no acronyms/length):
+  1. "Calibration across environments, not genomic information, governs the coverage of prediction intervals for yield in untested environments" (chosen; 18 words)
+  2. "Prediction intervals for yield in untested environments must be calibrated across environments: evidence from maize and soybean"
+  3. "Environment-level calibration of prediction intervals for genomic prediction in untested environments: a pre-registered evaluation"
+  4. "How well do prediction intervals cover untested environments? A pre-registered evaluation in maize and soybean trials" (question title discouraged by guidelines)
+  5. "Calibrating prediction intervals across environments for genomic prediction of yield in untested environments" (previous; overstates the genomic role)
+- User instructions (session 21): fix FATAL/MAJOR issues only, leave MINOR; run all experiments requested for novelty (no deferral to limitations). Authors: P N Bhargav Teja (first), second author placeholder (corresponding), both VIT Vellore; no funding; no competing interests; code available on request.
