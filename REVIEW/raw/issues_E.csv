@@ -1,0 +1,25 @@
+id,round,severity,summary,needs_experiment
+R05-1,1,FATAL,"Leave-one-year-out with authors' pipeline: E-TOL-CV per-env rate 0.905/0.714/0.696/0.737 for 2014/15/16/17, pooled 64/84=0.76 (CI 0.66-0.85) -> pre-registered H2 failure rule met for new years; guarantee rests on one test year",yes
+R05-2,1,MAJOR,"SoyNAM is not a valid external test: LOEO not forward (pre-defined forward split unreported), predictor has no genomic skill (penalty at grid edge 90/90, within-env r 0.08, centred R2~0.02), E-TOL-CV = max of 17 thresholds, EC at assumed coordinates",yes
+R05-3,1,MAJOR,"Records are hybrid/line x environment means (Ismean, 1 record per entry-env), not plots; replication, adjustment, heritability and G2F units undescribed/unverified",no
+R05-4,1,MAJOR,"Per-environment coverage is driven by the environment-mean error (Spearman |offset| vs coverage -0.72; all 2017 failures are offsets +68 to +113); genotype dimension irrelevant to the guarantee, CV00 claims misleading",no
+R05-5,1,MODERATE,"Year subgroup heterogeneity unreported: dev-CV E-TOL-CV rate 0.95/0.95/0.78 for 2014/15/16",no
+R05-6,1,MODERATE,"'About 30 environments suffice' derived from same-year random folds; not valid for new years (LOYO fails with 42-44 envs)",yes
+R05-7,1,MODERATE,"Enviromic-distance and H3 null underpowered (19 envs) and confounded by EC quality (assumed SoyNAM coordinates, imputation)",no
+R05-8,1,MINOR,"G2F EC missing values imputed with mean over all 84 environments including 2017 test",no
+R05-9,1,MINOR,"SoyNAM release accessed ~23 times across many commits; disclose that src was unchanged",no
+R05-10,1,MINOR,"Small environments (n=5 dev; 17-23 test) make the >=0.90 indicator coarse; sensitivity excluding n<30",no
+R05-11,1,MINOR,"SoyNAM year imbalance (2 envs in 2011) and NE_2013 exclusion not discussed",no
+R05-12,1,MINOR,"Treatment of 11 reciprocal-cross hybrid pairs with identical genotypes not stated",no
+R07-1,1,FATAL,"Primary predictor worse than intercept-only: 2017 RMSE rn_ridge 55.3 vs training grand mean 44.2 (SD test 40.1); grand mean + tolerance calibration gives 95% env rate vs 74%; SoyNAM grand mean beats LMM; no trivial baseline reported",yes
+R07-2,1,MAJOR,"Per-env gain is a width effect: LMM-SEP at nominal 95% (width 168) covers 79% of 2017 envs vs E-TOL-CV 74% (width 170); width-matched Param2L/E-CVplus/R-CVplus equal E-TOL-CV on 2017 and dev",no
+R07-3,1,MAJOR,"Outcome switching in Abstract: pre-registered H2 statistic E-TOL-CV (74%, CI 49-91) omitted; E-TOL (84%) shown for primary, E-TOL-CV only for best-case LightGBM (100%), plus post hoc LMM (95%)",no
+R07-4,1,MAJOR,"On SoyNAM (m=17) E-TOL-CV equals the maximum of 17 environment thresholds; 'confirmation' is a worst-case rule, needs naive max baseline",no
+R07-5,1,MAJOR,"No full-marker GBLUP/BGLR baseline; 'mixed model' is PC-restricted; SoyNAM ridge penalty at grid edge in 90/90 folds and within-env r 0.08",yes
+R07-6,1,MODERATE,"Amendment 3 invariance is an algebraic identity (simulation cannot fail); CHK-LMM comparator handicapped by shrinkage; unshrunk offset baseline missing",yes
+R07-7,1,MODERATE,"Pre-registered 'uninformatively wide' rule (width >= 2 SD: 80 G2F, 2170 SoyNAM) never applied; all methods exceed it by 1.7-4.4x",no
+R07-8,1,MODERATE,"Unequal predictor specifications (LMM 5 EC PCs vs ridge 56 EC + 1120 products); rn_ridge's 2017 bias likely from EC over-parameterisation; LightGBM highlighted post hoc",yes
+R07-9,1,MINOR,"Asymmetric HL bootstrap CIs (e.g. -37.6, CI -117.3 to -30.5) should be checked",no
+R07-10,1,MINOR,"G2F yield units not stated (bu/ac unverified)",no
+R07-11,1,MINOR,"LightGBM 8-config grid small; report grid edges for LGBM",no
+R07-12,1,MINOR,"Selection-rule result lacks random-selection reference",no
