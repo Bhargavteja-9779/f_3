@@ -11,7 +11,13 @@
    "n_ec": 56,
    "n_test_env": 19,
    "n_dev_env": 65,
-   "test_sites_seen": 18
+   "test_sites_seen": 18,
+   "yield_sd_test": {
+    "absolute": 40.08193868619173,
+    "centred": 27.67495205813774,
+    "width_rule_absolute": 80.16387737238345,
+    "width_rule_centred": 55.34990411627548
+   }
   },
   "soynam": {
    "n_records": 56042,
@@ -19,7 +25,13 @@
    "n_env": 18,
    "n_snp": 4082,
    "n_ec": 32,
-   "n_families": 39
+   "n_families": 39,
+   "yield_sd_test": {
+    "absolute": 1085.2449853035089,
+    "centred": 682.8285785355392,
+    "width_rule_absolute": 2170.4899706070178,
+    "width_rule_centred": 1365.6571570710785
+   }
   }
  },
  "env": {
@@ -27,12 +39,17 @@
   "ram": 16
  },
  "access": {
-  "n_access_log_rows": 5,
+  "n_access_log_rows": 63,
   "by_experiment": {
    "release_g2f_forward": 1,
    "release_g2f_forward_reveal": 1,
-   "release_soynam_loeo_reveal": 1,
-   "release_soynam_loeo": 2
+   "release_soynam_loeo_reveal": 20,
+   "release_soynam_loeo": 23,
+   "secondary_sens_g2f": 1,
+   "secondary_sens_soynam": 4,
+   "release_g2f_forward_lmmbase": 1,
+   "release_soynam_loeo_lmmbase": 4,
+   "secondary_cv00_soynam": 8
   }
  }
 }

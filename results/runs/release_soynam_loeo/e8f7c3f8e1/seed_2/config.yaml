@@ -1,0 +1,11 @@
+alpha: 0.1
+config_hash: e8f7c3f8e1
+dataset: soynam
+delta: 0.1
+design: loeo
+experiment: release_soynam_loeo
+learner: main_ridge
+quick: false
+seed: 2
+target: absolute
+version: 0.1.0

@@ -11,3 +11,6 @@
 | adoring-mendel-kz1i1k | 3 | 2026-12-01T22:05Z |
 | fervent-ramanujan / modest-wright | 2 | 2026-11-30T09:09Z |
 All have 16 completed_steps; none unmerged into nifty-hypatia.
+
+## Session 14 (2026-12-03T10:08Z)
+All 11 remote branches are ancestors of origin/claude/charming-curie-xsxuy0 (session_seq 13, 16 completed steps, updated 2026-12-03T08:33Z) -> ff-merged into claude/modest-lamport-wg44hw.

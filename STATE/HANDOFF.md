@@ -1,4 +1,21 @@
 # HANDOFF (updated 2026-12-03, session 13)
+## STOPPED by user at end of session 17 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
+- Status: all SoyNAM release runs COMPLETE; sens_soynam 62/90 fold files (resumes automatically). Relaunch: get_data.py; pip install -e .; NT=1 nohup setsid scripts/run_secondary_queue.sh sens_soynam >/dev/null 2>&1 & ; nohup setsid scripts/autocommit.sh >/dev/null 2>&1 &
+- Manuscript: Results 3.8 SoyNAM CV00 + enviromic-distance paragraph written (session 17). Only TODO left: SoyNAM alpha/delta sensitivity sentence (needs sens_soynam; run aggregate_secondary).
+- USER INSTRUCTION: focus mainly on MAJOR issues, not minor ones (applies to remaining work and review rounds: fix fatal/major, do not spend effort polishing minor items).
+## Session 17 (branch claude/fervent-ramanujan-vc7wtc): ff-merged nifty-hypatia (session 16; contains all branches). Same container as session 12 (data present); verify_state OK; 9 tests pass. Relaunched sens_soynam (2026-12-03T13:46Z, 58/90 files) + autocommit.
+## STOPPED by user at end of session 16 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
+- Status: ALL SoyNAM release runs COMPLETE (release_soynam_loeo 15/15, reveal 5/5, lmmbase, cv00_soynam). Only sens_soynam left: 58/90 fold files (resumes automatically).
+- Relaunch: switch to env "f_3" (zenodo/CRAN/crossref); get_data.py; pip install -e .; then
+    NT=1 nohup setsid scripts/run_secondary_queue.sh sens_soynam >/dev/null 2>&1 &
+    nohup setsid scripts/autocommit.sh >/dev/null 2>&1 &
+- Manuscript: SoyNAM text written (Results 3.1/3.2, 3.4, 3.6, Discussion, Abstract, width rule). Only TODO left: Results 3.8 SoyNAM sensitivity (needs sens_soynam). Run aggregate under 'ulimit -v 5000000' if a heavy job is running.
+## Session 16 (branch claude/nifty-hypatia-5azqn9): merged wonderful-fermi (session 15; contains all branches). release_soynam_loeo COMPLETE (15/15); reveal 4/5; lmmbase + cv00_soynam COMPLETE. Relaunched (2026-12-03T12:02Z): reveal seed 4 || sens_soynam; autocommit. Relaunch if dead: NT=1 scripts/run_queue.sh release_soynam_loeo_reveal & NT=1 scripts/run_secondary_queue.sh sens_soynam & scripts/autocommit.sh &
+## Session 15 (branch claude/wonderful-fermi-j8cw70): ff-merged modest-lamport (session 14; contains all branches). Env "f_3"; data rebuilt; verify_state OK; 9 tests pass. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit.
+## STOPPED by user at end of session 14 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
+- Status: release_soynam_loeo 12/15 seeds DONE (last unit e8f7c3f8e1: seeds 0-1 DONE, seed 2 at 2/18 folds, seeds 3-4 to do; ~1.3 h); reveal 4/5 DONE (seed 4 at 6/18; ~1 h); lmmbase + cv00_soynam COMPLETE; sens_soynam 3 folds.
+- Relaunch with the same 3 commands as the session-9 block (resume is automatic). New account: switch to/create env "f_3" allowing zenodo.org, cran.r-project.org, api.crossref.org; then get_data.py, pip install -e .
+## Session 14 (branch claude/modest-lamport-wg44hw): ff-merged charming-curie (session 13; contains all branches). Switched to env "f_3"; data rebuilt; verify_state OK; 9 tests pass. Status at relaunch: release_soynam_loeo 10/15 seeds DONE (last unit e8f7c3f8e1 seed 0 at 13/18 folds); reveal 4/5 DONE (seed 4 at 2/18); sens_soynam 3 folds. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit.
 ## Session 13 (branch claude/charming-curie-xsxuy0): merged fervent-ramanujan (session 12; contains all branches). Same container as session 9 (data present, checksums ok); verify_state OK; 9 tests pass. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit. Status: release_soynam_loeo 9/15 DONE; reveal 3/5 DONE + 14 folds; sens_soynam 3 folds.
 ## STOPPED by user at end of session 12 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 9/15 units DONE (+ seed_4 of unit 14dd966be9 at 4 folds); reveal 3/5 DONE (+ seed 3 at 14/18 folds); lmmbase 5/5 DONE; cv00_soynam COMPLETE; sens_soynam 3 folds.
