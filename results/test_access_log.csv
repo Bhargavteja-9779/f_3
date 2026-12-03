@@ -73,3 +73,6 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-03T20:34:54.633444+00:00,ce220bf,0.1.0,posthoc_soynam_forward,"posthoc_amendment4_after_R0-R13"
 2026-12-03T20:34:56.974507+00:00,ce220bf,0.1.0,posthoc_soynam_forward,"posthoc_amendment4_after_R0-R13"
 2026-12-03T20:36:25.701920+00:00,dc3b6a3,0.1.0,posthoc_soynam_loeo_gblup,"posthoc_amendment4_after_R0-R13"
+2026-12-03T22:11:59.950697+00:00,7c4ea3f,0.1.0,posthoc_soynam_loeo_gblup,"posthoc_amendment4_after_R0-R13"
+2026-12-03T22:19:40.016393+00:00,01558ca,0.1.0,amendment5_g2f_forward,"amendment5_selected_C3-S0_by_dev_rule"
+2026-12-03T22:20:49.796437+00:00,01558ca,0.1.0,amendment5_soynam_loeo,"amendment5_selected_C3-S0_by_dev_rule"
