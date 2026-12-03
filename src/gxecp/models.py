@@ -58,7 +58,20 @@ class BayesRidgeModel:
         return self.m_.predict((X - self.mx_) / self.sx_, return_std=return_std)
 
 
+class NullModel:
+    """Predictor-free reference (post hoc, R0-R13 review): predicts the training grand mean for every record."""
+
+    def fit(self, X, y):
+        self.mu_ = float(np.mean(y))
+        return self
+
+    def predict(self, X):
+        return np.full(len(X), self.mu_)
+
+
 def make(learner, params, seed=0):
+    if learner == "null":
+        return NullModel()
     if learner in ("rn_ridge", "main_ridge"):
         return RidgeModel(**params)
     if learner == "lgbm":
@@ -67,6 +80,8 @@ def make(learner, params, seed=0):
 
 
 def grid(learner):
+    if learner == "null":
+        return [dict()]
     if learner in ("rn_ridge", "main_ridge"):
         return [dict(alpha=a) for a in RIDGE_GRID]
     if learner == "lgbm":

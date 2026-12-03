@@ -43,7 +43,7 @@ def run_split(data, gpc, train_envs, test_envs, learner, seed, alpha=0.1, delta=
     tr = np.isin(e_all, train_envs); te = np.isin(e_all, test_envs)
     sc = ECScaler().fit(data["EC"], np.asarray(train_envs), n_pc=n_ec_pc)
     ecz = sc.transform(data["EC"]); zpc = sc.pcs(data["EC"])
-    kind = {"rn_ridge": "rn", "main_ridge": "main", "lgbm": "tree"}[learner]
+    kind = {"rn_ridge": "rn", "main_ridge": "main", "lgbm": "tree", "null": "main"}[learner]
     X = design(gpc, ecz, g_all, e_all, kind)
     y = y_all.copy()
     if target == "centred":

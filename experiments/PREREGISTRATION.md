@@ -188,3 +188,12 @@ changes with m (would indicate an implementation error or a non-additive effect)
   With several jobs sharing 4 cores, 4 threads per fit caused severe oversubscription (432 s vs 3.2 s per quantile fit).
   Predictions are identical across 1, 2 and 4 threads (max abs difference 0.0 on a test problem). Compute only; running
   SoyNAM jobs were restarted from their fold checkpoints.
+- 2026-12-03 (Amendment 3 status, disclosed after review R12): Amendment 3 was registered on 2026-12-03, AFTER all
+  locked-test (G2F 2017) and SoyNAM results had been seen, and was triggered by a failed novelty check. Its analysis
+  (E15) uses development data only, but the amendment is POST HOC with respect to the release results and must be
+  reported as such; it is not part of the pre-registered confirmatory analysis.
+- 2026-12-03 (D4, POST HOC, after reviews R0-R13): predictor-free reference. Reviewers R00/R07/R11 showed that the
+  training grand mean has lower RMSE than the primary ridge predictor on G2F 2017. Added learner `null` (training
+  grand mean, no genotype or EC information) run through the identical interval pipeline as experiments
+  release_g2f_forward_null (seeds 0-9) and release_soynam_loeo_null (seeds 0-4). This accesses the locked test and
+  SoyNAM again (logged); it is a disclosed post hoc comparator, reported as such, and used for no method decision.

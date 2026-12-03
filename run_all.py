@@ -53,6 +53,12 @@ EXPERIMENTS = {
                                         units=[("lmm", "absolute")], release=True, lmmbase=True),
     "release_soynam_loeo_lmmbase": dict(dataset="soynam", design="loeo", seeds=list(range(5)),
                                         units=[("lmm", "absolute")], release=True, lmmbase=True),
+    # POST HOC (Deviation D4, after R0-R13 review): predictor-free reference = training grand mean with the same
+    # interval methods. Disclosed as post hoc; not used for any method decision.
+    "release_g2f_forward_null": dict(dataset="g2f", design="forward", seeds=list(range(10)),
+                                     units=[("null", "absolute")], release=True),
+    "release_soynam_loeo_null": dict(dataset="soynam", design="loeo", seeds=list(range(5)),
+                                     units=[("null", "absolute")], release=True),
 }
 
 
@@ -166,7 +172,7 @@ def main():
     if a.mode == "quick":
         exp, cfg = "quick_dev_g2f", dict(EXPERIMENTS["dev_g2f"], seeds=[0])
         d, sp, envs, eg, gpc = load("g2f")
-        for learner, target in [("rn_ridge", "absolute"), ("lgbm", "absolute"), ("main_ridge", "centred")]:
+        for learner, target in [("rn_ridge", "absolute"), ("lgbm", "absolute"), ("main_ridge", "centred"), ("null", "absolute")]:
             run_unit(exp, cfg, d, sp, envs, eg, gpc, learner, target, 0, quick=True)
         for name in ("dev_g2f_reveal", "dev_g2f_lmmbase"):  # Amendments 1-2 code paths
             run_unit(f"quick_{name}", dict(EXPERIMENTS[name], seeds=[0]), d, sp, envs, eg, gpc,
