@@ -51,3 +51,4 @@
 - 2026-12-03T13:38Z Stopped by user (usage limit, session 16). All jobs killed; sens_soynam 58/90 fold files; checkpoints and state committed.
 - 2026-12-03T13:46Z Resumed (session 17) on claude/fervent-ramanujan-vc7wtc after ff-merge of nifty-hypatia. verify_state OK; 9 tests pass. Relaunched sens_soynam (58/90) + autocommit.
 - 2026-12-03T13:49Z Ran analysis_distance (incl. SoyNAM) + aggregate_secondary (cv00_soynam 450 cells); drafted Results 3.8 SoyNAM CV00 + distance paragraph (E-TOL-CV 96% of cells; distance not associated). Only TODO left: SoyNAM alpha/delta sensitivity (sens_soynam running).
+- 2026-12-03T14:00Z Stopped by user (usage limit, session 17). sens_soynam at 62/90; all checkpoints and state committed. User instruction: focus on major issues, not minor.

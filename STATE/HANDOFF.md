@@ -1,4 +1,8 @@
 # HANDOFF (updated 2026-12-03, session 13)
+## STOPPED by user at end of session 17 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
+- Status: all SoyNAM release runs COMPLETE; sens_soynam 62/90 fold files (resumes automatically). Relaunch: get_data.py; pip install -e .; NT=1 nohup setsid scripts/run_secondary_queue.sh sens_soynam >/dev/null 2>&1 & ; nohup setsid scripts/autocommit.sh >/dev/null 2>&1 &
+- Manuscript: Results 3.8 SoyNAM CV00 + enviromic-distance paragraph written (session 17). Only TODO left: SoyNAM alpha/delta sensitivity sentence (needs sens_soynam; run aggregate_secondary).
+- USER INSTRUCTION: focus mainly on MAJOR issues, not minor ones (applies to remaining work and review rounds: fix fatal/major, do not spend effort polishing minor items).
 ## Session 17 (branch claude/fervent-ramanujan-vc7wtc): ff-merged nifty-hypatia (session 16; contains all branches). Same container as session 12 (data present); verify_state OK; 9 tests pass. Relaunched sens_soynam (2026-12-03T13:46Z, 58/90 files) + autocommit.
 ## STOPPED by user at end of session 16 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: ALL SoyNAM release runs COMPLETE (release_soynam_loeo 15/15, reveal 5/5, lmmbase, cv00_soynam). Only sens_soynam left: 58/90 fold files (resumes automatically).
