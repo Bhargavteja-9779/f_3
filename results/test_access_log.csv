@@ -69,3 +69,4 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-03T19:34:51.079492+00:00,0bf13e5,0.1.0,release_soynam_loeo_null,"posthoc_D4_null_reference_after_R0-R13"
 2026-12-03T19:36:59.656703+00:00,d1c9001,0.1.0,posthoc_g2f_loyo,"posthoc_D5_loyo_after_R05"
 2026-12-03T19:54:46.378805+00:00,1fcfa7d,0.1.0,posthoc_g2f_forward_gblup,"posthoc_amendment4_after_R0-R13"
+2026-12-03T20:01:11.989814+00:00,77505db,0.1.0,posthoc_g2f_forward_reveal_checks,"posthoc_amendment4_after_R0-R13"
