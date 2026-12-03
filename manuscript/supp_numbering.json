@@ -1,1 +1,1 @@
-{"access_table": 1, "hyper_table": 2, "learner_table": 3, "dev_coverage_fig": 1, "dev_env_coverage_fig": 2, "centred_fig": 3, "calsize_fig": 4, "reveal_dev_fig": 5, "sens_table": 4, "enviromic_table": 5}
+{"access_table": 1, "hyper_table": 2, "learner_table": 3, "dev_coverage_fig": 1, "dev_env_coverage_fig": 2, "centred_fig": 3, "calsize_fig": 4, "reveal_dev_fig": 5, "sens_table": 4, "enviromic_table": 5, "stats_table": 6, "posthoc_table": 7}

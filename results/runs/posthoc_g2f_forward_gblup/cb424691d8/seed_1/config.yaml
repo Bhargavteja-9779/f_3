@@ -1,0 +1,11 @@
+alpha: 0.1
+config_hash: cb424691d8
+dataset: g2f
+delta: 0.1
+design: forward
+experiment: posthoc_g2f_forward_gblup
+learner: gblup
+quick: false
+seed: 1
+target: centred
+version: 0.1.0

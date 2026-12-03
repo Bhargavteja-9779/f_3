@@ -1,6 +1,6 @@
 # Figure legends
 
-**Figure 1.** Study design and interval constructions. (A) Evaluation splits. G2F maize: development cross-validation over the {{data/g2f/n_dev_env}} environments of 2014–2016 (five environment-grouped folds, five seeds) and a locked forward test on the {{data/g2f/n_test_env}} environments of 2017; SoyNAM soybean: leave-one-environment-out over {{data/soynam/n_env}} environments, used only for pre-registered release runs. (B) Row-level calibration pools residuals of all calibration plots, so the residuals of a new environment, which share one environmental deviation, are compared with the much smaller spread of plots from known environments. (C) Environment-level calibration treats environments as the exchangeable units; the tolerance construction (E-TOL) takes, for each calibration environment, the smallest threshold covering 90% of its plots and uses an upper order statistic of these thresholds. Panels B and C use simulated residuals for illustration only.
+**Figure 1.** Study design and interval constructions. (A) Evaluation splits. G2F maize: development cross-validation over the {{data/g2f/n_dev_env}} environments of 2014–2016 (five environment-grouped folds, five seeds) and a locked forward test on the {{data/g2f/n_test_env}} environments of 2017; SoyNAM soybean: leave-one-environment-out over {{data/soynam/n_env}} environments, used only for pre-registered release runs. (B) Row-level calibration pools residuals of all calibration records, so the residuals of a new environment, which share one environmental deviation, are compared with the much smaller spread of records from known environments. (C) Environment-level calibration treats environments as the exchangeable units; the tolerance construction (E-TOL) takes, for each calibration environment, the smallest threshold covering 90% of its records and uses an upper order statistic of these thresholds. Panels B and C use simulated residuals for illustration only.
 
 **Figure 2.** Mean coverage across untested environments for all interval methods around the reaction-norm ridge predictor (absolute yield, target 0.90, dashed line). Points are means over test environments of the within-environment coverage (averaged over seeds); horizontal bars are 95% environment-block bootstrap confidence intervals (5,000 resamples). Colour and marker shape encode the method family (model-based, row-level conformal, environment-level conformal).
 
@@ -21,10 +21,10 @@
 | Model-based | LMM-SEP | REML mixed model, BLUP ± z·(PEV + σ²_ENV + σ²_e)^½ | none (model variance) |
 | Model-based | BayesRidge | Bayesian ridge, independent residuals | none (model variance) |
 | Model-based | Param2L | Gaussian, between- plus within-environment residual variance | environments |
-| Row-level conformal | R-SCP | split conformal, 30% of plots held out | plots |
-| Row-level conformal | R-CVplus | CV+, five folds of plots | plots |
+| Row-level conformal | R-SCP | split conformal, 30% of records held out | records |
+| Row-level conformal | R-CVplus | CV+, five folds of records | records |
 | Row-level conformal | QGBM | quantile boosting, uncalibrated | none |
-| Row-level conformal | R-CQR | conformalized quantile regression | plots |
+| Row-level conformal | R-CQR | conformalized quantile regression | records |
 | Environment-level conformal | E-SCP | split conformal, 30% of environment groups, environment-balanced weights | environments |
 | Environment-level conformal | E-CVplus | CV+, five environment-grouped folds | environments |
 | Environment-level conformal | E-CQR | conformalized quantile regression | environments |
