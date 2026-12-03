@@ -2,6 +2,7 @@
 
 - [ ] Read the full manuscript and agree with every claim; you are accountable for it (AI cannot be an author).
 - [ ] Verify the Generative AI statement is accurate (tool, model/version, uses) and matches the Acknowledgements.
+- [ ] The Generative AI statement says the authors checked the code, the analyses, the cited sources and the full text. Do these checks personally before submitting; `python scripts/build_docx.py --final` refuses to build while any item here is unticked.
 - [ ] Spot-check at least 20 references against the sources in manuscript/references/verification.csv (DOI, authors, year, claim cited).
 - [ ] Re-run `scripts/setup_env.sh`, `python scripts/get_data.py`, `python run_all.py --mode quick`, then
       `python scripts/aggregate.py && python scripts/make_tables.py && python scripts/make_figures.py && python scripts/render_manuscript.py && python scripts/check_numbers.py`.

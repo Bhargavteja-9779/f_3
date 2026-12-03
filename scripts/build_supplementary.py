@@ -38,15 +38,32 @@ def table_access():
     d = pd.read_csv(ROOT / "results/test_access_log.csv", dtype=str)
     d["timestamp_utc"] = d["timestamp_utc"].str.slice(0, 19).str.replace("T", " ")
     d.insert(0, "No.", range(1, len(d) + 1))
+    seen, notes = set(), []
+    for _, r in d.iterrows():
+        ts, ex = r["timestamp_utc"], r["experiment"]
+        if ts.startswith("2026-12-01 21:25"):
+            n = "Failed start: processed arrays missing, stopped before any data were read"
+        elif ts.startswith("2026-12-03 19:32:40"):
+            n = "Post hoc (Deviation D4); reason mislabelled, stopped before any fold, relaunched"
+        elif ex.endswith("_null"):
+            n = "Post hoc (Deviation D4): predictor-free reference, after reviews"
+        elif ex in seen:
+            n = "Restart of the same run after an interruption; finished units and fold checkpoints reused"
+        else:
+            n = "First run"
+        seen.add(ex); notes.append(n)
+    d["Note"] = notes
     d = d.rename(columns={"timestamp_utc": "Time (UTC)", "commit": "Code commit", "method_version": "Version",
                           "experiment": "Run", "reason": "Logged reason"})
     return (f"**Table S{NUM['access_table']}.** Every logged access to locked evaluation data (G2F 2017 test year and "
             f"SoyNAM), in time order ({len(d)} rows). A row is written before any locked data are loaded, so runs that "
             "stopped early, and runs resumed from fold checkpoints after an interruption, each appear as separate rows; "
-            "Code commits differ between rows only by additions registered before the corresponding runs (Amendment 2 "
-            "pipeline, secondary analyses) and two numerically equivalent speed changes (ridge tuning with Gram-matrix "
-            "reuse, checked by an equivalence test; LightGBM thread count, identical predictions); no method or "
-            "hyper-parameter grid used by an earlier run was changed.\n\n" + md_table(d))
+            "Restarts were caused by the end of a computing session, a restart of the compute worker or an out-of-memory "
+            "stop; a restarted run skipped finished units and resumed from fold checkpoints. Code commits differ between "
+            "rows by additions registered before the corresponding runs (Amendment 2 pipeline, secondary analyses), by "
+            "two numerically equivalent speed changes (ridge tuning with Gram-matrix reuse, checked by an equivalence "
+            "test; LightGBM thread count, identical predictions) and, for the last rows, by the post hoc null "
+            "reference (Deviation D4); no method or hyper-parameter grid used by an earlier run was changed.\n\n" + md_table(d))
 
 
 def table_hyper():
