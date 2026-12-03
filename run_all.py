@@ -59,6 +59,21 @@ EXPERIMENTS = {
                                      units=[("null", "absolute")], release=True),
     "release_soynam_loeo_null": dict(dataset="soynam", design="loeo", seeds=list(range(5)),
                                      units=[("null", "absolute")], release=True),
+    # POST HOC (Amendment 4, after reviews R0-R13): E16 GBLUP, E17 LMM-SEP-het (in every new run_split),
+    # E18 SoyNAM forward split, E20 check-based reveal. Disclosed as post hoc; no method decision uses them.
+    "posthoc_g2f_forward_gblup": dict(dataset="g2f", design="forward", seeds=list(range(10)),
+                                      units=[("gblup", "absolute"), ("gblup", "centred")], release=True),
+    "posthoc_soynam_loeo_gblup": dict(dataset="soynam", design="loeo", seeds=list(range(5)),
+                                      units=[("gblup", "absolute"), ("gblup", "centred")], release=True),
+    "posthoc_soynam_forward": dict(dataset="soynam", design="soy_forward", seeds=list(range(5)),
+                                   units=[("rn_ridge", "absolute"), ("gblup", "absolute"), ("null", "absolute")],
+                                   release=True),
+    "posthoc_g2f_forward_reveal_checks": dict(dataset="g2f", design="forward", seeds=list(range(10)),
+                                              units=[("rn_ridge", "absolute")], release=True, reveal=True,
+                                              reveal_mode="checks"),
+    "posthoc_soynam_loeo_reveal_checks": dict(dataset="soynam", design="loeo", seeds=[0, 1],
+                                              units=[("rn_ridge", "absolute")], release=True, reveal=True,
+                                              reveal_mode="checks"),
     # POST HOC (Deviation D5, after review R05): leave-one-year-out over 2014-2017 (2017 as training for other years)
     "posthoc_g2f_loyo": dict(dataset="g2f", design="loyo", seeds=list(range(5)),
                              units=[("rn_ridge", "absolute"), ("null", "absolute")], release=True),
@@ -113,6 +128,8 @@ def splits_for(design, sp, envs, seed, quick=False):
         return [([eix[e] for e in sp["development_envs"]], [eix[e] for e in sp["locked_test_envs"]])]
     if design == "loeo":
         return [([eix[x] for x in sp["loeo"] if x != e], [eix[e]]) for e in sp["loeo"]]
+    if design == "soy_forward":  # pre-defined SoyNAM forward split (data/splits/soynam_splits.json), unreported before
+        return [([eix[e] for e in sp["forward_train_envs"]], [eix[e] for e in sp["forward_test_envs"]])]
     if design == "loyo":  # post hoc D5: leave one year out over all G2F years (environment names start with the year)
         allenv = list(sp["development_envs"]) + list(sp["locked_test_envs"])
         years = sorted({e[:4] for e in allenv})
@@ -146,7 +163,7 @@ def run_unit(exp, cfg, d, sp, envs, env_group, gpc, learner, target, seed, quick
                                   env_group=env_group)
         elif cfg.get("reveal"):
             o = run_split_reveal(d, gpc, np.array(train), np.array(test), learner, seed, alpha=ALPHA, delta=DELTA,
-                                 target=target, env_group=env_group)
+                                 target=target, env_group=env_group, reveal_mode=cfg.get("reveal_mode", "random"))
         else:
             o = run_split(d, gpc, np.array(train), np.array(test), learner, seed, alpha=ALPHA, delta=DELTA,
                           target=target, env_group=env_group)
@@ -183,7 +200,7 @@ def main():
     if a.mode == "quick":
         exp, cfg = "quick_dev_g2f", dict(EXPERIMENTS["dev_g2f"], seeds=[0])
         d, sp, envs, eg, gpc = load("g2f")
-        for learner, target in [("rn_ridge", "absolute"), ("lgbm", "absolute"), ("main_ridge", "centred"), ("null", "absolute")]:
+        for learner, target in [("rn_ridge", "absolute"), ("lgbm", "absolute"), ("main_ridge", "centred"), ("null", "absolute"), ("gblup", "absolute")]:
             run_unit(exp, cfg, d, sp, envs, eg, gpc, learner, target, 0, quick=True)
         for name in ("dev_g2f_reveal", "dev_g2f_lmmbase"):  # Amendments 1-2 code paths
             run_unit(f"quick_{name}", dict(EXPERIMENTS[name], seeds=[0]), d, sp, envs, eg, gpc,

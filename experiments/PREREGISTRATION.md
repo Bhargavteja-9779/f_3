@@ -173,6 +173,25 @@ coverage_env_mean, width, interval score for CHK-E-TOL-CV, CHK-LMM, E-TOL-CV (k=
 Expected (from the proposition): CHK-E-TOL-CV identical across m; others degrade with m. Failure: CHK-E-TOL-CV rate
 changes with m (would indicate an implementation error or a non-additive effect).
 
+## Amendment 4 (2026-12-03, POST HOC: registered after all release results and reviews R0-R13 were seen)
+All analyses below answer reviewer requests and are reported as post hoc; none is used to choose or tune a method.
+- E16 GBLUP (R01-2, R07-5, R10-2): learner `gblup`, two-stage genomic BLUP. Within-environment centred yields are
+  averaged per genotype; a ridge model on marker principal components of all genotypes (G2F: full rank; SoyNAM: 1,000
+  components) is fitted with the variance ratio estimated by REML (spectral form, no tuning grid). Prediction for an
+  untested environment = mean of training environment means + genomic BLUP. Same interval methods as the main study.
+  Runs: posthoc_g2f_forward_gblup (seeds 0-9), posthoc_soynam_loeo_gblup (seeds 0-4); targets absolute and centred.
+- E17 heteroscedastic model-based interval LMM-SEP-het (R01-4, R04-4, R10-1): same REML fit, centre and PEV as LMM-SEP;
+  the residual variance of the new environment is drawn from the within-environment residual variances of the training
+  environments (normal mixture; half-width by bisection). Computed in every run_split call from now on.
+- E18 SoyNAM forward split (R05-2): the forward split defined before any analysis in data/splits/soynam_splits.json
+  (train 2011-2012, test 2013) was never reported; run posthoc_soynam_forward (rn_ridge, gblup, null; seeds 0-4).
+- E19 width-matched frontier (R07-2, R06-1): from saved predictions, no refitting. LMM-SEP half-widths rescaled to
+  nominal levels 0.80-0.99 and E-TOL-CV thresholds rescaled by factors 0.7-1.3; per-environment rate against mean width.
+- E20 check-based reveal (R04-3, R11-4): the k revealed entries are those whose genotypes were tested in the most
+  training environments (widely grown standards; ties at random), same rule in calibration and test environments.
+  Runs: posthoc_g2f_forward_reveal_checks (seeds 0-9), posthoc_soynam_loeo_reveal_checks (seeds 0-1, compute budget).
+- Development smoke tests only (G2F development fold 0, seed 0) were run before this amendment.
+
 ## Deviations
 - 2026-11-30: learner-independent baselines (LMM-SEP, QGBM, R-CQR, E-CQR) are cached within a process across base
   learners (identical numerical results; compute only).

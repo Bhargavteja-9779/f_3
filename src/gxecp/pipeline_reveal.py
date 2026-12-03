@@ -41,6 +41,19 @@ def reveal_mask(env, k, rng):
     return m
 
 
+def check_mask(env, geno, k, rng, gcount):
+    """POST HOC (Amendment 4, E20): reveal the k entries of each environment whose genotypes were tested in the most
+    training environments (widely grown checks/standards); ties broken at random. Same rule in every environment."""
+    m = np.zeros(len(env), bool)
+    for e in np.unique(env):
+        idx = np.where(env == e)[0]
+        kk = min(k, len(idx) - 1)
+        if kk > 0:
+            key = np.array([gcount.get(int(g), 0) for g in geno[idx]]) + rng.uniform(0, 0.5, len(idx))
+            m[idx[np.argsort(-key)[:kk]]] = True
+    return m
+
+
 def offsets(resid, env, revealed):
     b = {}
     for e in np.unique(env):
@@ -50,7 +63,7 @@ def offsets(resid, env, revealed):
 
 
 def run_split_reveal(data, gpc, train_envs, test_envs, learner, seed, ks=(1, 3, 5, 10), alpha=0.1, delta=0.1,
-                     target="absolute", env_group=None, n_ec_pc=5, shifts=None):
+                     target="absolute", env_group=None, n_ec_pc=5, shifts=None, reveal_mode="random"):
     """shifts (Amendment 3, E15): list of m; test yields get + m*sqrt(s2ENV) after all fitting; results under by_shift."""
     e_all, g_all, y = data["e_idx"], data["g_idx"], data["y"].astype(float)
     if env_group is None:
@@ -83,6 +96,9 @@ def run_split_reveal(data, gpc, train_envs, test_envs, learner, seed, ks=(1, 3, 
     mu_l, v_l = lmm.predict(Fte, Zte, return_var=True, new_env_block=None)   # PEV + s2e (no env term yet)
     s2env, s2e = float(lmm.s2b_[2]), float(lmm.s2e_)
     z = norm.ppf(1 - alpha / 2)
+    gcount = {}
+    for g_, e_ in set(zip(g_all[tri].tolist(), e_all[tri].tolist())):
+        gcount[g_] = gcount.get(g_, 0) + 1
     out = {"info": dict(learner=learner, seed=seed, target=target, params=params, s2ENV=s2env, s2e=s2e), "by_k": {}}
     yte0 = yte
     for m in (shifts if shifts is not None else [None]):
@@ -90,7 +106,10 @@ def run_split_reveal(data, gpc, train_envs, test_envs, learner, seed, ks=(1, 3, 
       dest = out["by_k"] if m is None else out.setdefault("by_shift", {}).setdefault(str(m), {})
       for k in ks:
           rng = np.random.default_rng(seed * 1000 + k)
-          rev_tr = reveal_mask(etr, k, rng); rev_te = reveal_mask(ete, k, rng)
+          if reveal_mode == "checks":
+              rev_tr = check_mask(etr, g_all[tri], k, rng, gcount); rev_te = check_mask(ete, g_all[tei], k, rng, gcount)
+          else:
+              rev_tr = reveal_mask(etr, k, rng); rev_te = reveal_mask(ete, k, rng)
           b_tr = offsets(r_tr, etr, rev_tr)
           s = np.abs(r_tr - np.array([b_tr[e] for e in etr]))[~rev_tr]; es = etr[~rev_tr]
           thr_pool = C.env_pooled_threshold(s, es, alpha)
