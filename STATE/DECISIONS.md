@@ -31,3 +31,12 @@ All 25 candidates with scores: How reliable are prediction intervals for genomic
 
 ## 2026-12-03T14:00Z User instruction (session 17)
 - Focus mainly on major issues, not minor ones. Review rounds: resolve fatal/major findings; minor/moderate polish only if cheap. Alternative (full polish of all minor items) rejected per user.
+
+## 2026-12-03 E.6.5 novelty iteration 2 (session 19)
+Diagnosis: gate v2 failed only on novelty (2 < P75 3); E-SCP/E-CVplus/E-TOL apply known grouped-conformal results.
+Proposals: (1) studentized-LMM tolerance score (rejected: SEP nearly constant within a new env, no width gain);
+(2) shift-invariance proposition for check-informed tolerance + dev-only shift simulation (CHOSEN: explains G2F 2017
+result, cheap, no test access); (3) adaptive k selection rule; (4) Mondrian per-region tolerance; (5) GxE-slope offset
+(revealed entries estimate env slope as well as offset; needs k>=10, weak at k=5).
+Choice (2) -> Amendment 3 / E15. Result: CHK-E-TOL-CV rate 0.909 at all m (invariance confirmed); E-TOL-CV 0.916->0.412,
+LMM-SEP 0.650->0.274, CHK-LMM 0.673->0.623 at m=2. Manuscript: Methods 2.4 proposition, Results 3.6 para, Discussion 4.3.
