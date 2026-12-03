@@ -1,4 +1,5 @@
 # HANDOFF (updated 2026-12-03, session 13)
+## Session 17 (branch claude/fervent-ramanujan-vc7wtc): ff-merged nifty-hypatia (session 16; contains all branches). Same container as session 12 (data present); verify_state OK; 9 tests pass. Relaunched sens_soynam (2026-12-03T13:46Z, 58/90 files) + autocommit.
 ## STOPPED by user at end of session 16 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: ALL SoyNAM release runs COMPLETE (release_soynam_loeo 15/15, reveal 5/5, lmmbase, cv00_soynam). Only sens_soynam left: 58/90 fold files (resumes automatically).
 - Relaunch: switch to env "f_3" (zenodo/CRAN/crossref); get_data.py; pip install -e .; then
