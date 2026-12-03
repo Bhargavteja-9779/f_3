@@ -104,6 +104,25 @@ def table_enviromic():
             "columns as in Table 2).\n\n" + csv_or_pending("tables/tableS_enviromic.csv"))
 
 
+def table_stats():
+    d = pd.read_csv(ROOT / "tables/table_statistics.csv", dtype=str)
+    keep = d["Experiment"].isin(["release_g2f_forward", "release_soynam_loeo", "release_g2f_forward_lmmbase",
+                                 "release_soynam_loeo_lmmbase", "release_g2f_forward_reveal_k5", "release_soynam_loeo_reveal_k5"])
+    d = d[keep]
+    return (f"**Table S{NUM['stats_table']}.** All paired tests on the locked G2F test year and SoyNAM, including the "
+            "pre-registered primary test (E-TOL-CV against LMM-SEP, coverage, G2F, reaction-norm ridge, absolute yield) and "
+            "all non-significant results: two-sided Wilcoxon signed-rank tests over test environments, Hodges–Lehmann "
+            "estimates with bootstrap 95% intervals, Holm correction within each family.\n\n" + md_table(d))
+
+
+def table_posthoc():
+    return (f"**Table S{NUM['posthoc_table']}.** Post hoc analyses added after review (Section 2.7): predictor-free "
+            "reference (training mean), REML-based GBLUP, the heteroscedastic mixed-model interval LMM-SEP-het, the "
+            "SoyNAM forward split and G2F leave-one-year-out (by held-out year and pooled). Env. rate: share of "
+            "environments with coverage of at least 0.90, with Clopper–Pearson 95% interval; n/a (∞): interval unbounded "
+            "in every environment.\n\n" + csv_or_pending("tables/tableS_posthoc.csv"))
+
+
 FIGS = [("dev_coverage_fig", "figS1_dev_coverage", "Mean coverage of all interval methods in development "
          "cross-validation over the 2014–2016 G2F environments (five environment-grouped folds, five seeds; "
          "reaction-norm ridge predictor, absolute yield). Error bars: 95% environment-block bootstrap intervals."),
@@ -121,9 +140,9 @@ FIGS = [("dev_coverage_fig", "figS1_dev_coverage", "Mean coverage of all interva
 def main():
     final = "--final" in sys.argv
     body = ["# Supplementary Material\n",
-            "Environment-level conformal prediction intervals for genomic prediction in untested environments.\n",
+            "Calibration across environments, not genomic information, governs the coverage of prediction intervals for yield in untested environments.\n",
             "# Supplementary Tables\n", table_access(), table_hyper(), table_learner(), table_sens(), table_enviromic(),
-            "# Supplementary Figures\n"]
+            table_stats(), table_posthoc(), "# Supplementary Figures\n"]
     figs = sorted(FIGS, key=lambda f: NUM[f[0]])
     for key, stem, legend in figs:
         png = ROOT / "figures" / f"{stem}.png"
