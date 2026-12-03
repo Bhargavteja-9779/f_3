@@ -52,3 +52,23 @@ LMM-SEP 0.650->0.274, CHK-LMM 0.673->0.623 at m=2. Manuscript: Methods 2.4 propo
   5. "Calibrating prediction intervals across environments for genomic prediction of yield in untested environments" (previous; overstates the genomic role)
 - User instructions (session 21): fix FATAL/MAJOR issues only, leave MINOR; run all experiments requested for novelty (no deferral to limitations). Authors: P N Bhargav Teja (first), second author placeholder (corresponding), both VIT Vellore; no funding; no competing interests; code available on request.
 - 2026-12-03 (later, session 21): title revised after GBLUP results (G2F GBLUP best point predictor and best interval score among per-environment-protecting intervals): "Prediction intervals for yield in untested environments need calibration across environments: a pre-registered evaluation in maize and soybean" (19 words). Previous choice overstated "not genomic information".
+
+## 2026-12-04 Session 22 — novelty iteration 2 (user: stop reviews, improve novelty, run experiments first)
+Context: R0-R13 showed the per-environment coverage of E-TOL-CV comes mainly from width (grand-mean null + E-TOL-CV matches it).
+The strongest existing result is check-informed calibration (CHK-E-TOL-CV: G2F 2017 k=5 env rate 0.95, width 133, IS 142
+vs LMM-SEP 0.68/140/176). Direction: make check-informed intervals sharper while keeping the per-environment guarantee.
+Candidate centres (all fitted on training environments only; same reveal rule applied to every calibration environment):
+  C1 rn_ridge + check offset (existing CHK-E-TOL-CV), C2 null + check offset, C3 GBLUP + check offset,
+  C4 CHK-RN: genomic reaction norm y = mu + g_g + (1 + b_g) h_e, g_g and b_g genomic (REML ridge on marker PCs),
+     h_e of the new environment estimated from its k revealed entries.
+Candidate scales: S0 none; S1 environment scale from the revealed residuals (shrunk towards the pooled scale).
+DEVELOPMENT PROTOCOL (fixed before any run): G2F development environments only (2014-2016). Two designs:
+  (a) dev_g2f environment folds, seeds 0-4 (25 folds); (b) leave-one-development-year-out (3 folds, year shift).
+  alpha = delta = 0.10, k in {1,3,5,10}, primary k = 5, random reveal (as Amendment 1).
+SELECTION RULE: among centre x scale variants whose env_guarantee_rate (tolerance version) is >= 0.90 in design (a) and
+>= 0.85 in design (b), choose the lowest mean interval score averaged over (a) and (b) at k = 5. The chosen variant is
+then registered as Amendment 5 and run ONCE on the G2F 2017 locked test and on SoyNAM (LOEO), reported as post hoc
+relative to prereg-v1 with all variants' dev results in the Supplement. The test year is NOT used for selection.
+- 2026-12-04 Selection (rule above, dev only): passing variants at k=5: C2-S1, C3-S0, C3-S1, C4-S0, C4-S1. Lowest mean IS:
+  C3-S0 (GBLUP + check offset, no scaling; 139.5) -> registered as Amendment 5 (CHK-GBLUP-E-TOL-CV). Run once on G2F
+  2017 (seeds 0-9) and SoyNAM LOEO (seeds 0-4), with C1/C2 (ridge/null + check offset) as disclosed comparators.
