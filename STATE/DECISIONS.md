@@ -40,3 +40,4 @@ result, cheap, no test access); (3) adaptive k selection rule; (4) Mondrian per-
 (revealed entries estimate env slope as well as offset; needs k>=10, weak at k=5).
 Choice (2) -> Amendment 3 / E15. Result: CHK-E-TOL-CV rate 0.909 at all m (invariance confirmed); E-TOL-CV 0.916->0.412,
 LMM-SEP 0.650->0.274, CHK-LMM 0.673->0.623 at m=2. Manuscript: Methods 2.4 proposition, Results 3.6 para, Discussion 4.3.
+- R0-R13 grouping decision (session 20): 14 roles run as 5 independent fresh subagents (presentation; domain/novelty/AE; statistics/rejector/integrity; code/compute/reproduction; data/competitor). Alternative: 14 separate agents. Reason: user asked to use tokens wisely; each agent still gets only manuscript+repo (J.1).
