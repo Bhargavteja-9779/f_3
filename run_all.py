@@ -59,6 +59,9 @@ EXPERIMENTS = {
                                      units=[("null", "absolute")], release=True),
     "release_soynam_loeo_null": dict(dataset="soynam", design="loeo", seeds=list(range(5)),
                                      units=[("null", "absolute")], release=True),
+    # POST HOC (Deviation D5, after review R05): leave-one-year-out over 2014-2017 (2017 as training for other years)
+    "posthoc_g2f_loyo": dict(dataset="g2f", design="loyo", seeds=list(range(5)),
+                             units=[("rn_ridge", "absolute"), ("null", "absolute")], release=True),
 }
 
 
@@ -106,6 +109,10 @@ def splits_for(design, sp, envs, seed, quick=False):
         return [([eix[e] for e in sp["development_envs"]], [eix[e] for e in sp["locked_test_envs"]])]
     if design == "loeo":
         return [([eix[x] for x in sp["loeo"] if x != e], [eix[e]]) for e in sp["loeo"]]
+    if design == "loyo":  # post hoc D5: leave one year out over all G2F years (environment names start with the year)
+        allenv = list(sp["development_envs"]) + list(sp["locked_test_envs"])
+        years = sorted({e[:4] for e in allenv})
+        return [([eix[e] for e in allenv if e[:4] != yr], [eix[e] for e in allenv if e[:4] == yr]) for yr in years]
     raise ValueError(design)
 
 

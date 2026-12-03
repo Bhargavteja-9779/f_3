@@ -200,3 +200,7 @@ changes with m (would indicate an implementation error or a non-additive effect)
 - 2026-12-03: the test_access_log row at 2026-12-03T19:32:40 (release_g2f_forward_null, reason
   "prereg-v1_release_run_frozen_code") is mislabelled: it is the post hoc D4 run, stopped before any fold was computed and
   relaunched with reason "posthoc_D4_null_reference_after_R0-R13". The log is append-only, so the row is kept.
+- 2026-12-03 (D5, POST HOC, after review R05): leave-one-year-out (posthoc_g2f_loyo): each G2F year 2014-2017 in turn
+  is the set of untested environments and the other three years are training data (so 2017 data are used for
+  training when 2014-2016 are held out). Learners rn_ridge and null, absolute yield, seeds 0-4. Disclosed post hoc
+  robustness check of the single-test-year design; used for no method decision.
