@@ -223,3 +223,19 @@ All analyses below answer reviewer requests and are reported as post hoc; none i
   is the set of untested environments and the other three years are training data (so 2017 data are used for
   training when 2014-2016 are held out). Learners rn_ridge and null, absolute yield, seeds 0-4. Disclosed post hoc
   robustness check of the single-test-year design; used for no method decision.
+
+## Amendment 5 (2026-12-04, session 22) — check-informed genomic tolerance intervals (POST HOC relative to prereg-v1)
+Status: post hoc. Registered after the locked G2F 2017 and SoyNAM results of prereg-v1 and Amendments 1-4 were known.
+Motivation: reviews R0-R13 showed that without in-trial information a grand-mean predictor with environment-level
+calibration matches the genomic predictors. Question: does genomic prediction add value once a few entries of the new
+trial anchor its environment offset?
+Variants compared on G2F DEVELOPMENT environments only (scripts/novelty2_dev.py; environment folds seeds 0-4 and
+leave-one-development-year-out): centres ridge / null / GBLUP / genomic reaction norm, each + check offset; scales none /
+revealed-residual scale. Selection rule (STATE/DECISIONS.md, 2026-12-04, fixed before any run): rate >= 0.90 (folds)
+and >= 0.85 (year-out) at k = 5, then lowest mean interval score. Selected: GBLUP + check offset, no scaling
+(CHK-GBLUP-E-TOL-CV). All variants' development results are reported (results/novelty2/dev_a.json, dev_b.json).
+Locked evaluation, run once each and logged: G2F forward 2014-2016 -> 2017, seeds 0-9; SoyNAM LOEO, seeds 0-4;
+alpha = delta = 0.10, k in {1, 3, 5, 10}, primary k = 5, random reveal. Comparators: ridge + check offset, null +
+check offset (same code), and the Amendment 1 CHK-LMM / no-reveal references. Paired Wilcoxon tests of per-environment
+interval score, Hodges-Lehmann effect sizes (scripts/novelty2_summary.py). The revealed-scale variant is a
+sensitivity analysis only.
