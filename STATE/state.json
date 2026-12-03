@@ -1,6 +1,6 @@
 {
-  "phase": "J_review_author_mode",
-  "step": "J.3_R0-R13_remediation",
+  "phase": "N2_novelty_iteration_2",
+  "step": "N2.3_amendment5_locked_runs",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -20,10 +20,10 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "STOPPED by user (session 21). Relaunch remaining post hoc runs (one SoyNAM job at a time; resume is automatic): REASON=posthoc_amendment4_after_R0-R13 NT=2 nohup setsid scripts/run_queue.sh \"posthoc_soynam_loeo_gblup posthoc_soynam_loeo_reveal_checks posthoc_soynam_forward\" & ; scripts/autocommit.sh &. Then aggregate, aggregate_secondary, analysis_loyo, analysis_width_frontier, grid_edge, make_tables, make_figures, data_summary, render_manuscript, check_numbers, build_docx --pdf, build_supplementary; verify every Results 3.9/Discussion claim against numbers; then one fresh review cycle (fix FATAL/MAJOR only).",
-  "target_journal": "Frontiers in Plant Science — Technical Advances in Plant Science (provisional section)",
-  "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G×E, CV0)",
-  "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G×E kernels, ridge, GBM",
+  "next_action": "User (session 22): stop reviews; improve novelty; get strong results first, then write. Amendment 5 (GBLUP + check offset, CHK-GBLUP-E-TOL-CV, selected on dev by pre-set rule) G2F 2017 done (results/novelty2/dev_tg_summary.json); SoyNAM LOEO running (dev_ts). Background: SoyNAM post hoc queue (posthoc_soynam_loeo_gblup -> reveal_checks -> forward). Next: register Amendment 5 text, aggregate, then rewrite the paper around check-informed genomic intervals.",
+  "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
+  "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
+  "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
   "datasets": [
     "G2F maize hybrids 2014-2017, Improved G2F (Zenodo 10.5281/zenodo.6366736, CC-BY-4.0): 7731 plots, 707 hybrids, 84 environments, 56 EC",
     "SoyNAM soybean RILs (CRAN SoyNAM 1.6.1): 56042 records, 5143 lines, 18 environments 2011-2013; NASA POWER weather"
@@ -37,9 +37,9 @@
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
-  "session_seq": 21,
-  "working_branch": "claude/wonderful-fermi-j8cw70",
+  "session_seq": 22,
+  "working_branch": "claude/nifty-hypatia-5azqn9",
   "last_commit": null,
-  "updated_utc": "2026-12-03T21:38Z",
+  "updated_utc": "2026-12-03T22:31Z",
   "benchmark_gate": "passed v3_novelty1"
 }

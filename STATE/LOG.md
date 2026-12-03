@@ -61,3 +61,4 @@
 - 2026-12-03T19:29Z Resumed (session 21) on claude/wonderful-fermi-j8cw70 after merge of modest-lamport (session 20). verify_state OK; 9 tests pass. Next: merge review issues, author mode.
 - 2026-12-03T19:29Z REVIEW/issues.csv built by scripts/merge_issues.py (A/B/C/E CSVs + group D from R04/R06/R08 md): 144 issues (9 FATAL, 44 MAJOR, 46 MODERATE, 45 MINOR), all open.
 - 2026-12-03T21:38Z Stopped by user (session 21). Jobs killed; all results, checkpoints and state committed.
+- 2026-12-03T22:31Z Session 22: novelty iteration 2 on G2F dev; selected GBLUP + check offset (C3-S0); Amendment 5 G2F 2017 run once: rate 0.89, width 122, IS 133 (vs LMM-SEP 176, ridge+checks 142, null+checks 143). SoyNAM LOEO running.

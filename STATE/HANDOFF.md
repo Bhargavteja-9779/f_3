@@ -1,4 +1,8 @@
 # HANDOFF (updated 2026-12-03, session 18)
+## Session 22 (branch claude/nifty-hypatia-5azqn9): merged wonderful-fermi (session 21). USER: stop reviews, improve novelty, run experiments, then write.
+- Novelty iteration 2 (dev only, scripts/novelty2_dev.py, rule in DECISIONS 2026-12-04): centres ridge/null/GBLUP/genomic reaction norm x scale; selected C3-S0 = GBLUP + check offset. Negatives in NEGATIVE_RESULTS.
+- Amendment 5 G2F 2017 (once, logged): C3-S0 k=5 rate 0.89 [0.67,0.99], width 122, IS 133 (best of all methods on 2017; LMM-SEP 176); beats ridge+checks and null+checks (HL -9.9, p<=0.0002). SoyNAM LOEO run: results/novelty2/dev_ts*.json
+- Background: SoyNAM post hoc queue (relaunch: REASON=posthoc_amendment4_after_R0-R13 NT=1 scripts/run_queue.sh "posthoc_soynam_loeo_gblup posthoc_soynam_loeo_reveal_checks posthoc_soynam_forward").
 ## STOPPED by user at end of session 21 (usage limit; continuing in a new account). Nothing running. All results and checkpoints committed.
 - Post hoc runs status: DONE release_g2f_forward_null, release_soynam_loeo_null, posthoc_g2f_loyo, posthoc_g2f_forward_gblup, posthoc_g2f_forward_reveal_checks. REMAINING: posthoc_soynam_loeo_gblup (2/10 units + fold checkpoints; ~20 min/unit), posthoc_soynam_loeo_reveal_checks (0/2), posthoc_soynam_forward (0/15; was OOM-killed when a duplicate start ran beside it).
 - Relaunch (new account: switch to/create env "f_3" allowing zenodo.org, cran.r-project.org, api.crossref.org; get_data.py; pip install -e .):

@@ -10,7 +10,7 @@ Scales: S0 none; S1 environment scale from the revealed residuals, shrunk to the
 Calibration: environment-grouped out-of-fold residuals of the training environments; the same reveal rule is applied
 in every calibration environment and in the test environment, so environments stay exchangeable.
 Designs: (a) dev env folds, seeds 0-4; (b) leave-one-development-year-out. Output: results/novelty2/dev_*.json
-Usage: python scripts/novelty2_dev.py [--design a|b|both] [--jobs 3] [--quick]
+Usage: python scripts/novelty2_dev.py [--design a|b|both] [--jobs 3] [--quick]\n       Amendment 5 (once): --design tg|ts --release --reason amendment5_selected_C3-S0 --centres C1,C2,C3
 """
 import argparse, json, sys, time
 from concurrent.futures import ProcessPoolExecutor
@@ -166,16 +166,25 @@ def init(dsg):
     import run_all
     from gxecp import models as M
     from gxecp.features import ECScaler, design
-    d, sp, envs, env_group, gpc = run_all.load("g2f")
+    ds = "soynam" if dsg == "ts" else "g2f"
+    d, sp, envs, env_group, gpc = run_all.load(ds)
     _D.update(d=d, sp=sp, envs=envs, env_group=env_group, Zfull=M.GENO_FULL)
-    dev = [envs.index(x) for x in sp["development_envs"]]
-    sc = ECScaler().fit(d["EC"], np.asarray(dev), n_pc=5)
-    _D["X"] = design(gpc, sc.transform(d["EC"]), d["g_idx"], d["e_idx"], "rn")
+    if ds == "g2f":
+        dev = [envs.index(x) for x in sp["development_envs"]]
+        sc = ECScaler().fit(d["EC"], np.asarray(dev), n_pc=5)
+        _D["X"] = design(gpc, sc.transform(d["EC"]), d["g_idx"], d["e_idx"], "rn")
 
 
 def splits(design, quick):
     sp, envs = _D["sp"], _D["envs"]; eix = {x: i for i, x in enumerate(envs)}
-    dev = list(sp["development_envs"]); out = []
+    out = []
+    if design == "tg":  # Amendment 5 locked test: G2F forward 2014-2016 -> 2017, seeds 0-9 (as E2)
+        return [("tg", s, 0, [eix[x] for x in sp["development_envs"]], [eix[x] for x in sp["locked_test_envs"]])
+                for s in range(10)]
+    if design == "ts":  # Amendment 5 external: SoyNAM leave-one-environment-out, seeds 0-4 (as E3)
+        return [("ts", s, fi, [eix[x] for x in sp["loeo"] if x != ev], [eix[ev]])
+                for s in range(5) for fi, ev in enumerate(sp["loeo"])]
+    dev = list(sp["development_envs"])
     if design == "a":
         for s in range(1 if quick else 5):
             for fi, f in enumerate(sp["dev_random_env_folds"][str(s)][: 1 if quick else None]):
@@ -201,10 +210,16 @@ def summarise(rows):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--design", default="both"); ap.add_argument("--jobs", type=int, default=3)
     ap.add_argument("--quick", action="store_true"); ap.add_argument("--centres", default="C1,C2,C3,C4")
+    ap.add_argument("--release", action="store_true"); ap.add_argument("--reason", default="")
     a = ap.parse_args(); OUT.mkdir(parents=True, exist_ok=True)
     centres = a.centres.split(",")
     for dsg in (["a", "b"] if a.design == "both" else [a.design]):
         t = time.time()
+        if dsg in ("tg", "ts"):
+            if not a.release:
+                raise SystemExit("locked designs need --release (logged in results/test_access_log.csv)")
+            import run_all
+            run_all.log_access(f"amendment5_{'g2f_forward' if dsg == 'tg' else 'soynam_loeo'}", a.reason)
         init(dsg)
         tasks = [(x[0], x[1], x[2], x[3], x[4], centres) for x in splits(dsg, a.quick)]
         with ProcessPoolExecutor(a.jobs, initializer=init, initargs=(dsg,)) as ex:
