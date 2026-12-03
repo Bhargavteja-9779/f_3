@@ -1,4 +1,5 @@
 # HANDOFF (updated 2026-12-03, session 13)
+## Session 14 (branch claude/modest-lamport-wg44hw): ff-merged charming-curie (session 13; contains all branches). Switched to env "f_3"; data rebuilt; verify_state OK; 9 tests pass. Status at relaunch: release_soynam_loeo 10/15 seeds DONE (last unit e8f7c3f8e1 seed 0 at 13/18 folds); reveal 4/5 DONE (seed 4 at 2/18); sens_soynam 3 folds. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit.
 ## Session 13 (branch claude/charming-curie-xsxuy0): merged fervent-ramanujan (session 12; contains all branches). Same container as session 9 (data present, checksums ok); verify_state OK; 9 tests pass. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit. Status: release_soynam_loeo 9/15 DONE; reveal 3/5 DONE + 14 folds; sens_soynam 3 folds.
 ## STOPPED by user at end of session 12 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 9/15 units DONE (+ seed_4 of unit 14dd966be9 at 4 folds); reveal 3/5 DONE (+ seed 3 at 14/18 folds); lmmbase 5/5 DONE; cv00_soynam COMPLETE; sens_soynam 3 folds.
