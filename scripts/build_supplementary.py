@@ -140,7 +140,7 @@ FIGS = [("dev_coverage_fig", "figS1_dev_coverage", "Mean coverage of all interva
 def main():
     final = "--final" in sys.argv
     body = ["# Supplementary Material\n",
-            "Calibration across environments, not genomic information, governs the coverage of prediction intervals for yield in untested environments.\n",
+            "Prediction intervals for yield in untested environments need calibration across environments: a pre-registered evaluation in maize and soybean.\n",
             "# Supplementary Tables\n", table_access(), table_hyper(), table_learner(), table_sens(), table_enviromic(),
             table_stats(), table_posthoc(), "# Supplementary Figures\n"]
     figs = sorted(FIGS, key=lambda f: NUM[f[0]])

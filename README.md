@@ -1,4 +1,4 @@
-# Calibration across environments, not genomic information, governs the coverage of prediction intervals for yield in untested environments
+# Prediction intervals for yield in untested environments need calibration across environments: a pre-registered evaluation in maize and soybean
 
 Code, pre-registration, split files and machine-generated results for a study of prediction intervals for yield of
 tested genotypes in untested environments (CV0), using G2F maize hybrids (2014-2017) and SoyNAM soybean lines.
