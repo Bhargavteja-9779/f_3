@@ -1,4 +1,5 @@
 # HANDOFF (updated 2026-12-02, session 9)
+## Session 10 (branch claude/wonderful-fermi-j8cw70): merged charming-curie (session 9). Switched to env "f_3"; data rebuilt; verify_state OK; 9 tests pass. Relaunched per session-9 block: reveal || release_soynam_loeo -> sens_soynam; autocommit.
 ## STOPPED by user at end of session 9 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 4/15 units DONE + 11 fold checkpoints; reveal 2/5 DONE + 7 folds; lmmbase 5/5 DONE (E14 written up: pre-registered failure condition met); cv00_soynam COMPLETE; sens_soynam 3 folds.
 - Relaunch (2 jobs only; release_soynam_loeo and sens_soynam are heavy ~7 GB):

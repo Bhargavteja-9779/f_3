@@ -8,6 +8,6 @@ for exp in $1; do
   git add results/ && git commit -qm "[P9.3] results: $exp
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01D3tzdh3tdeEXhqHmQMsZTC" && git push -q origin HEAD || echo "push failed $exp" >> /tmp/claude-0/queue.log
+Claude-Session: https://claude.ai/code/session_01Hw1gvEXL3jhkTnxAYNtRnH" && git push -q origin HEAD || echo "push failed $exp" >> /tmp/claude-0/queue.log
 done
 echo "QUEUE DONE" >> /tmp/claude-0/queue.log

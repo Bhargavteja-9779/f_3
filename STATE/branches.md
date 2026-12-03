@@ -1,11 +1,11 @@
-# Branch survey (session 8, 2026-12-02T10:50Z)
-| branch | last commit | session_seq | completed_steps |
+# Branch survey (session 10, 2026-12-03)
+| branch | last commit | session_seq | note |
 |---|---|---|---|
-| claude/happy-lamport-63rpli | 2026-12-02 10:04 | 7 | 16 |
-| claude/happy-fermi-90jt0m | 2026-12-02 08:15 | 6 | 16 |
-| claude/adoring-noether-rlnkeg | 2026-12-02 05:12 | 5 | 16 |
-| claude/charming-curie-xsxuy0 | 2026-12-02 03:58 | 4 | 16 |
-| claude/adoring-mendel-kz1i1k | 2026-12-01 22:05 | 3 | 16 |
-| claude/modest-wright-slrnku | 2026-11-30 09:09 | 2 | 16 |
-Chosen: happy-lamport (highest session_seq); ff-merged into claude/trusting-galileo-k9rs13. All others are ancestors.
-Note: user launched 4 parallel sessions at 10:48Z; user chose this session (…MZTC) to continue and will stop the others.
+| origin/claude/charming-curie-xsxuy0 | 2026-12-02 20:52Z | 9 | most advanced; contains all others |
+| origin/claude/trusting-galileo-k9rs13 | 2026-12-02 15:39Z | 8 | merged into charming-curie |
+| origin/claude/happy-lamport-63rpli | 2026-12-02 10:04Z | 7 | merged |
+| origin/claude/happy-fermi-90jt0m | 2026-12-02 08:15Z | 6 | merged |
+| origin/claude/adoring-noether-rlnkeg | 2026-12-02 05:12Z | 5 | merged |
+| origin/claude/adoring-mendel-kz1i1k | 2026-12-01 22:05Z | 3 | merged |
+| origin/claude/wonderful-fermi-j8cw70 / modest-wright | 2026-11-30 09:09Z | 2 | behind |
+Choice: charming-curie (fast-forward/merge into claude/wonderful-fermi-j8cw70). No unmerged branches remain.

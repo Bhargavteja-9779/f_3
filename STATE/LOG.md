@@ -35,3 +35,4 @@
 - 2026-12-02T15:46Z Resumed (session 9) on claude/charming-curie-xsxuy0 after ff-merge of trusting-galileo (session 8; no other unmerged branches). Data ok; verify_state OK; 9 tests pass. Relaunching SoyNAM queues.
 - 2026-12-02T20:46Z Worker restart killed jobs (session 9); checkpoints committed; relaunched.
 - 2026-12-02T20:52Z Stopped by user (usage limit, session 9). All jobs killed; checkpoints, partial results and state committed.
+- 2026-12-03T05:30Z Resumed (session 10) on claude/wonderful-fermi-j8cw70 after merge of charming-curie (contains all branches). Switched session to env 'f_3'; data rebuilt (checksums ok); verify_state OK; 9 tests pass. Relaunching SoyNAM queues.
