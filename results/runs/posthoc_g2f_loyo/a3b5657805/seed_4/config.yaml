@@ -1,0 +1,11 @@
+alpha: 0.1
+config_hash: a3b5657805
+dataset: g2f
+delta: 0.1
+design: loyo
+experiment: posthoc_g2f_loyo
+learner: rn_ridge
+quick: false
+seed: 4
+target: absolute
+version: 0.1.0
