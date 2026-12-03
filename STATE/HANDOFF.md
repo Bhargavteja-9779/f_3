@@ -1,4 +1,7 @@
 # HANDOFF (updated 2026-12-02, session 9)
+## STOPPED by user at end of session 12 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
+- Status: release_soynam_loeo 9/15 units DONE (+ seed_4 of unit 14dd966be9 at 4 folds); reveal 3/5 DONE (+ seed 3 at 14/18 folds); lmmbase 5/5 DONE; cv00_soynam COMPLETE; sens_soynam 3 folds.
+- Relaunch with the same 3 commands as the session-9 block (resume is automatic). New account: environment must allow zenodo.org, cran.r-project.org, api.crossref.org (api.openalex.org useful).
 ## Session 12 (branch claude/fervent-ramanujan-vc7wtc): ff-merged nifty-hypatia (session 11; contains all branches). Default env now allows zenodo/CRAN/crossref; data rebuilt (checksums ok); verify_state OK; 9 tests pass. Relaunched (2026-12-03T07:28Z) reveal || release_soynam_loeo -> sens_soynam; autocommit. Status at relaunch: release_soynam_loeo 7/15 units DONE; reveal 3/5 DONE.
 ## Session 11 (branch claude/nifty-hypatia-5azqn9): ff-merged wonderful-fermi (session 10). Switched to env "f_3"; data rebuilt; verify_state OK; 9 tests pass. Relaunched per session-9 block (2026-12-03T06:25Z): reveal || release_soynam_loeo -> sens_soynam; autocommit.
 ## STOPPED by user at end of session 10 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
