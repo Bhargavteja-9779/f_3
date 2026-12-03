@@ -159,6 +159,20 @@ Failure: on E14, LMM-E-TOL-CV env_guarantee_rate Clopper-Pearson upper limit < 0
 with env_guarantee_rate CI overlapping that of LMM-E-TOL-CV and a better interval score (then the model-based SEP is
 adequate and the conformal layer adds nothing when the LMM is the predictor).
 
+## Amendment 3 (2026-12-03, E.6.5 novelty iteration 2; registered before the analysis below is run)
+Trigger: benchmark gate (b) failed on novelty (independent score 2 < reference P75 = 3; benchmark_report_v2_experiments.md).
+Diagnosis: environment-level split/CV+/tolerance constructions apply known grouped-conformal results; the open weakness
+is that their per-environment guarantee breaks under a year shift (G2F 2017), while check-informed intervals did not.
+Added contribution: (i) Proposition (Methods): if every plot of the new environment carries an unknown common additive
+shift c (e.g. a year effect not seen in training), the offset-corrected scores of CHK-E-TOL-CV are invariant to c, so its
+per-environment guarantee holds under any such shift, whereas E-TOL-CV (k = 0) and LMM-SEP are not invariant and the
+BLUP-shrunken CHK-LMM retains a bias (1 - shrinkage) * c. (ii) E15 `shift_dev` (development data only, no locked-test or
+SoyNAM access): G2F development CV (5 folds x seeds 0-4, rn_ridge, absolute, k = 5), test-environment yields shifted by
+c = m * sqrt(s2ENV_train), m in {0, 0.5, 1, 2} (same c for all test environments of a fold). Metrics: env_guarantee_rate,
+coverage_env_mean, width, interval score for CHK-E-TOL-CV, CHK-LMM, E-TOL-CV (k=0), LMM-SEP (k=0). Descriptive (no test).
+Expected (from the proposition): CHK-E-TOL-CV identical across m; others degrade with m. Failure: CHK-E-TOL-CV rate
+changes with m (would indicate an implementation error or a non-additive effect).
+
 ## Deviations
 - 2026-11-30: learner-independent baselines (LMM-SEP, QGBM, R-CQR, E-CQR) are cached within a process across base
   learners (identical numerical results; compute only).
