@@ -1494,6 +1494,470 @@
    }
   }
  },
+ "posthoc_g2f_forward_reveal_checks_k1": {
+  "rn_ridge": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ]
+   }
+  }
+ },
+ "posthoc_g2f_forward_reveal_checks_k10": {
+  "rn_ridge": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ]
+   }
+  }
+ },
+ "posthoc_g2f_forward_reveal_checks_k3": {
+  "rn_ridge": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ]
+   }
+  }
+ },
+ "posthoc_g2f_forward_reveal_checks_k5": {
+  "rn_ridge": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ]
+   }
+  }
+ },
  "posthoc_g2f_loyo": {
   "null": {
    "absolute": {
