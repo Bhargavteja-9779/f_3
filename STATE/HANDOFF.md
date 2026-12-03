@@ -1,4 +1,5 @@
 # HANDOFF (updated 2026-12-03, session 13)
+## Session 15 (branch claude/wonderful-fermi-j8cw70): ff-merged modest-lamport (session 14; contains all branches). Env "f_3"; data rebuilt; verify_state OK; 9 tests pass. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit.
 ## STOPPED by user at end of session 14 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 12/15 seeds DONE (last unit e8f7c3f8e1: seeds 0-1 DONE, seed 2 at 2/18 folds, seeds 3-4 to do; ~1.3 h); reveal 4/5 DONE (seed 4 at 6/18; ~1 h); lmmbase + cv00_soynam COMPLETE; sens_soynam 3 folds.
 - Relaunch with the same 3 commands as the session-9 block (resume is automatic). New account: switch to/create env "f_3" allowing zenodo.org, cran.r-project.org, api.crossref.org; then get_data.py, pip install -e .

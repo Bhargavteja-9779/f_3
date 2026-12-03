@@ -20,10 +20,10 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "STOPPED by user (usage limit, session 14). Relaunch per HANDOFF: reveal (light) || release_soynam_loeo -> sens_soynam (heavy chain); switch session to env \"f_3\" first (zenodo/CRAN/crossref). Then aggregate*, analysis_distance, grid_edge, make_tables, make_figures; fill SoyNAM TODOs + Abstract; build_docx; supplementary; reviews R0-R13.",
-  "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
-  "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
-  "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
+  "next_action": "Session 15: SoyNAM queues relaunched (reveal seed 4 || release_soynam_loeo last unit -> sens_soynam). When done: aggregate*, analysis_distance, grid_edge, make_tables, make_figures; fill 6 SoyNAM TODOs + Abstract; build_docx; supplementary; reviews R0-R13 (R2 must check Mallick et al. 2026 arXiv:2608.15500).",
+  "target_journal": "Frontiers in Plant Science — Technical Advances in Plant Science (provisional section)",
+  "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G×E, CV0)",
+  "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G×E kernels, ridge, GBM",
   "datasets": [
     "G2F maize hybrids 2014-2017, Improved G2F (Zenodo 10.5281/zenodo.6366736, CC-BY-4.0): 7731 plots, 707 hybrids, 84 environments, 56 EC",
     "SoyNAM soybean RILs (CRAN SoyNAM 1.6.1): 56042 records, 5143 lines, 18 environments 2011-2013; NASA POWER weather"
@@ -37,8 +37,8 @@
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
-  "session_seq": 14,
-  "working_branch": "claude/modest-lamport-wg44hw",
+  "session_seq": 15,
+  "working_branch": "claude/wonderful-fermi-j8cw70",
   "last_commit": null,
-  "updated_utc": "2026-12-03T10:40Z"
+  "updated_utc": "2026-12-03T10:46Z"
 }
