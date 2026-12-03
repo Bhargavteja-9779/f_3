@@ -9,3 +9,7 @@ release_g2f_forward,main_ridge,absolute,61.127,0.267,44.292,0.393
 release_g2f_forward,rn_ridge,absolute,55.337,0.32,44.292,0.393
 release_g2f_forward,rn_ridge,centred,25.914,0.411,26.955,0.399
 release_g2f_forward_lmmbase,lmm,absolute,44.292,0.393,,
+release_soynam_loeo,main_ridge,absolute,1108.303,0.074,1214.938,0.098
+release_soynam_loeo,rn_ridge,absolute,1108.213,0.084,1214.938,0.098
+release_soynam_loeo,rn_ridge,centred,675.411,0.103,676.823,0.098
+release_soynam_loeo_lmmbase,lmm,absolute,1214.938,0.098,,

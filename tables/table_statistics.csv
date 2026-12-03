@@ -133,3 +133,57 @@ release_g2f_forward_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-
 release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,19,-36.622,-37.598,"[-117.341, -30.490]",0.0001,0.0004
 release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,19,21.546,21.290,"[11.845, 25.597]",0.0020,0.0020
 release_g2f_forward_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,19,0.066,0.063,"[0.044, 0.081]",0.0003,0.0006
+release_soynam_loeo,main_ridge,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,18,0.055,0.069,"[0.035, 0.113]",0.0000,0.0001
+release_soynam_loeo,main_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,18,0.057,0.074,"[0.036, 0.118]",0.0000,0.0001
+release_soynam_loeo,main_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,18,0.313,0.399,"[0.205, 0.543]",0.0000,0.0001
+release_soynam_loeo,main_ridge,absolute,coverage_vs_env_level,E-CVplus,QGBM,coverage,18,0.359,0.421,"[0.237, 0.576]",0.0000,0.0001
+release_soynam_loeo,main_ridge,absolute,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,18,0.018,0.021,"[0.001, 0.139]",0.0386,0.0386
+release_soynam_loeo,main_ridge,absolute,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,18,0.430,0.471,"[0.267, 0.674]",0.0003,0.0010
+release_soynam_loeo,main_ridge,absolute,coverage_vs_env_level,E-CVplus,Param2L,coverage,18,0.024,0.033,"[0.016, 0.065]",0.0000,0.0001
+release_soynam_loeo,main_ridge,absolute,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,18,0.038,0.041,"[0.018, 0.162]",0.0010,0.0020
+release_soynam_loeo,main_ridge,absolute,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,18,-2578.598,-2453.050,"[-3191.163, -1874.532]",0.0000,0.0000
+release_soynam_loeo,main_ridge,absolute,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,18,0.000,0.000,"[0.000, 0.000]",1.0000,1.0000
+release_soynam_loeo,main_ridge,absolute,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,18,-2578.598,-2453.050,"[-3191.163, -1874.532]",0.0000,0.0000
+release_soynam_loeo,main_ridge,absolute,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,18,361.365,334.934,"[-418.100, 489.798]",0.3927,0.7855
+release_soynam_loeo,main_ridge,absolute,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,18,-22.817,-36.022,"[-861.759, 132.984]",0.7660,0.7855
+release_soynam_loeo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,18,0.055,0.069,"[0.035, 0.113]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,18,0.057,0.074,"[0.036, 0.118]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,18,0.313,0.399,"[0.205, 0.543]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,QGBM,coverage,18,0.358,0.421,"[0.237, 0.576]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,18,0.018,0.021,"[0.001, 0.139]",0.0386,0.0386
+release_soynam_loeo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,18,0.259,0.274,"[0.103, 0.477]",0.0056,0.0112
+release_soynam_loeo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,Param2L,coverage,18,0.024,0.033,"[0.016, 0.065]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,absolute,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,18,0.038,0.041,"[0.018, 0.162]",0.0010,0.0030
+release_soynam_loeo,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,18,-2580.152,-2455.794,"[-3193.682, -1876.175]",0.0000,0.0000
+release_soynam_loeo,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,18,0.000,0.000,"[0.000, 0.000]",1.0000,1.0000
+release_soynam_loeo,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,18,-2580.152,-2455.794,"[-3193.682, -1876.175]",0.0000,0.0000
+release_soynam_loeo,rn_ridge,absolute,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,18,361.083,334.205,"[-418.593, 488.876]",0.3927,0.7855
+release_soynam_loeo,rn_ridge,absolute,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,18,-22.761,-36.036,"[-861.494, 132.999]",0.7660,0.7855
+release_soynam_loeo,rn_ridge,centred,coverage_vs_env_level,E-CVplus,R-SCP,coverage,18,0.055,0.059,"[0.045, 0.073]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,centred,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,18,0.056,0.059,"[0.045, 0.073]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,centred,coverage_vs_env_level,E-CVplus,R-CQR,coverage,18,0.054,0.063,"[0.043, 0.098]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,centred,coverage_vs_env_level,E-CVplus,QGBM,coverage,18,0.070,0.076,"[0.056, 0.115]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,centred,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,18,0.054,0.056,"[0.043, 0.072]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,centred,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,18,0.056,0.058,"[0.044, 0.072]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,centred,coverage_vs_env_level,E-CVplus,Param2L,coverage,18,0.050,0.051,"[0.040, 0.065]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,centred,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,18,0.071,0.077,"[0.056, 0.096]",0.0000,0.0001
+release_soynam_loeo,rn_ridge,centred,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,18,-1018.445,-964.508,"[-1190.075, -745.964]",0.0000,0.0000
+release_soynam_loeo,rn_ridge,centred,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,18,0.000,0.000,"[0.000, 0.000]",1.0000,1.0000
+release_soynam_loeo,rn_ridge,centred,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,18,-1018.445,-964.508,"[-1190.075, -745.964]",0.0000,0.0000
+release_soynam_loeo,rn_ridge,centred,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,18,512.121,415.314,"[173.580, 599.511]",0.0034,0.0067
+release_soynam_loeo,rn_ridge,centred,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,18,241.287,182.599,"[14.312, 321.626]",0.0483,0.0483
+release_soynam_loeo_lmmbase,lmm,absolute,lmm_centred,LMM-E-TOL-CV,LMM-SEP,coverage,18,0.052,0.072,"[0.029, 0.168]",0.0003,0.0008
+release_soynam_loeo_lmmbase,lmm,absolute,lmm_centred,LMM-E-TOL-CV,LMM-SEP,interval_score,18,2842.335,2802.250,"[1463.952, 3248.296]",0.0003,0.0008
+release_soynam_loeo_lmmbase,lmm,absolute,lmm_centred,LMM-E-CVplus,LMM-SEP,interval_score,18,1539.083,1505.248,"[602.234, 1869.995]",0.0104,0.0104
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,18,-5.893,80.137,"[-111.038, 256.975]",0.6095,0.6095
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,18,1086.653,1093.155,"[876.570, 1299.024]",0.0000,0.0000
+release_soynam_loeo_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,18,0.031,0.045,"[0.020, 0.077]",0.0001,0.0001
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,18,-1317.678,-1336.211,"[-1425.793, -1241.170]",0.0000,0.0000
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,18,383.159,363.780,"[221.426, 494.938]",0.0001,0.0002
+release_soynam_loeo_reveal_k10,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,18,0.017,0.022,"[0.010, 0.032]",0.0003,0.0003
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,18,-780.020,-816.570,"[-938.810, -705.216]",0.0000,0.0000
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,18,622.914,636.434,"[496.381, 784.303]",0.0000,0.0000
+release_soynam_loeo_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,18,0.025,0.025,"[0.015, 0.038]",0.0000,0.0000
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,18,-1038.074,-1012.526,"[-1116.981, -886.860]",0.0000,0.0000
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,18,453.121,540.593,"[379.556, 669.468]",0.0000,0.0000
+release_soynam_loeo_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,18,0.022,0.024,"[0.014, 0.035]",0.0001,0.0001
