@@ -84,12 +84,26 @@
   }
  },
  "release_soynam_loeo": {
+  "main_ridge": {
+   "absolute": {
+    "rmse": 1108.3032902724617,
+    "within_env_r_mean": 0.07375166532190831,
+    "lmm_rmse": 1214.9382631530507,
+    "lmm_within_env_r_mean": 0.09789557298159714
+   }
+  },
   "rn_ridge": {
    "absolute": {
     "rmse": 1108.2132741622277,
     "within_env_r_mean": 0.08428117468296208,
     "lmm_rmse": 1214.9382631530507,
     "lmm_within_env_r_mean": 0.09789557298159714
+   },
+   "centred": {
+    "rmse": 675.4111399302233,
+    "within_env_r_mean": 0.10326393298335594,
+    "lmm_rmse": 676.822604506809,
+    "lmm_within_env_r_mean": 0.09788488762883259
    }
   }
  },
