@@ -197,3 +197,6 @@ changes with m (would indicate an implementation error or a non-additive effect)
   grand mean, no genotype or EC information) run through the identical interval pipeline as experiments
   release_g2f_forward_null (seeds 0-9) and release_soynam_loeo_null (seeds 0-4). This accesses the locked test and
   SoyNAM again (logged); it is a disclosed post hoc comparator, reported as such, and used for no method decision.
+- 2026-12-03: the test_access_log row at 2026-12-03T19:32:40 (release_g2f_forward_null, reason
+  "prereg-v1_release_run_frozen_code") is mislabelled: it is the post hoc D4 run, stopped before any fold was computed and
+  relaunched with reason "posthoc_D4_null_reference_after_R0-R13". The log is append-only, so the row is kept.

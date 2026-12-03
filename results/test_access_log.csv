@@ -64,3 +64,4 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-03T12:02:36.287293+00:00,78e6062,0.1.0,secondary_sens_soynam,"prereg-v1_secondary_frozen_code"
 2026-12-03T13:46:18.112772+00:00,767f5f4,0.1.0,secondary_sens_soynam,"prereg-v1_secondary_frozen_code"
 2026-12-03T14:30:17.569216+00:00,a537309,0.1.0,secondary_sens_soynam,"prereg-v1_secondary_frozen_code"
+2026-12-03T19:32:40.722956+00:00,df9a30a,0.1.0,release_g2f_forward_null,"prereg-v1_release_run_frozen_code"
