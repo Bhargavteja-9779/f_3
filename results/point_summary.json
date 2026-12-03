@@ -103,6 +103,18 @@
    }
   }
  },
+ "release_g2f_forward_null": {
+  "null": {
+   "absolute": {
+    "rmse": 44.22337298433469,
+    "within_env_r_mean": 2.873065016845345e-16,
+    "lmm_rmse": 44.29235861238697,
+    "lmm_within_env_r_mean": 0.39305124581709266,
+    "n_cal_env_split_min": 19,
+    "n_cal_env_split_max": 20
+   }
+  }
+ },
  "release_soynam_loeo": {
   "main_ridge": {
    "absolute": {

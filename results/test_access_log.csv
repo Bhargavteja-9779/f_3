@@ -66,3 +66,4 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-03T14:30:17.569216+00:00,a537309,0.1.0,secondary_sens_soynam,"prereg-v1_secondary_frozen_code"
 2026-12-03T19:32:40.722956+00:00,df9a30a,0.1.0,release_g2f_forward_null,"prereg-v1_release_run_frozen_code"
 2026-12-03T19:32:56.018996+00:00,519596f,0.1.0,release_g2f_forward_null,"posthoc_D4_null_reference_after_R0-R13"
+2026-12-03T19:34:51.079492+00:00,0bf13e5,0.1.0,release_soynam_loeo_null,"posthoc_D4_null_reference_after_R0-R13"
