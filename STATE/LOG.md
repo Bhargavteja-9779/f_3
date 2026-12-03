@@ -37,3 +37,4 @@
 - 2026-12-02T20:52Z Stopped by user (usage limit, session 9). All jobs killed; checkpoints, partial results and state committed.
 - 2026-12-03T05:30Z Resumed (session 10) on claude/wonderful-fermi-j8cw70 after merge of charming-curie (contains all branches). Switched session to env 'f_3'; data rebuilt (checksums ok); verify_state OK; 9 tests pass. Relaunching SoyNAM queues.
 - 2026-12-03T06:15Z Stopped by user (usage limit, session 10). All jobs killed; checkpoints, partial results and state committed.
+- 2026-12-03T06:25Z Resumed (session 11) on claude/nifty-hypatia-5azqn9 after ff-merge of wonderful-fermi (contains all branches). Switched session to env 'f_3'; data rebuilt (checksums ok); verify_state OK; 9 tests pass. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit.
