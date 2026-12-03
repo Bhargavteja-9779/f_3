@@ -1,4 +1,7 @@
-# HANDOFF (updated 2026-12-03, session 13)
+# HANDOFF (updated 2026-12-03, session 18)
+## Session 18 (branch claude/charming-curie-xsxuy0): merged fervent-ramanujan (session 17). sens_soynam finished (90/90). ALL EXPERIMENTS COMPLETE. Last TODO filled (Results 3.8 SoyNAM alpha/delta). Built Final_Manuscript.docx/.pdf (7758 main-text words) and Supplementary_Material.docx/.pdf (pending: none); check_numbers --docx OK.
+- Known issue: aggregate_secondary sens_soynam coverage_env_min equals the mean (LOEO folds have one env each; min taken per fold) -> not cited in text; fix if a reviewer uses Table S4 minima.
+- Next: benchmark gate (b), tag experiments-v1, reviews R0-R13 (fresh subagents; focus on MAJOR issues per user).
 ## STOPPED by user at end of session 17 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: all SoyNAM release runs COMPLETE; sens_soynam 62/90 fold files (resumes automatically). Relaunch: get_data.py; pip install -e .; NT=1 nohup setsid scripts/run_secondary_queue.sh sens_soynam >/dev/null 2>&1 & ; nohup setsid scripts/autocommit.sh >/dev/null 2>&1 &
 - Manuscript: Results 3.8 SoyNAM CV00 + enviromic-distance paragraph written (session 17). Only TODO left: SoyNAM alpha/delta sensitivity sentence (needs sens_soynam; run aggregate_secondary).

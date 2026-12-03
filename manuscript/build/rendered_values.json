@@ -1428,6 +1428,34 @@
 "value": "0.92"
 },
 {
+"placeholder": "{{sec/sens_soynam/grid/a0.1_d0.1/E-TOL-CV/env_guarantee_rate|pct}}",
+"value": "97"
+},
+{
+"placeholder": "{{sec/sens_soynam/grid/a0.1_d0.2/E-TOL-CV/env_guarantee_rate|pct}}",
+"value": "79"
+},
+{
+"placeholder": "{{sec/sens_soynam/grid/a0.1_d0.1/LMM-SEP/env_guarantee_rate|pct}}",
+"value": "72"
+},
+{
+"placeholder": "{{sec/sens_soynam/grid/a0.05_d0.05/LMM-SEP/env_guarantee_rate|pct}}",
+"value": "72"
+},
+{
+"placeholder": "{{sec/sens_soynam/grid/a0.1_d0.05/E-TOL-CV/env_guarantee_rate|pct}}",
+"value": "100"
+},
+{
+"placeholder": "{{data/soynam/n_env}}",
+"value": "18"
+},
+{
+"placeholder": "{{sec/sens_soynam/permec/hl|.1f}}",
+"value": "0.0"
+},
+{
 "placeholder": "{{metrics/release_g2f_forward/rn_ridge/absolute/QGBM/coverage_env_mean|pct}}",
 "value": "58"
 },

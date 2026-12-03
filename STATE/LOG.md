@@ -53,3 +53,4 @@
 - 2026-12-03T13:49Z Ran analysis_distance (incl. SoyNAM) + aggregate_secondary (cv00_soynam 450 cells); drafted Results 3.8 SoyNAM CV00 + distance paragraph (E-TOL-CV 96% of cells; distance not associated). Only TODO left: SoyNAM alpha/delta sensitivity (sens_soynam running).
 - 2026-12-03T14:00Z Stopped by user (usage limit, session 17). sens_soynam at 62/90; all checkpoints and state committed. User instruction: focus on major issues, not minor.
 - 2026-12-03T14:30Z Session 18 on claude/charming-curie-xsxuy0: merged fervent-ramanujan (session 17; all other branches contained). All SoyNAM release runs complete; relaunched sens_soynam (62/90).
+- 2026-12-03T15:34Z sens_soynam complete; all experiments done. Results 3.8 SoyNAM sensitivity written; DOCX/PDF + supplementary built; check_numbers --docx OK.

@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "Session 18: sens_soynam running (62/90). Meanwhile aggregate main runs, tables, figures, DOCX. Then fill last TODO, supplementary, reviews (focus MAJOR issues per user).",
+  "next_action": "All experiments COMPLETE; manuscript has no TODOs; Final_Manuscript.docx/.pdf + Supplementary built; check_numbers (incl. --docx) OK. Next: benchmark gate (b) after experiments-v1 (benchmark_compare.py, fresh subagent scoring), tag experiments-v1, then review rounds R0-R13 with fresh subagents (focus on MAJOR issues per user).",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -40,5 +40,5 @@
   "session_seq": 18,
   "working_branch": "claude/charming-curie-xsxuy0",
   "last_commit": null,
-  "updated_utc": "2026-12-03T14:30Z"
+  "updated_utc": "2026-12-03T15:34Z"
 }
