@@ -29,6 +29,12 @@ def main_table(M, exp, lr="rn_ridge", tg="absolute", methods=ORDER):
         s = M.get(exp, {}).get(lr, {}).get(tg, {}).get(m)
         if not s:
             continue
+        if s.get("frac_env_infinite", 0) >= 1.0:  # unbounded in every environment: coverage is trivial, not shown (R09-2)
+            na = "n/a (∞)"
+            rows.append({"Method": m, "Family": GROUP[m], "Coverage (env mean)": na, "95% CI": "",
+                         "Env. with cov. >= 0.90": na, "95% CI (CP)": "", "Min env. cov.": na,
+                         "Mean width": "∞", "Interval score": "∞", "n env": s["n_env"], "seeds": s["n_seeds"]})
+            continue
         rows.append({"Method": m, "Family": GROUP[m], "Coverage (env mean)": f(s["coverage_env_mean"]),
                      "95% CI": ci(s["coverage_env_mean_ci"]),
                      "Env. with cov. >= 0.90": f(s["env_guarantee_rate"], 2),

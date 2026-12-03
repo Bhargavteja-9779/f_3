@@ -49,6 +49,12 @@ release_g2f_forward,rn_ridge,centred,E-CVplus,0.920,0.74,92.0,114.2
 release_g2f_forward,rn_ridge,centred,E-TOL-CV,0.961,0.84,112.2,123.2
 release_g2f_forward,rn_ridge,centred,EWN-TOL-CV,0.969,0.95,118.7,127.4
 release_g2f_forward_lmmbase,lmm,absolute,LMM-SEP,0.881,0.68,139.8,175.6
+release_g2f_forward_null,null,absolute,LMM-SEP,0.881,0.68,139.8,175.6
+release_g2f_forward_null,null,absolute,R-CVplus,0.891,0.53,141.1,174.0
+release_g2f_forward_null,null,absolute,R-CQR,0.674,0.26,97.2,227.4
+release_g2f_forward_null,null,absolute,E-CVplus,0.916,0.68,151.6,174.6
+release_g2f_forward_null,null,absolute,E-TOL-CV,0.976,0.95,187.7,193.1
+release_g2f_forward_null,null,absolute,EWN-TOL-CV,0.989,1.00,205.1,207.2
 release_soynam_loeo,main_ridge,absolute,LMM-SEP,0.885,0.72,4118.9,5099.1
 release_soynam_loeo,main_ridge,absolute,R-CVplus,0.867,0.56,3462.6,4533.1
 release_soynam_loeo,main_ridge,absolute,R-CQR,0.554,0.06,2180.1,9146.5
