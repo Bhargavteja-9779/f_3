@@ -35,3 +35,4 @@
 - 2026-12-02T15:46Z Resumed (session 9) on claude/charming-curie-xsxuy0 after ff-merge of trusting-galileo (session 8; no other unmerged branches). Data ok; verify_state OK; 9 tests pass. Relaunching SoyNAM queues.
 - 2026-12-02T20:46Z Worker restart killed jobs (session 9); checkpoints committed; relaunched.
 - 2026-12-02T20:52Z Stopped by user (usage limit, session 9). All jobs killed; checkpoints, partial results and state committed.
+- 2026-12-03T08:32Z Session 10 (same container, branch charming-curie): GitHub auth missing (fetch/push 403) -> cannot check other account's progress; relaunched SoyNAM queues locally from e3ba5a4 checkpoints; commits stay local until GitHub is reconnected.
