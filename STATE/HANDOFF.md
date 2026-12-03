@@ -1,4 +1,7 @@
 # HANDOFF (updated 2026-12-02, session 9)
+## STOPPED by user at end of session 10 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
+- Status: release_soynam_loeo 6/15 units DONE + fold checkpoints; reveal 2/5 DONE + 14 fold checkpoints; lmmbase 5/5 DONE; cv00_soynam COMPLETE; sens_soynam 3 folds.
+- Relaunch with the same 3 commands as the session-9 block below (resume is automatic). New account: switch/create env allowing zenodo.org, cran.r-project.org, api.crossref.org.
 ## Session 10 (branch claude/wonderful-fermi-j8cw70): merged charming-curie (session 9). Switched to env "f_3"; data rebuilt; verify_state OK; 9 tests pass. Relaunched per session-9 block: reveal || release_soynam_loeo -> sens_soynam; autocommit.
 ## STOPPED by user at end of session 9 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 4/15 units DONE + 11 fold checkpoints; reveal 2/5 DONE + 7 folds; lmmbase 5/5 DONE (E14 written up: pre-registered failure condition met); cv00_soynam COMPLETE; sens_soynam 3 folds.
