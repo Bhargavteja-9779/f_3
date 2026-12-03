@@ -1,4 +1,5 @@
 # HANDOFF (updated 2026-12-03, session 18)
+## Session 21 (branch claude/wonderful-fermi-j8cw70): merged modest-lamport (session 20; contains all branches). Data present; verify_state OK; 9 tests pass. Working on: REVIEW/issues.csv merge, then R0-R13 remediation plan below.
 ## STOPPED by user at end of session 20 (usage limit; continuing in a new account). Nothing running. All review reports committed.
 - R0-R13 DONE as 5 fresh subagents (grouped roles; decision in DECISIONS.md). Reports: REVIEW/review_R00..R13.md. Issues: REVIEW/raw/issues_A/B/C/E.csv (group D = R04/R06/R08 was stopped before writing its CSV: extract issues from those md files). Reviewer null-baseline script: REVIEW/raw/null_baseline_R11.py. Not yet merged into REVIEW/issues.csv; no fixes made yet.
 - Verdicts: Reject from R00, R05, R07, R11, R12, R13; Major revision (borderline reject) from R01, R02, R03, R09, R10. Same container; data present.
