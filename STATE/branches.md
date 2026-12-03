@@ -1,11 +1,13 @@
-# Branch survey (session 8, 2026-12-02T10:50Z)
-| branch | last commit | session_seq | completed_steps |
-|---|---|---|---|
-| claude/happy-lamport-63rpli | 2026-12-02 10:04 | 7 | 16 |
-| claude/happy-fermi-90jt0m | 2026-12-02 08:15 | 6 | 16 |
-| claude/adoring-noether-rlnkeg | 2026-12-02 05:12 | 5 | 16 |
-| claude/charming-curie-xsxuy0 | 2026-12-02 03:58 | 4 | 16 |
-| claude/adoring-mendel-kz1i1k | 2026-12-01 22:05 | 3 | 16 |
-| claude/modest-wright-slrnku | 2026-11-30 09:09 | 2 | 16 |
-Chosen: happy-lamport (highest session_seq); ff-merged into claude/trusting-galileo-k9rs13. All others are ancestors.
-Note: user launched 4 parallel sessions at 10:48Z; user chose this session (…MZTC) to continue and will stop the others.
+# Branch table (session 12, 2026-12-03T07:28Z)
+| branch | session_seq | updated_utc |
+|---|---|---|
+| nifty-hypatia-5azqn9 | 11 | 2026-12-03T06:25Z | <- chosen (contains all others)
+| wonderful-fermi-j8cw70 | 10 | 2026-12-03T06:15Z |
+| charming-curie-xsxuy0 | 9 | 2026-12-02T20:52Z |
+| trusting-galileo-k9rs13 | 8 | 2026-12-02T15:20Z |
+| happy-lamport-63rpli | 7 | 2026-12-02T08:34Z |
+| happy-fermi-90jt0m | 6 | 2026-12-02T08:15Z |
+| adoring-noether-rlnkeg | 5 | 2026-12-02T05:12Z |
+| adoring-mendel-kz1i1k | 3 | 2026-12-01T22:05Z |
+| fervent-ramanujan / modest-wright | 2 | 2026-11-30T09:09Z |
+All have 16 completed_steps; none unmerged into nifty-hypatia.
