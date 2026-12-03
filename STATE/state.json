@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "STOPPED by user (session 20). R0-R13 reports written (REVIEW/review_R00-R13.md; issues in REVIEW/raw/issues_[ABCE].csv; group D (R04/R06/R08) has no CSV -> extract its issues from the md files). NEXT: merge raw CSVs into REVIEW/issues.csv; then author mode per HANDOFF \"R0-R13 remediation plan\" (fatal: null baseline, integrity disclosure, LOYO, abstract outcome switching); J.5 -> E.6.5 novelty loop (reframe as evaluation).",
+  "next_action": "Author mode on R0-R13 (REVIEW/issues.csv: 144 issues). Remediation plan in HANDOFF, item 1 first: post hoc null (grand-mean) learner baseline on G2F 2017 + SoyNAM.",
   "target_journal": "Frontiers in Plant Science — Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G×E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G×E kernels, ridge, GBM",
@@ -29,9 +29,9 @@
     "SoyNAM soybean RILs (CRAN SoyNAM 1.6.1): 56042 records, 5143 lines, 18 environments 2011-2013; NASA POWER weather"
   ],
   "review_round": 1,
-  "open_fatal": 0,
-  "open_major": 0,
-  "open_moderate": 0,
+  "open_fatal": 9,
+  "open_major": 44,
+  "open_moderate": 46,
   "novelty_iteration": 2,
   "benchmark_score": 41,
   "benchmark_gate_passed": true,
