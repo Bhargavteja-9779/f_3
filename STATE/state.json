@@ -1,6 +1,6 @@
 {
-  "phase": "P9_experiments",
-  "step": "9.2_amendment_and_release",
+  "phase": "J_review_author_mode",
+  "step": "J.3_R0-R13_remediation",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "Author mode on R0-R13 (REVIEW/issues.csv: 144 issues). Remediation plan in HANDOFF, item 1 first: post hoc null (grand-mean) learner baseline on G2F 2017 + SoyNAM.",
+  "next_action": "STOPPED by user (session 21). Relaunch remaining post hoc runs (one SoyNAM job at a time; resume is automatic): REASON=posthoc_amendment4_after_R0-R13 NT=2 nohup setsid scripts/run_queue.sh \"posthoc_soynam_loeo_gblup posthoc_soynam_loeo_reveal_checks posthoc_soynam_forward\" & ; scripts/autocommit.sh &. Then aggregate, aggregate_secondary, analysis_loyo, analysis_width_frontier, grid_edge, make_tables, make_figures, data_summary, render_manuscript, check_numbers, build_docx --pdf, build_supplementary; verify every Results 3.9/Discussion claim against numbers; then one fresh review cycle (fix FATAL/MAJOR only).",
   "target_journal": "Frontiers in Plant Science — Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G×E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G×E kernels, ridge, GBM",
@@ -40,6 +40,6 @@
   "session_seq": 21,
   "working_branch": "claude/wonderful-fermi-j8cw70",
   "last_commit": null,
-  "updated_utc": "2026-12-03T19:29Z",
+  "updated_utc": "2026-12-03T21:38Z",
   "benchmark_gate": "passed v3_novelty1"
 }

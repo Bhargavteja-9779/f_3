@@ -60,3 +60,4 @@
 - 2026-12-03T19:45Z R0-R13 written by 5 fresh subagents (R04/R06/R08 agent stopped before writing its issues CSV). Key findings: null-mean baseline matches/beats primary intervals; integrity disclosure gaps (Table S1 lists 38/63 accesses; Amendment 3 post hoc; G2F primary test unreported); LOYO E-TOL-CV pooled 0.762. Stopped by user (usage limit, session 20); remediation plan in HANDOFF.
 - 2026-12-03T19:29Z Resumed (session 21) on claude/wonderful-fermi-j8cw70 after merge of modest-lamport (session 20). verify_state OK; 9 tests pass. Next: merge review issues, author mode.
 - 2026-12-03T19:29Z REVIEW/issues.csv built by scripts/merge_issues.py (A/B/C/E CSVs + group D from R04/R06/R08 md): 144 issues (9 FATAL, 44 MAJOR, 46 MODERATE, 45 MINOR), all open.
+- 2026-12-03T21:38Z Stopped by user (session 21). Jobs killed; all results, checkpoints and state committed.
