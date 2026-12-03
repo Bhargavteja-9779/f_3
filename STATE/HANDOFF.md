@@ -1,4 +1,5 @@
-# HANDOFF (updated 2026-12-02, session 9)
+# HANDOFF (updated 2026-12-03, session 13)
+## Session 13 (branch claude/charming-curie-xsxuy0): merged fervent-ramanujan (session 12; contains all branches). Same container as session 9 (data present, checksums ok); verify_state OK; 9 tests pass. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit. Status: release_soynam_loeo 9/15 DONE; reveal 3/5 DONE + 14 folds; sens_soynam 3 folds.
 ## STOPPED by user at end of session 12 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: release_soynam_loeo 9/15 units DONE (+ seed_4 of unit 14dd966be9 at 4 folds); reveal 3/5 DONE (+ seed 3 at 14/18 folds); lmmbase 5/5 DONE; cv00_soynam COMPLETE; sens_soynam 3 folds.
 - Relaunch with the same 3 commands as the session-9 block (resume is automatic). New account: environment must allow zenodo.org, cran.r-project.org, api.crossref.org (api.openalex.org useful).

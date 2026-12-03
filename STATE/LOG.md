@@ -42,3 +42,4 @@
 - 2026-12-03T07:28Z Verified Mallick et al. 2026 (arXiv:2608.15500, GHCP) via OpenAlex (authors + abstract); cited in Methods (check-informed) as the closest method for partially observed new groups; references 60, check_numbers OK. Resolves the R2 'must check' item.
 - 2026-12-03T08:25Z Stopped by user (usage limit, session 12). All jobs killed; checkpoints, partial results and state committed.
 - 2026-12-03T08:32Z Session 10 (same container, branch charming-curie): GitHub auth missing (fetch/push 403) -> cannot check other account's progress; relaunched SoyNAM queues locally from e3ba5a4 checkpoints; commits stay local until GitHub is reconnected.
+- 2026-12-03T08:33Z Session 13: GitHub access restored; merged fervent-ramanujan (session 12). Stopped the duplicate local runs started at 08:32Z (no results kept from them). Relaunched SoyNAM queues.
