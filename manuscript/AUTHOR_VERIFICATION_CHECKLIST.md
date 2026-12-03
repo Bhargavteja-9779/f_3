@@ -18,3 +18,5 @@
 - [ ] Confirm the abstract word limit for the chosen article type in the submission system (draft is ~260 words).
 - [ ] Confirm venue/author metadata of non-Crossref references flagged "check" in manuscript/references/manual_refs.json (Vovk et al. 2005 authors; Ke et al. 2017 pages; Romano et al. 2019 and Tibshirani et al. 2019 NeurIPS; Park et al. 2020 ICLR; Duchi et al. 2024 author list).
 - [ ] Replace the generated DOCX styling with the official Frontiers Word template before upload if the editorial office requires it.
+- [ ] Fill in the second author's name, initials (Author contributions) and the corresponding-author e-mail.
+- [ ] Code availability is stated as "available on request". Frontiers encourages public deposition (e.g. GitHub + Zenodo DOI); confirm this choice and be ready to share the repository with reviewers.
