@@ -1,4 +1,10 @@
 # HANDOFF (updated 2026-12-03, session 13)
+## STOPPED by user at end of session 16 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
+- Status: ALL SoyNAM release runs COMPLETE (release_soynam_loeo 15/15, reveal 5/5, lmmbase, cv00_soynam). Only sens_soynam left: 58/90 fold files (resumes automatically).
+- Relaunch: switch to env "f_3" (zenodo/CRAN/crossref); get_data.py; pip install -e .; then
+    NT=1 nohup setsid scripts/run_secondary_queue.sh sens_soynam >/dev/null 2>&1 &
+    nohup setsid scripts/autocommit.sh >/dev/null 2>&1 &
+- Manuscript: SoyNAM text written (Results 3.1/3.2, 3.4, 3.6, Discussion, Abstract, width rule). Only TODO left: Results 3.8 SoyNAM sensitivity (needs sens_soynam). Run aggregate under 'ulimit -v 5000000' if a heavy job is running.
 ## Session 16 (branch claude/nifty-hypatia-5azqn9): merged wonderful-fermi (session 15; contains all branches). release_soynam_loeo COMPLETE (15/15); reveal 4/5; lmmbase + cv00_soynam COMPLETE. Relaunched (2026-12-03T12:02Z): reveal seed 4 || sens_soynam; autocommit. Relaunch if dead: NT=1 scripts/run_queue.sh release_soynam_loeo_reveal & NT=1 scripts/run_secondary_queue.sh sens_soynam & scripts/autocommit.sh &
 ## Session 15 (branch claude/wonderful-fermi-j8cw70): ff-merged modest-lamport (session 14; contains all branches). Env "f_3"; data rebuilt; verify_state OK; 9 tests pass. Relaunched reveal || release_soynam_loeo -> sens_soynam; autocommit.
 ## STOPPED by user at end of session 14 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.

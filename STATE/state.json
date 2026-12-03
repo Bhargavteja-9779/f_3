@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "sens_soynam running (session 16). Done: SoyNAM Results 3.1/3.2, 3.4, 3.6, Discussion, Abstract, width rule (Methods+Limitations). When sens_soynam finishes: aggregate (ulimit -v 5000000 while heavy jobs run), aggregate_secondary, analysis_distance, grid_edge, make_tables, make_figures; fill last TODO (Results 3.8 SoyNAM sensitivity/CV00/distance); build_docx; supplementary; reviews R0-R13 (R2 must check Mallick et al. 2026 arXiv:2608.15500).",
+  "next_action": "STOPPED by user (usage limit, session 16). Only sens_soynam remains (58/90 fold files; resumes from checkpoints): switch session to env 'f_3', get_data.py, pip install -e ., then NT=1 nohup setsid scripts/run_secondary_queue.sh sens_soynam & nohup setsid scripts/autocommit.sh &. When done: aggregate, aggregate_secondary, analysis_distance, grid_edge, make_tables, make_figures; fill last TODO (Results 3.8 SoyNAM sensitivity/CV00/distance); build_docx; supplementary; reviews R0-R13 (R2 must check Mallick et al. 2026 arXiv:2608.15500).",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -40,5 +40,5 @@
   "session_seq": 16,
   "working_branch": "claude/nifty-hypatia-5azqn9",
   "last_commit": null,
-  "updated_utc": "2026-12-03T12:20Z"
+  "updated_utc": "2026-12-03T13:38Z"
 }
