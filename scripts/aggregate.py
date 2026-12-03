@@ -30,7 +30,8 @@ def load_raw():
             continue
         for f in m["folds"]:
             info.append(dict(experiment=c["experiment"], learner=c["learner"], target=c["target"], seed=m["seed"],
-                             fold=f["fold"], **{k: v for k, v in f["point"].items()},
+                             fold=f["fold"], n_cal_env_split=f["info"].get("n_cal_env_split"),
+                             **{k: v for k, v in f["point"].items()},
                              **({f"lmm_{k}": v for k, v in f.get("point_lmm", {}).items()}),
                              **({f"vc_{k}": v for k, v in f["info"].get("lmm_var_components", {}).items()})))
             for meth, v in f["methods"].items():
@@ -152,6 +153,9 @@ def point_summary(info):
     for (exp, lr, tg), g in info.groupby(["experiment", "learner", "target"]):
         m = g.groupby("seed")[cols].mean().mean()
         out.setdefault(exp, {}).setdefault(lr, {})[tg] = {c: (None if pd.isna(m[c]) else float(m[c])) for c in cols}
+        if "n_cal_env_split" in g and g["n_cal_env_split"].notna().any():  # calibration environments in split methods
+            out[exp][lr][tg]["n_cal_env_split_min"] = int(g["n_cal_env_split"].min())
+            out[exp][lr][tg]["n_cal_env_split_max"] = int(g["n_cal_env_split"].max())
     return out
 
 

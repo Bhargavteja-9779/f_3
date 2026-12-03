@@ -28,6 +28,14 @@ def main():
     out["data"]["soynam"] = dict(n_records=int(len(s["y"])), n_lines=int(len(s["hybrids"])),
                                  n_env=int(len(s["envs"])), n_snp=int(s["H"].shape[1]), n_ec=int(s["EC"].shape[1]),
                                  n_families=int(len(set(s["family"].tolist()))))
+    # SD of yield across test plots (absolute and environment-centred), for the pre-registered width rule (Section 8)
+    def ysd(y, e):
+        yc = y - np.bincount(e, y)[e] / np.bincount(e)[e]
+        sa, sc = float(np.std(y, ddof=1)), float(np.std(yc, ddof=1))
+        return dict(absolute=sa, centred=sc, width_rule_absolute=2 * sa, width_rule_centred=2 * sc)
+    gm = np.isin(np.asarray(g["envs"])[g["e_idx"]], test)
+    out["data"]["g2f"]["yield_sd_test"] = ysd(g["y"][gm].astype(float), np.unique(g["e_idx"][gm], return_inverse=True)[1])
+    out["data"]["soynam"]["yield_sd_test"] = ysd(s["y"].astype(float), np.unique(s["e_idx"], return_inverse=True)[1])
     envj = sorted((ROOT / "results/runs").glob("*/*/seed_*/env.json"))
     if envj:
         e = json.load(open(envj[0])); out["env"] = dict(cpu=e["cpu_count"], ram=round(e["ram_gb"]))

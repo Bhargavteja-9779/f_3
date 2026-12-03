@@ -14,7 +14,9 @@
    "test_sites_seen": 18,
    "yield_sd_test": {
     "absolute": 40.08193868619173,
-    "centred": 27.67495205813774
+    "centred": 27.67495205813774,
+    "width_rule_absolute": 80.16387737238345,
+    "width_rule_centred": 55.34990411627548
    }
   },
   "soynam": {
@@ -26,7 +28,9 @@
    "n_families": 39,
    "yield_sd_test": {
     "absolute": 1085.2449853035089,
-    "centred": 682.8285785355392
+    "centred": 682.8285785355392,
+    "width_rule_absolute": 2170.4899706070178,
+    "width_rule_centred": 1365.6571570710785
    }
   }
  },
