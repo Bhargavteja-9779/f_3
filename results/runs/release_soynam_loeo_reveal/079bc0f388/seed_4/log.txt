@@ -14,3 +14,5 @@ fold 12: 259.8s {'learner': 'rn_ridge', 'seed': 4, 'target': 'absolute', 'params
 fold 13: 233.6s {'learner': 'rn_ridge', 'seed': 4, 'target': 'absolute', 'params': {'alpha': 1000000.0}, 's2ENV': 644024.6606981469, 's2e': 424097.3438849842}
 fold 14: 266.0s {'learner': 'rn_ridge', 'seed': 4, 'target': 'absolute', 'params': {'alpha': 1000000.0}, 's2ENV': 908831.6038907198, 's2e': 449860.1840010676}
 fold 15: 272.0s {'learner': 'rn_ridge', 'seed': 4, 'target': 'absolute', 'params': {'alpha': 1000000.0}, 's2ENV': 902756.1274734662, 's2e': 441417.10088571825}
+fold 16: 278.3s {'learner': 'rn_ridge', 'seed': 4, 'target': 'absolute', 'params': {'alpha': 1000000.0}, 's2ENV': 896330.2442396325, 's2e': 455668.97117883555}
+fold 17: 272.6s {'learner': 'rn_ridge', 'seed': 4, 'target': 'absolute', 'params': {'alpha': 1000000.0}, 's2ENV': 878624.3701329612, 's2e': 448272.6007574836}
