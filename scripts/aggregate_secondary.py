@@ -79,6 +79,15 @@ def main():
                     for k in METRICS:
                         grid[ad][m][k].append(s[k])
         res["grid"] = {ad: {m: {k: float(np.mean(v)) for k, v in d.items()} for m, d in ms.items()} for ad, ms in grid.items()}
+        if ds == "soynam":  # LOEO: one env per unit -> aggregate as in the main analysis (seed-averaged env coverage)
+            for ad, ms in res["grid"].items():
+                a = float(ad.split("_")[0][1:])
+                for m in ms:
+                    cov = defaultdict(list)
+                    for r in rows:
+                        cov[r["test_envs"][0]].append(r["grid"][ad][m]["coverage_env_mean"])
+                    c = np.array([np.mean(v) for v in cov.values()])
+                    ms[m]["env_guarantee_rate"] = float(np.mean(c >= 1 - a - 1e-12)); ms[m]["coverage_env_min"] = float(c.min())
         isp = per_env_mean(rows, "EW-TOL-CV-permEC", "interval_score", "permec")
         ist = per_env_mean(rows, "E-TOL-CV", "interval_score", "permec")
         res["permec"] = paired(isp, ist)

@@ -244,8 +244,8 @@
 "value": "0.26"
 },
 {
-"placeholder": "{{stats/release_g2f_forward/rn_ridge/absolute/coverage_vs_env_level/E-CVplus~R-CVplus/p_holm|.4f}}",
-"value": "0.0000"
+"placeholder": "{{stats/release_g2f_forward/rn_ridge/absolute/coverage_vs_env_level/E-CVplus~R-CVplus/p_holm|peq}}",
+"value": "< 0.001"
 },
 {
 "placeholder": "{{stats/release_g2f_forward/rn_ridge/absolute/coverage_vs_env_level/E-CVplus~R-SCP/hodges_lehmann|.2f}}",
@@ -372,8 +372,8 @@
 "value": "40.2"
 },
 {
-"placeholder": "{{stats/release_g2f_forward/rn_ridge/absolute/vs_lmm_interval_score/E-TOL-CV~LMM-SEP/p_holm|.3f}}",
-"value": "0.022"
+"placeholder": "{{stats/release_g2f_forward/rn_ridge/absolute/vs_lmm_interval_score/E-TOL-CV~LMM-SEP/p_holm|peq}}",
+"value": "= 0.022"
 },
 {
 "placeholder": "{{metrics/release_soynam_loeo/rn_ridge/absolute/R-SCP/n_env}}",
@@ -1465,11 +1465,11 @@
 },
 {
 "placeholder": "{{sec/sens_soynam/grid/a0.1_d0.1/E-TOL-CV/env_guarantee_rate|pct}}",
-"value": "97"
+"value": "94"
 },
 {
 "placeholder": "{{sec/sens_soynam/grid/a0.1_d0.2/E-TOL-CV/env_guarantee_rate|pct}}",
-"value": "79"
+"value": "78"
 },
 {
 "placeholder": "{{sec/sens_soynam/grid/a0.1_d0.1/LMM-SEP/env_guarantee_rate|pct}}",

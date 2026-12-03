@@ -55,3 +55,4 @@
 - 2026-12-03T14:30Z Session 18 on claude/charming-curie-xsxuy0: merged fervent-ramanujan (session 17; all other branches contained). All SoyNAM release runs complete; relaunched sens_soynam (62/90).
 - 2026-12-03T15:34Z sens_soynam complete; all experiments done. Results 3.8 SoyNAM sensitivity written; DOCX/PDF + supplementary built; check_numbers --docx OK.
 2026-12-03T15:48:47Z S19 E15 shift_dev done (25 splits); manuscript updated (8243 words); check_numbers OK
+2026-12-03T15:50:28Z S19 rescoring v3_novelty1: GATE PASSED; fixed p=0.0000 render and sens_soynam aggregation

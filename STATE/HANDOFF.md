@@ -1,6 +1,11 @@
 # HANDOFF (updated 2026-12-03, session 18)
+## Session 19 (branch claude/charming-curie-xsxuy0): E.6.5 novelty iteration 1 DONE -> BENCHMARK GATE PASSED (v3_novelty1, novelty 3 = P75).
+- Amendment 3 / E15 shift_dev (dev only): CHK-E-TOL-CV rate 0.909 at every common shift m (invariance proposition, Methods 2.4); E-TOL-CV 0.92->0.41, LMM-SEP 0.65->0.27 at m=2. Results 3.6 + Discussion 4.3 paragraphs; shift namespace in render.
+- Fixed: p-values rendered as "0.0000" (now peq); sens_soynam rate/min now aggregated like the main analysis (seed-averaged env coverage; 94% not 97%).
+- Rescoring subagent's MAJOR weaknesses (input for review R0+): thin novelty/trivial proposition; E-TOL intervals uninformatively wide; single test year (CP CIs wide); SoyNAM ridge penalty at grid edge (no GBLUP/BGLR baseline); repository URL placeholder; many acronyms.
+- NEXT: review rounds R0-R13 (fresh subagents; fix fatal/major only per user instruction).
+
 ## Session 18 (branch claude/charming-curie-xsxuy0): merged fervent-ramanujan (session 17). sens_soynam finished (90/90). ALL EXPERIMENTS COMPLETE. Last TODO filled (Results 3.8 SoyNAM alpha/delta). Built Final_Manuscript.docx/.pdf (7758 main-text words) and Supplementary_Material.docx/.pdf (pending: none); check_numbers --docx OK.
-- Known issue: aggregate_secondary sens_soynam coverage_env_min equals the mean (LOEO folds have one env each; min taken per fold) -> not cited in text; fix if a reviewer uses Table S4 minima.
 - Next: benchmark gate (b), tag experiments-v1, reviews R0-R13 (fresh subagents; focus on MAJOR issues per user).
 ## STOPPED by user at end of session 17 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: all SoyNAM release runs COMPLETE; sens_soynam 62/90 fold files (resumes automatically). Relaunch: get_data.py; pip install -e .; NT=1 nohup setsid scripts/run_secondary_queue.sh sens_soynam >/dev/null 2>&1 & ; nohup setsid scripts/autocommit.sh >/dev/null 2>&1 &

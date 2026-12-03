@@ -20,7 +20,7 @@
   "9.1",
   "9.3"
  ],
- "next_action": "benchmark rescoring v3_novelty1 (fresh subagent, no author notes) + benchmark_compare.py; then reviews R0-R13 (MAJOR issues only)",
+ "next_action": "review rounds R0-R13 per MASTER_PROMPT (fresh subagents; fix fatal/major only); benchmark gate passed at v3_novelty1",
  "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
  "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
  "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -40,5 +40,6 @@
  "session_seq": 19,
  "working_branch": "claude/charming-curie-xsxuy0",
  "last_commit": null,
- "updated_utc": "2026-12-03T15:34Z"
+ "updated_utc": "2026-12-03T15:34Z",
+ "benchmark_gate": "passed v3_novelty1"
 }
