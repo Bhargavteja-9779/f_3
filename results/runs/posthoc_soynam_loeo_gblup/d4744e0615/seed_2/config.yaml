@@ -1,0 +1,11 @@
+alpha: 0.1
+config_hash: d4744e0615
+dataset: soynam
+delta: 0.1
+design: loeo
+experiment: posthoc_soynam_loeo_gblup
+learner: gblup
+quick: false
+seed: 2
+target: absolute
+version: 0.1.0

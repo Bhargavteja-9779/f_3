@@ -5,7 +5,8 @@ Frontiers layout: title block, word/figure/table counts, Abstract, main text, en
 tables (editable). Figures are submitted as separate files (figures/*.tiff) per the author guidelines, so only their legends
 appear here. `[[table: path.csv]]` lines are replaced by editable tables built from the CSV written by make_tables.py.
 Post-processing: single spacing, Times New Roman 12 pt, continuous line numbers, page numbers in the footer.
-With --pdf also converts the DOCX to PDF via LibreOffice. Leftover TODO comments make the build fail unless --draft."""
+With --pdf also converts the DOCX to PDF via LibreOffice. Leftover TODO comments make the build fail unless --draft.
+--final (submission build) also refuses while AUTHOR_VERIFICATION_CHECKLIST.md has unticked items."""
 import re, subprocess, sys, tempfile
 from pathlib import Path
 import pandas as pd
@@ -124,6 +125,12 @@ def style(doc):
 
 def main():
     draft = "--draft" in sys.argv
+    if "--final" in sys.argv:  # submission build: the AI statement asserts author verification, so it must be true
+        cl = (ROOT / "manuscript/AUTHOR_VERIFICATION_CHECKLIST.md").read_text()
+        open_items = len(re.findall(r"^\s*- \[ \]", cl, flags=re.M))
+        if open_items or draft:
+            sys.exit(f"--final refused: {open_items} unticked items in AUTHOR_VERIFICATION_CHECKLIST.md "
+                     "(the Generative AI statement asserts that the authors verified the content)")
     md, n_words = assemble(SRC.read_text(), draft)
     with tempfile.TemporaryDirectory() as tmp:
         src = Path(tmp) / "ms.md"

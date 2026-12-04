@@ -1,6 +1,6 @@
 {
-  "phase": "P9_experiments",
-  "step": "9.2_amendment_and_release",
+  "phase": "N2_novelty_iteration_2",
+  "step": "N3_amendment6_battery_done",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "Session 18 (GitHub push blocked: account link needs reconnecting; commits are LOCAL until pushed). sens_soynam running (62->90). Reviews R00-R03 running as independent subagents (REVIEW/REVIEWER_BRIEF.md); then merge issues_R*.csv into REVIEW/issues.csv, fix FATAL/MAJOR first (USER INSTRUCTION: focus on major issues), then R04-R13. Last TODO: SoyNAM alpha/delta sentence in Results 3.8.",
+  "next_action": "Experiments for the reframed paper are done (Amendments 5-6 + simulation X7; results/novelty2, results/novelty3, results/simulation; figures/fig_n3_*). Next: rewrite the manuscript around check-informed genomic tolerance intervals (title, abstract, intro, methods 2.x for Amendments 5-6 + simulation, results by question, discussion incl. negative results), render namespaces for novelty2/novelty3/simulation, build DOCX. SoyNAM post hoc queue (session 21) still running in background.",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -28,17 +28,18 @@
     "G2F maize hybrids 2014-2017, Improved G2F (Zenodo 10.5281/zenodo.6366736, CC-BY-4.0): 7731 plots, 707 hybrids, 84 environments, 56 EC",
     "SoyNAM soybean RILs (CRAN SoyNAM 1.6.1): 56042 records, 5143 lines, 18 environments 2011-2013; NASA POWER weather"
   ],
-  "review_round": 0,
-  "open_fatal": 0,
-  "open_major": 0,
-  "open_moderate": 0,
-  "novelty_iteration": 1,
+  "review_round": 1,
+  "open_fatal": 9,
+  "open_major": 44,
+  "open_moderate": 46,
+  "novelty_iteration": 2,
   "benchmark_score": 41,
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
-  "session_seq": 18,
+  "session_seq": 23,
   "working_branch": "claude/fervent-ramanujan-vc7wtc",
   "last_commit": null,
-  "updated_utc": "2026-12-04T08:17Z"
+  "updated_utc": "2026-12-04T08:38Z",
+  "benchmark_gate": "passed v3_novelty1"
 }

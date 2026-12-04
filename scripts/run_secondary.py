@@ -120,6 +120,20 @@ def cv00_soynam(seeds=range(5), n_groups=5):
                          "results": {k: v["summary"] for k, v in evaluate(p, intervals(p, 0.1, 0.1), 0.1).items()}})
 
 
+def shift_dev(seeds=range(5), ms=(0.0, 0.5, 1.0, 2.0)):
+    """E15 (Amendment 3): common additive shift of test-environment yields, development folds only."""
+    from gxecp.pipeline_reveal import run_split_reveal
+    d, sp, envs, eg, gpc = load("g2f")
+    for s in seeds:
+        for fi, (train, test) in enumerate(splits_for("dev_folds", sp, envs, s)):
+            f = OUT / "shift_dev" / f"seed{s}_fold{fi}.json"
+            if done(f):
+                continue
+            r = run_split_reveal(d, gpc, np.array(train), np.array(test), "rn_ridge", s, ks=(5,), env_group=eg, shifts=list(ms))
+            dump(f, {"seed": s, "fold": fi, "s2ENV": r["info"]["s2ENV"],
+                     "results": {m: {n: v["summary"] for n, v in r["by_shift"][m]["5"].items()} for m in r["by_shift"]}})
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("analysis")
     ap.add_argument("--release", action="store_true"); ap.add_argument("--reason", default="")
@@ -132,7 +146,7 @@ def main():
         log_access(f"secondary_{a.analysis}", a.reason)
     {"calsize": lambda: calsize(seeds), "permec_dev": lambda: permec_dev(seeds),
      "sens_g2f": lambda: sens("g2f", "forward", seeds), "sens_soynam": lambda: sens("soynam", "loeo", seeds),
-     "cv00_soynam": lambda: cv00_soynam(seeds)}[a.analysis]()
+     "cv00_soynam": lambda: cv00_soynam(seeds), "shift_dev": lambda: shift_dev(seeds)}[a.analysis]()
 
 
 if __name__ == "__main__":

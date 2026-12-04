@@ -79,6 +79,15 @@ def main():
                     for k in METRICS:
                         grid[ad][m][k].append(s[k])
         res["grid"] = {ad: {m: {k: float(np.mean(v)) for k, v in d.items()} for m, d in ms.items()} for ad, ms in grid.items()}
+        if ds == "soynam":  # LOEO: one env per unit -> aggregate as in the main analysis (seed-averaged env coverage)
+            for ad, ms in res["grid"].items():
+                a = float(ad.split("_")[0][1:])
+                for m in ms:
+                    cov = defaultdict(list)
+                    for r in rows:
+                        cov[r["test_envs"][0]].append(r["grid"][ad][m]["coverage_env_mean"])
+                    c = np.array([np.mean(v) for v in cov.values()])
+                    ms[m]["env_guarantee_rate"] = float(np.mean(c >= 1 - a - 1e-12)); ms[m]["coverage_env_min"] = float(c.min())
         isp = per_env_mean(rows, "EW-TOL-CV-permEC", "interval_score", "permec")
         ist = per_env_mean(rows, "E-TOL-CV", "interval_score", "permec")
         res["permec"] = paired(isp, ist)
@@ -104,6 +113,14 @@ def main():
             m: {k: float(np.mean([r["results"][m][k] for r in cv])) for k in METRICS}
             for m in cv[0]["results"]}
         out["cv00_soynam_units"] = len(cv)
+    sh = load("shift_dev")
+    if sh:  # E15 (Amendment 3): split files hold per-split summaries only; estimand = mean over fold-seed splits
+        keys = ["coverage_env_mean", "env_guarantee_rate", "width_env_mean", "interval_score_env_mean", "coverage_env_min"]
+        summ = {"n_splits": len(sh)}
+        for m_ in sh[0]["results"]:
+            summ[m_] = {meth: {k: float(np.mean([r["results"][m_][meth][k] for r in sh])) for k in keys}
+                        for meth in sh[0]["results"][m_]}
+        json.dump(summ, open(ROOT / "results/secondary/shift_dev_summary.json", "w"), indent=1)
     json.dump(out, open(ROOT / "results" / "secondary_summary.json", "w"), indent=1)
     print("wrote results/secondary_summary.json:", list(out))
 

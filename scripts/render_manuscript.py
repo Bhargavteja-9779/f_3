@@ -16,7 +16,7 @@ def sources():
     ns = {"data": ds["data"], "env": ds["env"], "access": ds["access"],
           "metrics": json.load(open(ROOT / "results/metrics.json")),
           "stats": json.load(open(ROOT / "results/statistics.json"))}
-    for name, f in [("sec", "results/secondary_summary.json"), ("point", "results/point_summary.json"), ("diag", "results/diagnostics/enviromic_diag.json"), ("dist", "results/distance_analysis.json"), ("supp", "manuscript/supp_numbering.json"), ("grid", "results/grid_edge.json")]:
+    for name, f in [("sec", "results/secondary_summary.json"), ("point", "results/point_summary.json"), ("diag", "results/diagnostics/enviromic_diag.json"), ("dist", "results/distance_analysis.json"), ("supp", "manuscript/supp_numbering.json"), ("grid", "results/grid_edge.json"), ("shift", "results/secondary/shift_dev_summary.json"), ("loyo", "results/loyo_summary.json"), ("wf", "results/width_frontier.json")]:
         if (ROOT / f).exists():
             ns[name] = json.load(open(ROOT / f))
     return ns

@@ -159,6 +159,39 @@ Failure: on E14, LMM-E-TOL-CV env_guarantee_rate Clopper-Pearson upper limit < 0
 with env_guarantee_rate CI overlapping that of LMM-E-TOL-CV and a better interval score (then the model-based SEP is
 adequate and the conformal layer adds nothing when the LMM is the predictor).
 
+## Amendment 3 (2026-12-03, E.6.5 novelty iteration 2; registered before the analysis below is run)
+Trigger: benchmark gate (b) failed on novelty (independent score 2 < reference P75 = 3; benchmark_report_v2_experiments.md).
+Diagnosis: environment-level split/CV+/tolerance constructions apply known grouped-conformal results; the open weakness
+is that their per-environment guarantee breaks under a year shift (G2F 2017), while check-informed intervals did not.
+Added contribution: (i) Proposition (Methods): if every plot of the new environment carries an unknown common additive
+shift c (e.g. a year effect not seen in training), the offset-corrected scores of CHK-E-TOL-CV are invariant to c, so its
+per-environment guarantee holds under any such shift, whereas E-TOL-CV (k = 0) and LMM-SEP are not invariant and the
+BLUP-shrunken CHK-LMM retains a bias (1 - shrinkage) * c. (ii) E15 `shift_dev` (development data only, no locked-test or
+SoyNAM access): G2F development CV (5 folds x seeds 0-4, rn_ridge, absolute, k = 5), test-environment yields shifted by
+c = m * sqrt(s2ENV_train), m in {0, 0.5, 1, 2} (same c for all test environments of a fold). Metrics: env_guarantee_rate,
+coverage_env_mean, width, interval score for CHK-E-TOL-CV, CHK-LMM, E-TOL-CV (k=0), LMM-SEP (k=0). Descriptive (no test).
+Expected (from the proposition): CHK-E-TOL-CV identical across m; others degrade with m. Failure: CHK-E-TOL-CV rate
+changes with m (would indicate an implementation error or a non-additive effect).
+
+## Amendment 4 (2026-12-03, POST HOC: registered after all release results and reviews R0-R13 were seen)
+All analyses below answer reviewer requests and are reported as post hoc; none is used to choose or tune a method.
+- E16 GBLUP (R01-2, R07-5, R10-2): learner `gblup`, two-stage genomic BLUP. Within-environment centred yields are
+  averaged per genotype; a ridge model on marker principal components of all genotypes (G2F: full rank; SoyNAM: 1,000
+  components) is fitted with the variance ratio estimated by REML (spectral form, no tuning grid). Prediction for an
+  untested environment = mean of training environment means + genomic BLUP. Same interval methods as the main study.
+  Runs: posthoc_g2f_forward_gblup (seeds 0-9), posthoc_soynam_loeo_gblup (seeds 0-4); targets absolute and centred.
+- E17 heteroscedastic model-based interval LMM-SEP-het (R01-4, R04-4, R10-1): same REML fit, centre and PEV as LMM-SEP;
+  the residual variance of the new environment is drawn from the within-environment residual variances of the training
+  environments (normal mixture; half-width by bisection). Computed in every run_split call from now on.
+- E18 SoyNAM forward split (R05-2): the forward split defined before any analysis in data/splits/soynam_splits.json
+  (train 2011-2012, test 2013) was never reported; run posthoc_soynam_forward (rn_ridge, gblup, null; seeds 0-4).
+- E19 width-matched frontier (R07-2, R06-1): from saved predictions, no refitting. LMM-SEP half-widths rescaled to
+  nominal levels 0.80-0.99 and E-TOL-CV thresholds rescaled by factors 0.7-1.3; per-environment rate against mean width.
+- E20 check-based reveal (R04-3, R11-4): the k revealed entries are those whose genotypes were tested in the most
+  training environments (widely grown standards; ties at random), same rule in calibration and test environments.
+  Runs: posthoc_g2f_forward_reveal_checks (seeds 0-9), posthoc_soynam_loeo_reveal_checks (seeds 0-1, compute budget).
+- Development smoke tests only (G2F development fold 0, seed 0) were run before this amendment.
+
 ## Deviations
 - 2026-11-30: learner-independent baselines (LMM-SEP, QGBM, R-CQR, E-CQR) are cached within a process across base
   learners (identical numerical results; compute only).
@@ -174,3 +207,35 @@ adequate and the conformal layer adds nothing when the LMM is the predictor).
   With several jobs sharing 4 cores, 4 threads per fit caused severe oversubscription (432 s vs 3.2 s per quantile fit).
   Predictions are identical across 1, 2 and 4 threads (max abs difference 0.0 on a test problem). Compute only; running
   SoyNAM jobs were restarted from their fold checkpoints.
+- 2026-12-03 (Amendment 3 status, disclosed after review R12): Amendment 3 was registered on 2026-12-03, AFTER all
+  locked-test (G2F 2017) and SoyNAM results had been seen, and was triggered by a failed novelty check. Its analysis
+  (E15) uses development data only, but the amendment is POST HOC with respect to the release results and must be
+  reported as such; it is not part of the pre-registered confirmatory analysis.
+- 2026-12-03 (D4, POST HOC, after reviews R0-R13): predictor-free reference. Reviewers R00/R07/R11 showed that the
+  training grand mean has lower RMSE than the primary ridge predictor on G2F 2017. Added learner `null` (training
+  grand mean, no genotype or EC information) run through the identical interval pipeline as experiments
+  release_g2f_forward_null (seeds 0-9) and release_soynam_loeo_null (seeds 0-4). This accesses the locked test and
+  SoyNAM again (logged); it is a disclosed post hoc comparator, reported as such, and used for no method decision.
+- 2026-12-03: the test_access_log row at 2026-12-03T19:32:40 (release_g2f_forward_null, reason
+  "prereg-v1_release_run_frozen_code") is mislabelled: it is the post hoc D4 run, stopped before any fold was computed and
+  relaunched with reason "posthoc_D4_null_reference_after_R0-R13". The log is append-only, so the row is kept.
+- 2026-12-03 (D5, POST HOC, after review R05): leave-one-year-out (posthoc_g2f_loyo): each G2F year 2014-2017 in turn
+  is the set of untested environments and the other three years are training data (so 2017 data are used for
+  training when 2014-2016 are held out). Learners rn_ridge and null, absolute yield, seeds 0-4. Disclosed post hoc
+  robustness check of the single-test-year design; used for no method decision.
+
+## Amendment 5 (2026-12-04, session 22) — check-informed genomic tolerance intervals (POST HOC relative to prereg-v1)
+Status: post hoc. Registered after the locked G2F 2017 and SoyNAM results of prereg-v1 and Amendments 1-4 were known.
+Motivation: reviews R0-R13 showed that without in-trial information a grand-mean predictor with environment-level
+calibration matches the genomic predictors. Question: does genomic prediction add value once a few entries of the new
+trial anchor its environment offset?
+Variants compared on G2F DEVELOPMENT environments only (scripts/novelty2_dev.py; environment folds seeds 0-4 and
+leave-one-development-year-out): centres ridge / null / GBLUP / genomic reaction norm, each + check offset; scales none /
+revealed-residual scale. Selection rule (STATE/DECISIONS.md, 2026-12-04, fixed before any run): rate >= 0.90 (folds)
+and >= 0.85 (year-out) at k = 5, then lowest mean interval score. Selected: GBLUP + check offset, no scaling
+(CHK-GBLUP-E-TOL-CV). All variants' development results are reported (results/novelty2/dev_a.json, dev_b.json).
+Locked evaluation, run once each and logged: G2F forward 2014-2016 -> 2017, seeds 0-9; SoyNAM LOEO, seeds 0-4;
+alpha = delta = 0.10, k in {1, 3, 5, 10}, primary k = 5, random reveal. Comparators: ridge + check offset, null +
+check offset (same code), and the Amendment 1 CHK-LMM / no-reveal references. Paired Wilcoxon tests of per-environment
+interval score, Hodges-Lehmann effect sizes (scripts/novelty2_summary.py). The revealed-scale variant is a
+sensitivity analysis only.

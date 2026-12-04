@@ -2,6 +2,7 @@
 
 - [ ] Read the full manuscript and agree with every claim; you are accountable for it (AI cannot be an author).
 - [ ] Verify the Generative AI statement is accurate (tool, model/version, uses) and matches the Acknowledgements.
+- [ ] The Generative AI statement says the authors checked the code, the analyses, the cited sources and the full text. Do these checks personally before submitting; `python scripts/build_docx.py --final` refuses to build while any item here is unticked.
 - [ ] Spot-check at least 20 references against the sources in manuscript/references/verification.csv (DOI, authors, year, claim cited).
 - [ ] Re-run `scripts/setup_env.sh`, `python scripts/get_data.py`, `python run_all.py --mode quick`, then
       `python scripts/aggregate.py && python scripts/make_tables.py && python scripts/make_figures.py && python scripts/render_manuscript.py && python scripts/check_numbers.py`.
@@ -17,3 +18,5 @@
 - [ ] Confirm the abstract word limit for the chosen article type in the submission system (draft is ~260 words).
 - [ ] Confirm venue/author metadata of non-Crossref references flagged "check" in manuscript/references/manual_refs.json (Vovk et al. 2005 authors; Ke et al. 2017 pages; Romano et al. 2019 and Tibshirani et al. 2019 NeurIPS; Park et al. 2020 ICLR; Duchi et al. 2024 author list).
 - [ ] Replace the generated DOCX styling with the official Frontiers Word template before upload if the editorial office requires it.
+- [ ] Fill in the second author's name, initials (Author contributions) and the corresponding-author e-mail.
+- [ ] Code availability is stated as "available on request". Frontiers encourages public deposition (e.g. GitHub + Zenodo DOI); confirm this choice and be ready to share the repository with reviewers.

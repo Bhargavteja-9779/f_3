@@ -40,11 +40,20 @@ def save(fig, name):
     plt.close(fig)
 
 
+def all_inf(S, m):
+    """True if the method returned an unbounded interval in every environment (coverage trivially 1; R09-2)."""
+    return S.get(m, {}).get("frac_env_infinite", 0) >= 1.0
+
+
 def coverage_panel(ax, M, exp, lr, tg, alpha=0.1):
     S = M[exp][lr][tg]; ms = [m for m in MAIN if m in S]
     y = np.arange(len(ms))[::-1]
     for yi, m in zip(y, ms):
         s = S[m]; c = COL[FAM[m]]
+        if all_inf(S, m):
+            ax.text(0.5, yi, "unbounded (∞) in every environment", fontsize=6, va="center", color="#666666",
+                    transform=ax.get_yaxis_transform())
+            continue
         lo, hi = s["coverage_env_mean_ci"]
         ax.plot([lo, hi], [yi, yi], color=c, lw=2, solid_capstyle="round")
         ax.plot(s["coverage_env_mean"], yi, MRK[FAM[m]], color=c, ms=5, mec="white", mew=0.8)
@@ -75,7 +84,7 @@ def fig_env_coverage(pe, exps, lr="rn_ridge", tg="absolute", name="fig3_env_cove
     rng = np.random.default_rng(0)
     for ax, e in zip(axes[:, 0], exps):
         d = pe[(pe.experiment == e) & (pe.learner == lr) & (pe.target == tg)]
-        ms = [m for m in MAIN if m in set(d.method)]
+        ms = [m for m in MAIN if m in set(d.method) and not all_inf(M_ALL.get(e, {}).get(lr, {}).get(tg, {}), m)]
         for i, m in enumerate(ms):
             v = d[d.method == m].coverage.values; c = COL[FAM[m]]
             ax.scatter(i + rng.uniform(-0.18, 0.18, len(v)), v, s=9, color=c, alpha=0.75, lw=0, marker=MRK[FAM[m]])
@@ -188,6 +197,9 @@ def fig_lmmbase(M, pe, exps, name="fig6_lmm_centred"):
             v = d[d.method == m]["coverage"].to_numpy()
             if not len(v):
                 continue
+            if all_inf(M[e]["lmm"]["absolute"], m):
+                ax.text(i, 0.5, "∞ in every\nenvironment", ha="center", fontsize=6, color="#666666")
+                continue
             ax.plot(i + rng.uniform(-0.18, 0.18, len(v)), v, MRK[fam], color=COL[fam], ms=3, alpha=0.6, mew=0)
             rate = M[e]["lmm"]["absolute"][m]["env_guarantee_rate"]  # same definition as tables/text
             ax.plot([i - 0.3, i + 0.3], [v.mean()] * 2, color="#191919", lw=1.2)
@@ -200,8 +212,12 @@ def fig_lmmbase(M, pe, exps, name="fig6_lmm_centred"):
     fig.tight_layout(); save(fig, name)
 
 
+M_ALL = {}
+
+
 def main():
-    M = json.load(open(RES / "metrics.json")); pe = pd.read_csv(RES / "per_env_seed_avg.csv")
+    global M_ALL
+    M = json.load(open(RES / "metrics.json")); M_ALL = M; pe = pd.read_csv(RES / "per_env_seed_avg.csv")
     rel = [e for e in ["release_g2f_forward", "release_soynam_loeo"] if e in M]
     fig_coverage(M, rel); fig_env_coverage(pe, rel); fig_tradeoff(M, rel)
     fig_coverage(M, ["dev_g2f"], name="figS1_dev_coverage"); fig_env_coverage(pe, ["dev_g2f"], name="figS2_dev_env_coverage")

@@ -3096,6 +3096,3018 @@
    }
   }
  },
+ "posthoc_g2f_forward_gblup": {
+  "gblup": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.6597418780649363,
+     "coverage_env_mean_ci": [
+      0.533438019433334,
+      0.7722605680837267
+     ],
+     "coverage_env_min": 0.11111111111111112,
+     "coverage_env_q10": 0.1859931113662457,
+     "env_guarantee_rate": 0.15789473684210525,
+     "env_guarantee_rate_ci": [
+      0.03382624900176467,
+      0.3957845512666743
+     ],
+     "width_env_mean": 120.21272745525395,
+     "width_env_mean_ci": [
+      104.52340178086176,
+      141.0295996562933
+     ],
+     "interval_score_env_mean": 326.14195652068463,
+     "interval_score_env_mean_ci": [
+      222.5613049886842,
+      450.81518247225523
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CQR": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9594105576044263,
+     "coverage_env_mean_ci": [
+      0.930277274795054,
+      0.98110513642367
+     ],
+     "coverage_env_min": 0.7492063492063492,
+     "coverage_env_q10": 0.9161504640937957,
+     "env_guarantee_rate": 0.9473684210526315,
+     "env_guarantee_rate_ci": [
+      0.7397193458047858,
+      0.9986683711958205
+     ],
+     "width_env_mean": 177.74106445262387,
+     "width_env_mean_ci": [
+      173.61931609662946,
+      182.52950863772793
+     ],
+     "interval_score_env_mean": 187.3717060359791,
+     "interval_score_env_mean_ci": [
+      179.52935955591488,
+      197.84591185688834
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.914191395537031,
+     "coverage_env_mean_ci": [
+      0.8596688910578922,
+      0.9581639504407636
+     ],
+     "coverage_env_min": 0.5555555555555556,
+     "coverage_env_q10": 0.7984171958964338,
+     "env_guarantee_rate": 0.631578947368421,
+     "env_guarantee_rate_ci": [
+      0.38357792331440527,
+      0.8371141278449004
+     ],
+     "width_env_mean": 147.04015500766027,
+     "width_env_mean_ci": [
+      147.01744111882277,
+      147.06305970819068
+     ],
+     "interval_score_env_mean": 171.61744165366844,
+     "interval_score_env_mean_ci": [
+      157.4367014156649,
+      190.9185920472394
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9476806969819885,
+     "coverage_env_mean_ci": [
+      0.9099063860366289,
+      0.9760470950543461
+     ],
+     "coverage_env_min": 0.6904761904761905,
+     "coverage_env_q10": 0.8779970688812896,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 172.91829986679664,
+     "width_env_mean_ci": [
+      172.91829986679664,
+      172.91829986679664
+     ],
+     "interval_score_env_mean": 186.70142826980742,
+     "interval_score_env_mean_ci": [
+      178.3541182011481,
+      198.17666022682383
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9646644176478327,
+     "coverage_env_mean_ci": [
+      0.9363084399125713,
+      0.9857328737766196
+     ],
+     "coverage_env_min": 0.7698412698412699,
+     "coverage_env_q10": 0.9180068392769907,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 178.48862136332042,
+     "width_env_mean_ci": [
+      178.48862136332042,
+      178.48862136332042
+     ],
+     "interval_score_env_mean": 186.81629491805555,
+     "interval_score_env_mean_ci": [
+      181.31314652355482,
+      194.5796446048059
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9695220432780198,
+     "coverage_env_mean_ci": [
+      0.9458605820375723,
+      0.9881641867315599
+     ],
+     "coverage_env_min": 0.8111111111111111,
+     "coverage_env_q10": 0.9261260381045432,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 178.16187697406934,
+     "width_env_mean_ci": [
+      178.16187697406934,
+      178.16187697406934
+     ],
+     "interval_score_env_mean": 185.31996420136264,
+     "interval_score_env_mean_ci": [
+      180.49143640812608,
+      191.97465673847768
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9490078928945838,
+     "coverage_env_mean_ci": [
+      0.9155169486395547,
+      0.9767033319607652
+     ],
+     "coverage_env_min": 0.7571428571428571,
+     "coverage_env_q10": 0.8636150464093795,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 177.1520307553429,
+     "width_env_mean_ci": [
+      174.3787714668203,
+      180.05353482877172
+     ],
+     "interval_score_env_mean": 190.67930455496105,
+     "interval_score_env_mean_ci": [
+      182.05218330355854,
+      200.8771464894485
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9727176496697207,
+     "coverage_env_mean_ci": [
+      0.9529322269905895,
+      0.9892473186883916
+     ],
+     "coverage_env_min": 0.8634920634920634,
+     "coverage_env_q10": 0.9159257449926722,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 189.6997249405405,
+     "width_env_mean_ci": [
+      186.5387357296138,
+      193.0268250393085
+     ],
+     "interval_score_env_mean": 196.06402446707986,
+     "interval_score_env_mean_ci": [
+      190.87076093537468,
+      201.89919680340512
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9812009670002437,
+     "coverage_env_mean_ci": [
+      0.9658487163497171,
+      0.993544595594503
+     ],
+     "coverage_env_min": 0.8841269841269842,
+     "coverage_env_q10": 0.9483634587200781,
+     "env_guarantee_rate": 0.9473684210526315,
+     "env_guarantee_rate_ci": [
+      0.7397193458047858,
+      0.9986683711958205
+     ],
+     "width_env_mean": 191.8557656603879,
+     "width_env_mean_ci": [
+      188.220852859736,
+      195.79650456020167
+     ],
+     "interval_score_env_mean": 195.2569956462632,
+     "interval_score_env_mean_ci": [
+      190.97406515333,
+      200.0069674182715
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9506005835134609,
+     "coverage_env_mean_ci": [
+      0.9141617301388306,
+      0.9776171139821663
+     ],
+     "coverage_env_min": 0.7015873015873015,
+     "coverage_env_q10": 0.8825989252564729,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 174.49801773664348,
+     "width_env_mean_ci": [
+      174.28967118113061,
+      174.71298392433457
+     ],
+     "interval_score_env_mean": 187.46414730495698,
+     "interval_score_env_mean_ci": [
+      179.59418240105308,
+      198.30210963036782
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9783324001313524,
+     "coverage_env_mean_ci": [
+      0.9606559852938258,
+      0.9915821676112587
+     ],
+     "coverage_env_min": 0.8571428571428571,
+     "coverage_env_q10": 0.9483048363458719,
+     "env_guarantee_rate": 0.9473684210526315,
+     "env_guarantee_rate_ci": [
+      0.7397193458047858,
+      0.9986683711958205
+     ],
+     "width_env_mean": 201.34217364082403,
+     "width_env_mean_ci": [
+      201.11134239770712,
+      201.62662689542975
+     ],
+     "interval_score_env_mean": 206.40157329066614,
+     "interval_score_env_mean_ci": [
+      203.00632172670598,
+      211.1585883582212
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9718292096775669,
+     "coverage_env_mean_ci": [
+      0.9491348023637629,
+      0.9894821999345391
+     ],
+     "coverage_env_min": 0.8222222222222222,
+     "coverage_env_q10": 0.9306204201270152,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 180.57724968268306,
+     "width_env_mean_ci": [
+      179.24222666898808,
+      181.97062991389714
+     ],
+     "interval_score_env_mean": 186.91156593821958,
+     "interval_score_env_mean_ci": [
+      182.29952604673431,
+      192.9266896423088
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9513282181521359,
+     "coverage_env_mean_ci": [
+      0.9192402191181142,
+      0.9779797455854125
+     ],
+     "coverage_env_min": 0.7682539682539683,
+     "coverage_env_q10": 0.8742745481191989,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 178.45726660076696,
+     "width_env_mean_ci": [
+      175.58922329960157,
+      181.47547581916984
+     ],
+     "interval_score_env_mean": 191.46738578498184,
+     "interval_score_env_mean_ci": [
+      183.04187293680252,
+      201.37421482610492
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9825725654054366,
+     "coverage_env_mean_ci": [
+      0.969068857133113,
+      0.993741936187212
+     ],
+     "coverage_env_min": 0.9,
+     "coverage_env_q10": 0.9468184955141475,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8235330881930346,
+      1.0
+     ],
+     "width_env_mean": 209.15454913950234,
+     "width_env_mean_ci": [
+      205.8290010011812,
+      212.6176763482088
+     ],
+     "interval_score_env_mean": 213.1123852017133,
+     "interval_score_env_mean_ci": [
+      208.85102340676113,
+      217.79949555323012
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9845977664486749,
+     "coverage_env_mean_ci": [
+      0.9700931516159835,
+      0.9962713132989617
+     ],
+     "coverage_env_min": 0.9,
+     "coverage_env_q10": 0.9523647932131495,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8235330881930346,
+      1.0
+     ],
+     "width_env_mean": 195.9212243684237,
+     "width_env_mean_ci": [
+      191.20967210314714,
+      201.0715683632761
+     ],
+     "interval_score_env_mean": 198.6713007013756,
+     "interval_score_env_mean_ci": [
+      193.69883477505675,
+      203.94911333897156
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8811753166068679,
+     "coverage_env_mean_ci": [
+      0.792723167146445,
+      0.948088604634921
+     ],
+     "coverage_env_min": 0.3333333333333333,
+     "coverage_env_q10": 0.6992408557625949,
+     "env_guarantee_rate": 0.6842105263157895,
+     "env_guarantee_rate_ci": [
+      0.43449843115384906,
+      0.8742393641270166
+     ],
+     "width_env_mean": 139.77530138773406,
+     "width_env_mean_ci": [
+      135.52567324770158,
+      145.926634160249
+     ],
+     "interval_score_env_mean": 175.6356205153378,
+     "interval_score_env_mean_ci": [
+      151.87793169206319,
+      207.57496820003155
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP-het": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8811753166068679,
+     "coverage_env_mean_ci": [
+      0.792723167146445,
+      0.948088604634921
+     ],
+     "coverage_env_min": 0.3333333333333333,
+     "coverage_env_q10": 0.6992408557625949,
+     "env_guarantee_rate": 0.6842105263157895,
+     "env_guarantee_rate_ci": [
+      0.43449843115384906,
+      0.8742393641270166
+     ],
+     "width_env_mean": 139.47888178354734,
+     "width_env_mean_ci": [
+      135.21176121719415,
+      145.65353619286196
+     ],
+     "interval_score_env_mean": 175.69074164647168,
+     "interval_score_env_mean_ci": [
+      151.7419389485839,
+      207.89762922288224
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "Param2L": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9079403416183974,
+     "coverage_env_mean_ci": [
+      0.8511532755767528,
+      0.955121627628523
+     ],
+     "coverage_env_min": 0.5444444444444445,
+     "coverage_env_q10": 0.7730532486565707,
+     "env_guarantee_rate": 0.631578947368421,
+     "env_guarantee_rate_ci": [
+      0.38357792331440527,
+      0.8371141278449004
+     ],
+     "width_env_mean": 143.80516593712824,
+     "width_env_mean_ci": [
+      143.80516593712824,
+      143.80516593712824
+     ],
+     "interval_score_env_mean": 171.19545769493433,
+     "interval_score_env_mean_ci": [
+      155.58551893100727,
+      192.31039158150847
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "QGBM": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.5753801156735752,
+     "coverage_env_mean_ci": [
+      0.4582363430080731,
+      0.6901892313716257
+     ],
+     "coverage_env_min": 0.06825396825396826,
+     "coverage_env_q10": 0.240399127955727,
+     "env_guarantee_rate": 0.15789473684210525,
+     "env_guarantee_rate_ci": [
+      0.03382624900176467,
+      0.3957845512666743
+     ],
+     "width_env_mean": 82.36928165746805,
+     "width_env_mean_ci": [
+      76.24534264715751,
+      89.61008946579786
+     ],
+     "interval_score_env_mean": 264.9511847187231,
+     "interval_score_env_mean_ci": [
+      193.7124098194778,
+      347.77925725085737
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CQR": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.674141488365805,
+     "coverage_env_mean_ci": [
+      0.5612998241369987,
+      0.7816307048541395
+     ],
+     "coverage_env_min": 0.10634920634920635,
+     "coverage_env_q10": 0.33823578735535803,
+     "env_guarantee_rate": 0.2631578947368421,
+     "env_guarantee_rate_ci": [
+      0.09146578490766653,
+      0.5120293453458726
+     ],
+     "width_env_mean": 97.2156415463827,
+     "width_env_mean_ci": [
+      91.23104992011245,
+      104.91786313230914
+     ],
+     "interval_score_env_mean": 227.41224840124596,
+     "interval_score_env_mean_ci": [
+      171.61650484388605,
+      293.6252821151277
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8946137845848278,
+     "coverage_env_mean_ci": [
+      0.8319857711612957,
+      0.9485152920541775
+     ],
+     "coverage_env_min": 0.5158730158730159,
+     "coverage_env_q10": 0.7535026868588178,
+     "env_guarantee_rate": 0.5789473684210527,
+     "env_guarantee_rate_ci": [
+      0.3349978440117354,
+      0.7974785610228372
+     ],
+     "width_env_mean": 136.2619522182106,
+     "width_env_mean_ci": [
+      136.24998480840227,
+      136.27400705273018
+     ],
+     "interval_score_env_mean": 171.33402955122384,
+     "interval_score_env_mean_ci": [
+      151.84177656591746,
+      196.89306254185766
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8936706098132813,
+     "coverage_env_mean_ci": [
+      0.8304402124254704,
+      0.9476059844785596
+     ],
+     "coverage_env_min": 0.5015873015873016,
+     "coverage_env_q10": 0.7570981924767953,
+     "env_guarantee_rate": 0.5789473684210527,
+     "env_guarantee_rate_ci": [
+      0.3349978440117354,
+      0.7974785610228372
+     ],
+     "width_env_mean": 136.63385208173585,
+     "width_env_mean_ci": [
+      136.63385208173582,
+      136.63385208173585
+     ],
+     "interval_score_env_mean": 171.67510121361005,
+     "interval_score_env_mean_ci": [
+      152.29436895594677,
+      197.14909976154988
+     ],
+     "frac_env_infinite": 0.0
+    }
+   },
+   "centred": {
+    "BayesRidge": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9081360779100836,
+     "coverage_env_mean_ci": [
+      0.8811484437426547,
+      0.933783200852158
+     ],
+     "coverage_env_min": 0.7833333333333333,
+     "coverage_env_q10": 0.8188208616780045,
+     "env_guarantee_rate": 0.631578947368421,
+     "env_guarantee_rate_ci": [
+      0.38357792331440527,
+      0.8371141278449004
+     ],
+     "width_env_mean": 93.83245599984288,
+     "width_env_mean_ci": [
+      87.22086515171583,
+      102.66443370554033
+     ],
+     "interval_score_env_mean": 122.4774483898826,
+     "interval_score_env_mean_ci": [
+      109.78886846253096,
+      138.64926723541808
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CQR": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9431423388111894,
+     "coverage_env_mean_ci": [
+      0.9159683963613072,
+      0.9650848621558847
+     ],
+     "coverage_env_min": 0.7608695652173914,
+     "coverage_env_q10": 0.8780952380952382,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 99.97509740142888,
+     "width_env_mean_ci": [
+      98.40586264448704,
+      101.58518487095124
+     ],
+     "interval_score_env_mean": 113.35148618809437,
+     "interval_score_env_mean_ci": [
+      106.08284038150444,
+      123.0477843835051
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9126860413058617,
+     "coverage_env_mean_ci": [
+      0.8776776439764422,
+      0.9424672126502875
+     ],
+     "coverage_env_min": 0.6956521739130435,
+     "coverage_env_q10": 0.8111020408163265,
+     "env_guarantee_rate": 0.7894736842105263,
+     "env_guarantee_rate_ci": [
+      0.5443469181084943,
+      0.9394754622907102
+     ],
+     "width_env_mean": 89.00405932459205,
+     "width_env_mean_ci": [
+      88.98896701552054,
+      89.02026515428358
+     ],
+     "interval_score_env_mean": 112.00327930987173,
+     "interval_score_env_mean_ci": [
+      101.97680383371937,
+      123.69986904037088
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9417423085619306,
+     "coverage_env_mean_ci": [
+      0.9121460948255161,
+      0.9664469062574177
+     ],
+     "coverage_env_min": 0.7521739130434782,
+     "coverage_env_q10": 0.8559727891156462,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 102.59524047790248,
+     "width_env_mean_ci": [
+      102.59524047790246,
+      102.59524047790248
+     ],
+     "interval_score_env_mean": 117.01544698882775,
+     "interval_score_env_mean_ci": [
+      110.24248780102072,
+      124.85635722941068
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9525154646835636,
+     "coverage_env_mean_ci": [
+      0.9270575418580099,
+      0.9737339597161064
+     ],
+     "coverage_env_min": 0.791304347826087,
+     "coverage_env_q10": 0.8822040816326531,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 108.68423177789181,
+     "width_env_mean_ci": [
+      108.68423177789181,
+      108.68423177789184
+     ],
+     "interval_score_env_mean": 119.84794286125543,
+     "interval_score_env_mean_ci": [
+      114.47190657102163,
+      126.06366432311557
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.954170403940257,
+     "coverage_env_mean_ci": [
+      0.9282824137987356,
+      0.9754641828881939
+     ],
+     "coverage_env_min": 0.782608695652174,
+     "coverage_env_q10": 0.8821768707482992,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 107.7909600676621,
+     "width_env_mean_ci": [
+      107.7909600676621,
+      107.7909600676621
+     ],
+     "interval_score_env_mean": 118.59486485500614,
+     "interval_score_env_mean_ci": [
+      113.3349803010371,
+      124.78269040714908
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9426436861137683,
+     "coverage_env_mean_ci": [
+      0.9126983814368379,
+      0.9674851945172168
+     ],
+     "coverage_env_min": 0.7391304347826086,
+     "coverage_env_q10": 0.8853061224489797,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 104.9685245782339,
+     "width_env_mean_ci": [
+      102.46522757239293,
+      107.59113615293516
+     ],
+     "interval_score_env_mean": 119.02916005920683,
+     "interval_score_env_mean_ci": [
+      112.06475430059355,
+      127.32387529314717
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9569393658396433,
+     "coverage_env_mean_ci": [
+      0.9313353653572652,
+      0.9773352733088846
+     ],
+     "coverage_env_min": 0.782608695652174,
+     "coverage_env_q10": 0.9149115646258503,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 112.01476187421277,
+     "width_env_mean_ci": [
+      109.34826223590964,
+      114.8062443487605
+     ],
+     "interval_score_env_mean": 122.43197925027674,
+     "interval_score_env_mean_ci": [
+      116.63514388142455,
+      128.98884086115024
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9606269119231652,
+     "coverage_env_mean_ci": [
+      0.9361289359797229,
+      0.980209632610343
+     ],
+     "coverage_env_min": 0.7956521739130435,
+     "coverage_env_q10": 0.9199546485260771,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 114.25865668132778,
+     "width_env_mean_ci": [
+      111.46382371272887,
+      117.11092309536251
+     ],
+     "interval_score_env_mean": 123.02698781856684,
+     "interval_score_env_mean_ci": [
+      117.72883178736748,
+      128.76209770631993
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9444342696596696,
+     "coverage_env_mean_ci": [
+      0.9154533622225696,
+      0.968601719787853
+     ],
+     "coverage_env_min": 0.7565217391304347,
+     "coverage_env_q10": 0.8643809523809525,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 103.47456356993193,
+     "width_env_mean_ci": [
+      103.39917493219545,
+      103.55781525925961
+     ],
+     "interval_score_env_mean": 117.37374702277297,
+     "interval_score_env_mean_ci": [
+      110.8377818004266,
+      124.96542845354163
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9595692270761217,
+     "coverage_env_mean_ci": [
+      0.9378336513092579,
+      0.9774994285004385
+     ],
+     "coverage_env_min": 0.8173913043478261,
+     "coverage_env_q10": 0.9061768707482993,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 115.69933065338599,
+     "width_env_mean_ci": [
+      115.5755703768047,
+      115.84977395714084
+     ],
+     "interval_score_env_mean": 124.6901553567645,
+     "interval_score_env_mean_ci": [
+      120.29042364524449,
+      129.77546010865404
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9556602879966699,
+     "coverage_env_mean_ci": [
+      0.9300673743501328,
+      0.9763502852323506
+     ],
+     "coverage_env_min": 0.782608695652174,
+     "coverage_env_q10": 0.8981768707482993,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 109.33225487818443,
+     "width_env_mean_ci": [
+      108.32814090420455,
+      110.40290884747225
+     ],
+     "interval_score_env_mean": 119.63934875224291,
+     "interval_score_env_mean_ci": [
+      114.3497145472861,
+      125.81522666176282
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9452748721417789,
+     "coverage_env_mean_ci": [
+      0.9166062502971658,
+      0.9692190999471626
+     ],
+     "coverage_env_min": 0.7521739130434782,
+     "coverage_env_q10": 0.8896054421768708,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 106.02819345479442,
+     "width_env_mean_ci": [
+      103.53445502210494,
+      108.62238657939419
+     ],
+     "interval_score_env_mean": 119.45999015890311,
+     "interval_score_env_mean_ci": [
+      112.67624963781071,
+      127.47862589020791
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9622661097874556,
+     "coverage_env_mean_ci": [
+      0.9392156125716217,
+      0.9804659254185089
+     ],
+     "coverage_env_min": 0.8043478260869567,
+     "coverage_env_q10": 0.9251428571428572,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 118.88794046975801,
+     "width_env_mean_ci": [
+      116.05123361109911,
+      121.83487883525753
+     ],
+     "interval_score_env_mean": 127.72615382355578,
+     "interval_score_env_mean_ci": [
+      122.52889949965477,
+      133.36103235560296
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9606301498053368,
+     "coverage_env_mean_ci": [
+      0.9358242557193258,
+      0.9805262830642707
+     ],
+     "coverage_env_min": 0.791304347826087,
+     "coverage_env_q10": 0.9199546485260771,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 115.0106987623134,
+     "width_env_mean_ci": [
+      111.67774994205594,
+      118.55547029256638
+     ],
+     "interval_score_env_mean": 123.72257786146984,
+     "interval_score_env_mean_ci": [
+      118.19229471833447,
+      129.74965179401502
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8975298849698151,
+     "coverage_env_mean_ci": [
+      0.8623675597967184,
+      0.9282289262878567
+     ],
+     "coverage_env_min": 0.7083333333333334,
+     "coverage_env_q10": 0.7951020408163265,
+     "env_guarantee_rate": 0.5789473684210527,
+     "env_guarantee_rate_ci": [
+      0.3349978440117354,
+      0.7974785610228372
+     ],
+     "width_env_mean": 88.27277890301363,
+     "width_env_mean_ci": [
+      84.63098702290864,
+      93.41476182339315
+     ],
+     "interval_score_env_mean": 116.87152414760997,
+     "interval_score_env_mean_ci": [
+      106.1623189105297,
+      128.7581159370465
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP-het": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8952176965807226,
+     "coverage_env_mean_ci": [
+      0.8593438777963885,
+      0.9258669036873686
+     ],
+     "coverage_env_min": 0.6944444444444444,
+     "coverage_env_q10": 0.7951020408163265,
+     "env_guarantee_rate": 0.5789473684210527,
+     "env_guarantee_rate_ci": [
+      0.3349978440117354,
+      0.7974785610228372
+     ],
+     "width_env_mean": 87.42551684569544,
+     "width_env_mean_ci": [
+      83.7333083980591,
+      92.62968062017494
+     ],
+     "interval_score_env_mean": 116.92220964247004,
+     "interval_score_env_mean_ci": [
+      106.02045803448856,
+      128.98850463166391
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "Param2L": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9035374445670086,
+     "coverage_env_mean_ci": [
+      0.868188412607336,
+      0.9348701430749101
+     ],
+     "coverage_env_min": 0.6956521739130435,
+     "coverage_env_q10": 0.7951020408163265,
+     "env_guarantee_rate": 0.7368421052631579,
+     "env_guarantee_rate_ci": [
+      0.48797065465412726,
+      0.9085342150923335
+     ],
+     "width_env_mean": 85.99577068195006,
+     "width_env_mean_ci": [
+      85.99577068195006,
+      85.99577068195008
+     ],
+     "interval_score_env_mean": 111.6111403444515,
+     "interval_score_env_mean_ci": [
+      100.77259755902408,
+      124.26399275109164
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "QGBM": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8289931200264932,
+     "coverage_env_mean_ci": [
+      0.7865155145806765,
+      0.8705544972447552
+     ],
+     "coverage_env_min": 0.6608695652173913,
+     "coverage_env_q10": 0.6865929705215419,
+     "env_guarantee_rate": 0.21052631578947367,
+     "env_guarantee_rate_ci": [
+      0.060524537709289755,
+      0.45565308189150555
+     ],
+     "width_env_mean": 67.76195019800599,
+     "width_env_mean_ci": [
+      65.83374111865847,
+      69.65352881902959
+     ],
+     "interval_score_env_mean": 111.99757288999805,
+     "interval_score_env_mean_ci": [
+      96.23479808357293,
+      130.67975528585214
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CQR": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8910518982042732,
+     "coverage_env_mean_ci": [
+      0.8565839791587407,
+      0.9231580293740965
+     ],
+     "coverage_env_min": 0.7043478260869565,
+     "coverage_env_q10": 0.7863945578231293,
+     "env_guarantee_rate": 0.5789473684210527,
+     "env_guarantee_rate_ci": [
+      0.3349978440117354,
+      0.7974785610228372
+     ],
+     "width_env_mean": 80.81009910638333,
+     "width_env_mean_ci": [
+      79.20665977432486,
+      82.38121275177386
+     ],
+     "interval_score_env_mean": 108.68185062397504,
+     "interval_score_env_mean_ci": [
+      97.12601718371282,
+      123.26944833490656
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8973451281105082,
+     "coverage_env_mean_ci": [
+      0.8626027149231529,
+      0.9287280146961505
+     ],
+     "coverage_env_min": 0.6956521739130435,
+     "coverage_env_q10": 0.7817687074829932,
+     "env_guarantee_rate": 0.7368421052631579,
+     "env_guarantee_rate_ci": [
+      0.48797065465412726,
+      0.9085342150923335
+     ],
+     "width_env_mean": 83.2439063049024,
+     "width_env_mean_ci": [
+      83.23087602489052,
+      83.25716551375938
+     ],
+     "interval_score_env_mean": 111.88325596791786,
+     "interval_score_env_mean_ci": [
+      100.3042610237408,
+      125.29259914762694
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8979177267192997,
+     "coverage_env_mean_ci": [
+      0.8629478276227324,
+      0.9291107814478757
+     ],
+     "coverage_env_min": 0.691304347826087,
+     "coverage_env_q10": 0.7862857142857143,
+     "env_guarantee_rate": 0.7368421052631579,
+     "env_guarantee_rate_ci": [
+      0.48797065465412726,
+      0.9085342150923335
+     ],
+     "width_env_mean": 83.69833114458261,
+     "width_env_mean_ci": [
+      83.69833114458261,
+      83.69833114458261
+     ],
+     "interval_score_env_mean": 112.51427299469383,
+     "interval_score_env_mean_ci": [
+      100.89501019514404,
+      126.03228435112871
+     ],
+     "frac_env_infinite": 0.0
+    }
+   }
+  }
+ },
+ "posthoc_g2f_forward_reveal_checks_k1": {
+  "rn_ridge": {
+   "absolute": {
+    "CHK-E-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9717715134379536,
+     "coverage_env_mean_ci": [
+      0.9564688625158363,
+      0.985987060721586
+     ],
+     "coverage_env_min": 0.9086419753086419,
+     "coverage_env_q10": 0.9154692556634304,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8235330881930346,
+      1.0
+     ],
+     "width_env_mean": 165.93209344220745,
+     "width_env_mean_ci": [
+      165.93209344220745,
+      165.93209344220745
+     ],
+     "interval_score_env_mean": 174.25580580317563,
+     "interval_score_env_mean_ci": [
+      169.1806369178351,
+      180.13130807843808
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-E-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9929047976636455,
+     "coverage_env_mean_ci": [
+      0.9864258536652507,
+      0.9982158786797501
+     ],
+     "coverage_env_min": 0.9583333333333334,
+     "coverage_env_q10": 0.968294051627385,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8235330881930346,
+      1.0
+     ],
+     "width_env_mean": 208.680363962887,
+     "width_env_mean_ci": [
+      208.680363962887,
+      208.68036396288704
+     ],
+     "interval_score_env_mean": 210.83748148698922,
+     "interval_score_env_mean_ci": [
+      209.05083741800647,
+      213.45819746689585
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-LMM": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.90958312886914,
+     "coverage_env_mean_ci": [
+      0.876983131668194,
+      0.9399731744535934
+     ],
+     "coverage_env_min": 0.75,
+     "coverage_env_q10": 0.8159090909090909,
+     "env_guarantee_rate": 0.5789473684210527,
+     "env_guarantee_rate_ci": [
+      0.3349978440117354,
+      0.7974785610228372
+     ],
+     "width_env_mean": 112.9709613876435,
+     "width_env_mean_ci": [
+      107.93073152205955,
+      120.2046206008435
+     ],
+     "interval_score_env_mean": 139.7703783333625,
+     "interval_score_env_mean_ci": [
+      128.5817037295742,
+      152.2666716449548
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-R-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9552454116004622,
+     "coverage_env_mean_ci": [
+      0.9290880864392713,
+      0.9795605780630312
+     ],
+     "coverage_env_min": 0.8345679012345679,
+     "coverage_env_q10": 0.8702037467523588,
+     "env_guarantee_rate": 0.7894736842105263,
+     "env_guarantee_rate_ci": [
+      0.5443469181084943,
+      0.9394754622907102
+     ],
+     "width_env_mean": 151.71883198562122,
+     "width_env_mean_ci": [
+      151.71883198562122,
+      151.71883198562122
+     ],
+     "interval_score_env_mean": 165.15344735501802,
+     "interval_score_env_mean_ci": [
+      157.5139643314046,
+      173.66781253301633
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL-CV (k=0)": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8814101717790122,
+     "coverage_env_mean_ci": [
+      0.7727251641260918,
+      0.9706164874396731
+     ],
+     "coverage_env_min": 0.22272727272727275,
+     "coverage_env_q10": 0.510241935483871,
+     "env_guarantee_rate": 0.7368421052631579,
+     "env_guarantee_rate_ci": [
+      0.48797065465412726,
+      0.9085342150923335
+     ],
+     "width_env_mean": 170.34724903925203,
+     "width_env_mean_ci": [
+      170.34724903925203,
+      170.34724903925206
+     ],
+     "interval_score_env_mean": 229.69454397868105,
+     "interval_score_env_mean_ci": [
+      176.64754430864687,
+      306.7311478554677
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP (k=0)": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8828665908592589,
+     "coverage_env_mean_ci": [
+      0.7953798254261587,
+      0.9494957237516994
+     ],
+     "coverage_env_min": 0.3387096774193548,
+     "coverage_env_q10": 0.6914956011730206,
+     "env_guarantee_rate": 0.6842105263157895,
+     "env_guarantee_rate_ci": [
+      0.43449843115384906,
+      0.8742393641270166
+     ],
+     "width_env_mean": 139.7952357185813,
+     "width_env_mean_ci": [
+      135.5425883318016,
+      145.95376663855697
+     ],
+     "interval_score_env_mean": 175.40226969868365,
+     "interval_score_env_mean_ci": [
+      151.6043098203592,
+      208.01140895742486
+     ],
+     "frac_env_infinite": 0.0
+    }
+   }
+  }
+ },
+ "posthoc_g2f_forward_reveal_checks_k10": {
+  "rn_ridge": {
+   "absolute": {
+    "CHK-E-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9203889649343161,
+     "coverage_env_mean_ci": [
+      0.8835305355191754,
+      0.9507947694074248
+     ],
+     "coverage_env_min": 0.6692307692307693,
+     "coverage_env_q10": 0.8561142857142857,
+     "env_guarantee_rate": 0.7368421052631579,
+     "env_guarantee_rate_ci": [
+      0.48797065465412726,
+      0.9085342150923335
+     ],
+     "width_env_mean": 105.4097289095899,
+     "width_env_mean_ci": [
+      105.4097289095899,
+      105.4097289095899
+     ],
+     "interval_score_env_mean": 129.59590018939278,
+     "interval_score_env_mean_ci": [
+      116.19659499311366,
+      149.62676920142226
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-E-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9681584125554012,
+     "coverage_env_mean_ci": [
+      0.9421497246893225,
+      0.9859912460508872
+     ],
+     "coverage_env_min": 0.7692307692307693,
+     "coverage_env_q10": 0.9421164556962025,
+     "env_guarantee_rate": 0.9473684210526315,
+     "env_guarantee_rate_ci": [
+      0.7397193458047858,
+      0.9986683711958205
+     ],
+     "width_env_mean": 131.71520897115025,
+     "width_env_mean_ci": [
+      131.71520897115025,
+      131.71520897115025
+     ],
+     "interval_score_env_mean": 142.79984381095596,
+     "interval_score_env_mean_ci": [
+      134.44170229345588,
+      155.55825813473186
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-LMM": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.894346942473866,
+     "coverage_env_mean_ci": [
+      0.8601188122008504,
+      0.9244372972899167
+     ],
+     "coverage_env_min": 0.7100000000000001,
+     "coverage_env_q10": 0.7990074441687345,
+     "env_guarantee_rate": 0.631578947368421,
+     "env_guarantee_rate_ci": [
+      0.38357792331440527,
+      0.8371141278449004
+     ],
+     "width_env_mean": 96.81260200579318,
+     "width_env_mean_ci": [
+      91.16543285229315,
+      104.8518083952525
+     ],
+     "interval_score_env_mean": 123.55490525425925,
+     "interval_score_env_mean_ci": [
+      112.05240850011643,
+      136.76388195366772
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-R-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8870233168506406,
+     "coverage_env_mean_ci": [
+      0.834793927333967,
+      0.9305492900027286
+     ],
+     "coverage_env_min": 0.6,
+     "coverage_env_q10": 0.7794871794871795,
+     "env_guarantee_rate": 0.631578947368421,
+     "env_guarantee_rate_ci": [
+      0.38357792331440527,
+      0.8371141278449004
+     ],
+     "width_env_mean": 98.42580224601333,
+     "width_env_mean_ci": [
+      98.42580224601333,
+      98.42580224601333
+     ],
+     "interval_score_env_mean": 129.1918205483655,
+     "interval_score_env_mean_ci": [
+      113.68439535448962,
+      151.75731250527107
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL-CV (k=0)": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8787347348022296,
+     "coverage_env_mean_ci": [
+      0.7706104479851814,
+      0.96714998642322
+     ],
+     "coverage_env_min": 0.23544303797468355,
+     "coverage_env_q10": 0.515451114922813,
+     "env_guarantee_rate": 0.7368421052631579,
+     "env_guarantee_rate_ci": [
+      0.48797065465412726,
+      0.9085342150923335
+     ],
+     "width_env_mean": 170.34724903925203,
+     "width_env_mean_ci": [
+      170.34724903925203,
+      170.34724903925203
+     ],
+     "interval_score_env_mean": 230.89478253512698,
+     "interval_score_env_mean_ci": [
+      177.39447129529643,
+      305.93254022381655
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP (k=0)": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8845477766389476,
+     "coverage_env_mean_ci": [
+      0.8030935867179911,
+      0.9455895786670517
+     ],
+     "coverage_env_min": 0.36792452830188677,
+     "coverage_env_q10": 0.7361393323657475,
+     "env_guarantee_rate": 0.6842105263157895,
+     "env_guarantee_rate_ci": [
+      0.43449843115384906,
+      0.8742393641270166
+     ],
+     "width_env_mean": 139.86253210679874,
+     "width_env_mean_ci": [
+      135.62328042534344,
+      146.03430869136292
+     ],
+     "interval_score_env_mean": 177.6365282746115,
+     "interval_score_env_mean_ci": [
+      153.15710892736035,
+      211.5782915942674
+     ],
+     "frac_env_infinite": 0.0
+    }
+   }
+  }
+ },
+ "posthoc_g2f_forward_reveal_checks_k3": {
+  "rn_ridge": {
+   "absolute": {
+    "CHK-E-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9500678846538575,
+     "coverage_env_mean_ci": [
+      0.9287768594796898,
+      0.9697355179615241
+     ],
+     "coverage_env_min": 0.8289855072463768,
+     "coverage_env_q10": 0.9050350877192982,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 115.88120532881555,
+     "width_env_mean_ci": [
+      115.88120532881553,
+      115.88120532881555
+     ],
+     "interval_score_env_mean": 129.41709981313284,
+     "interval_score_env_mean_ci": [
+      122.90222369271623,
+      136.52503067727702
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-E-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9858315170591724,
+     "coverage_env_mean_ci": [
+      0.9762742209624681,
+      0.9941659742150855
+     ],
+     "coverage_env_min": 0.9304347826086957,
+     "coverage_env_q10": 0.9562173913043478,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8235330881930346,
+      1.0
+     ],
+     "width_env_mean": 154.83611038134782,
+     "width_env_mean_ci": [
+      154.83611038134782,
+      154.83611038134782
+     ],
+     "interval_score_env_mean": 158.0282530210196,
+     "interval_score_env_mean_ci": [
+      156.12735789407145,
+      160.3315708049337
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-LMM": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8950946719706705,
+     "coverage_env_mean_ci": [
+      0.864445407567511,
+      0.9224079075136569
+     ],
+     "coverage_env_min": 0.7368421052631579,
+     "coverage_env_q10": 0.7994202898550725,
+     "env_guarantee_rate": 0.5789473684210527,
+     "env_guarantee_rate_ci": [
+      0.3349978440117354,
+      0.7974785610228372
+     ],
+     "width_env_mean": 102.6610645269172,
+     "width_env_mean_ci": [
+      97.2273403897131,
+      110.42197135777708
+     ],
+     "interval_score_env_mean": 127.27457833593144,
+     "interval_score_env_mean_ci": [
+      118.28893024729042,
+      137.8312038060314
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-R-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.953405497601958,
+     "coverage_env_mean_ci": [
+      0.9320835666177187,
+      0.9728289526174297
+     ],
+     "coverage_env_min": 0.8318840579710145,
+     "coverage_env_q10": 0.913859649122807,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 117.24903259977309,
+     "width_env_mean_ci": [
+      117.24903259977309,
+      117.24903259977309
+     ],
+     "interval_score_env_mean": 130.10508318598085,
+     "interval_score_env_mean_ci": [
+      123.86855685781069,
+      136.9465048164782
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL-CV (k=0)": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8796415980659829,
+     "coverage_env_mean_ci": [
+      0.7698561902884404,
+      0.9688510412984638
+     ],
+     "coverage_env_min": 0.21627906976744185,
+     "coverage_env_q10": 0.5089354838709677,
+     "env_guarantee_rate": 0.7368421052631579,
+     "env_guarantee_rate_ci": [
+      0.48797065465412726,
+      0.9085342150923335
+     ],
+     "width_env_mean": 170.34724903925203,
+     "width_env_mean_ci": [
+      170.34724903925203,
+      170.3472490392521
+     ],
+     "interval_score_env_mean": 230.73315541259,
+     "interval_score_env_mean_ci": [
+      176.8903047274951,
+      308.5349498014371
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP (k=0)": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8816284518471199,
+     "coverage_env_mean_ci": [
+      0.7955901104632127,
+      0.9477666600734941
+     ],
+     "coverage_env_min": 0.35,
+     "coverage_env_q10": 0.6733333333333333,
+     "env_guarantee_rate": 0.6842105263157895,
+     "env_guarantee_rate_ci": [
+      0.43449843115384906,
+      0.8742393641270166
+     ],
+     "width_env_mean": 139.83153328556674,
+     "width_env_mean_ci": [
+      135.57607362968903,
+      146.01543932573205
+     ],
+     "interval_score_env_mean": 176.24524446634192,
+     "interval_score_env_mean_ci": [
+      152.00314278598967,
+      209.4972068801215
+     ],
+     "frac_env_infinite": 0.0
+    }
+   }
+  }
+ },
+ "posthoc_g2f_forward_reveal_checks_k5": {
+  "rn_ridge": {
+   "absolute": {
+    "CHK-E-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9333453166847406,
+     "coverage_env_mean_ci": [
+      0.9107448893867798,
+      0.9529354849058489
+     ],
+     "coverage_env_min": 0.8125,
+     "coverage_env_q10": 0.8759203980099503,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 113.5322678761985,
+     "width_env_mean_ci": [
+      113.5322678761985,
+      113.53226787619853
+     ],
+     "interval_score_env_mean": 128.19262109355827,
+     "interval_score_env_mean_ci": [
+      122.1836386501141,
+      135.28648427797842
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-E-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9852278774293701,
+     "coverage_env_mean_ci": [
+      0.9727074238332587,
+      0.9945539895046475
+     ],
+     "coverage_env_min": 0.8944444444444445,
+     "coverage_env_q10": 0.9652207792207792,
+     "env_guarantee_rate": 0.9473684210526315,
+     "env_guarantee_rate_ci": [
+      0.7397193458047858,
+      0.9986683711958205
+     ],
+     "width_env_mean": 149.24358770964304,
+     "width_env_mean_ci": [
+      149.24358770964304,
+      149.24358770964304
+     ],
+     "interval_score_env_mean": 152.44727758116036,
+     "interval_score_env_mean_ci": [
+      150.39957573839143,
+      154.73157996051262
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-LMM": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8914448627645752,
+     "coverage_env_mean_ci": [
+      0.8632945532733239,
+      0.916703317737616
+     ],
+     "coverage_env_min": 0.7777777777777778,
+     "coverage_env_q10": 0.7891994572591587,
+     "env_guarantee_rate": 0.5263157894736842,
+     "env_guarantee_rate_ci": [
+      0.2886432479169988,
+      0.7555253105338039
+     ],
+     "width_env_mean": 99.55450771264164,
+     "width_env_mean_ci": [
+      93.99447706828666,
+      107.49680911857901
+     ],
+     "interval_score_env_mean": 124.36883508029793,
+     "interval_score_env_mean_ci": [
+      114.87339807837044,
+      135.4212318782482
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "CHK-R-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9323402578198036,
+     "coverage_env_mean_ci": [
+      0.9097317949819025,
+      0.9522059396385139
+     ],
+     "coverage_env_min": 0.8125,
+     "coverage_env_q10": 0.8723383084577115,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 113.15475349952449,
+     "width_env_mean_ci": [
+      113.15475349952449,
+      113.15475349952449
+     ],
+     "interval_score_env_mean": 128.03160118872674,
+     "interval_score_env_mean_ci": [
+      121.9676230024152,
+      135.22065650242757
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL-CV (k=0)": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8772843898753903,
+     "coverage_env_mean_ci": [
+      0.7658275819774176,
+      0.9674546193967087
+     ],
+     "coverage_env_min": 0.22142857142857145,
+     "coverage_env_q10": 0.5004367816091955,
+     "env_guarantee_rate": 0.7368421052631579,
+     "env_guarantee_rate_ci": [
+      0.48797065465412726,
+      0.9085342150923335
+     ],
+     "width_env_mean": 170.34724903925203,
+     "width_env_mean_ci": [
+      170.34724903925203,
+      170.34724903925203
+     ],
+     "interval_score_env_mean": 231.89624883754118,
+     "interval_score_env_mean_ci": [
+      177.16954503299465,
+      310.36104856543443
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP (k=0)": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8793982377542818,
+     "coverage_env_mean_ci": [
+      0.7926177252932745,
+      0.9462798455385163
+     ],
+     "coverage_env_min": 0.3448275862068966,
+     "coverage_env_q10": 0.6505747126436782,
+     "env_guarantee_rate": 0.6842105263157895,
+     "env_guarantee_rate_ci": [
+      0.43449843115384906,
+      0.8742393641270166
+     ],
+     "width_env_mean": 139.86164611479703,
+     "width_env_mean_ci": [
+      135.59820906616386,
+      146.07856875806658
+     ],
+     "interval_score_env_mean": 177.5019041326781,
+     "interval_score_env_mean_ci": [
+      152.53128776823363,
+      211.92831412515707
+     ],
+     "frac_env_infinite": 0.0
+    }
+   }
+  }
+ },
+ "posthoc_g2f_loyo": {
+  "null": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.4955315618413273,
+     "coverage_env_mean_ci": [
+      0.42655913705670506,
+      0.5632015150188855
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.10246305418719212,
+     "env_guarantee_rate": 0.10714285714285714,
+     "env_guarantee_rate_ci": [
+      0.05017738898650497,
+      0.19367005954466723
+     ],
+     "width_env_mean": 93.7817639954881,
+     "width_env_mean_ci": [
+      92.33744373922792,
+      95.6139104104296
+     ],
+     "interval_score_env_mean": 535.0945787427755,
+     "interval_score_env_mean_ci": [
+      393.8275111253843,
+      720.4299028523075
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CQR": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9261283270589001,
+     "coverage_env_mean_ci": [
+      0.8937806088947721,
+      0.951464236110042
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.7993538942026157,
+     "env_guarantee_rate": 0.7976190476190477,
+     "env_guarantee_rate_ci": [
+      0.6958628983363659,
+      0.8774576776791209
+     ],
+     "width_env_mean": 164.91116521893116,
+     "width_env_mean_ci": [
+      160.92138279255477,
+      169.07744078911648
+     ],
+     "interval_score_env_mean": 192.35194815100303,
+     "interval_score_env_mean_ci": [
+      179.79442305500572,
+      211.22061915717566
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CVplus": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9104591698407473,
+     "coverage_env_mean_ci": [
+      0.8771021437411679,
+      0.9380991023387212
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.7837924735111436,
+     "env_guarantee_rate": 0.7142857142857143,
+     "env_guarantee_rate_ci": [
+      0.6053186861109303,
+      0.807603869461117
+     ],
+     "width_env_mean": 151.86250706709538,
+     "width_env_mean_ci": [
+      151.24403451500385,
+      152.45879646869906
+     ],
+     "interval_score_env_mean": 186.81266715290317,
+     "interval_score_env_mean_ci": [
+      170.19615660973952,
+      213.37281042195121
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-SCP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9390435465044285,
+     "coverage_env_mean_ci": [
+      0.9085348376517695,
+      0.9625794776845569
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.8802696629213485,
+     "env_guarantee_rate": 0.8571428571428571,
+     "env_guarantee_rate_ci": [
+      0.7637505057221228,
+      0.9239462935674037
+     ],
+     "width_env_mean": 174.95895382833132,
+     "width_env_mean_ci": [
+      171.8475535244364,
+      178.21657070305542
+     ],
+     "interval_score_env_mean": 199.25589920627672,
+     "interval_score_env_mean_ci": [
+      185.75777357003025,
+      222.0440373666318
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9645558089637023,
+     "coverage_env_mean_ci": [
+      0.9363100283738265,
+      0.9824351472172304
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.9453781512605042,
+     "env_guarantee_rate": 0.9404761904761905,
+     "env_guarantee_rate_ci": [
+      0.8665342670860329,
+      0.980392421767844
+     ],
+     "width_env_mean": 196.297593487109,
+     "width_env_mean_ci": [
+      193.3323001203689,
+      199.4186700927941
+     ],
+     "interval_score_env_mean": 207.8442685410045,
+     "interval_score_env_mean_ci": [
+      199.69394932678304,
+      221.2632147473311
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL-CV": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9613492494511907,
+     "coverage_env_mean_ci": [
+      0.9324823204551799,
+      0.9800819263367572
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.9052173913043478,
+     "env_guarantee_rate": 0.9047619047619048,
+     "env_guarantee_rate_ci": [
+      0.8209403467172924,
+      0.957979573457174
+     ],
+     "width_env_mean": 187.68305762551927,
+     "width_env_mean_ci": [
+      187.01440391992043,
+      188.32604432061484
+     ],
+     "interval_score_env_mean": 200.57355893015378,
+     "interval_score_env_mean_ci": [
+      192.339094507895,
+      215.16490522364217
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-SCP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.922773782597447,
+     "coverage_env_mean_ci": [
+      0.8897439305314804,
+      0.9505119159688781
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.7889159067882472,
+     "env_guarantee_rate": 0.7738095238095238,
+     "env_guarantee_rate_ci": [
+      0.669529131699373,
+      0.8579857944829145
+     ],
+     "width_env_mean": 172.83747924740007,
+     "width_env_mean_ci": [
+      166.99081702846414,
+      178.60741408133447
+     ],
+     "interval_score_env_mean": 204.16124580427658,
+     "interval_score_env_mean_ci": [
+      188.65928880488823,
+      228.56941044489574
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-TOL": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9472848639156882,
+     "coverage_env_mean_ci": [
+      0.9170990537758075,
+      0.969760950917709
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.852952380952381,
+     "env_guarantee_rate": 0.8452380952380952,
+     "env_guarantee_rate_ci": [
+      0.7499023191281586,
+      0.9149406534971806
+     ],
+     "width_env_mean": 191.5828001120146,
+     "width_env_mean_ci": [
+      185.50032785507133,
+      197.5164514831301
+     ],
+     "interval_score_env_mean": 211.39469521802607,
+     "interval_score_env_mean_ci": [
+      199.83793644724136,
+      229.87407371155786
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-TOL-CV": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.955281625941944,
+     "coverage_env_mean_ci": [
+      0.9254016114813918,
+      0.9764670970964944
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.8797838023335621,
+     "env_guarantee_rate": 0.8690476190476191,
+     "env_guarantee_rate_ci": [
+      0.7777590387260145,
+      0.9327764480883606
+     ],
+     "width_env_mean": 188.14547238375465,
+     "width_env_mean_ci": [
+      183.2340164936397,
+      192.95997913870366
+     ],
+     "interval_score_env_mean": 205.03825938552933,
+     "interval_score_env_mean_ci": [
+      193.8536015095815,
+      222.97521614966544
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-SCP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.939638009521799,
+     "coverage_env_mean_ci": [
+      0.9089514658929526,
+      0.9631003406413722
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.8822500000000001,
+     "env_guarantee_rate": 0.8571428571428571,
+     "env_guarantee_rate_ci": [
+      0.7637505057221228,
+      0.9239462935674037
+     ],
+     "width_env_mean": 175.6415535782586,
+     "width_env_mean_ci": [
+      172.50993783902751,
+      178.91453897899103
+     ],
+     "interval_score_env_mean": 199.5667881588751,
+     "interval_score_env_mean_ci": [
+      186.23042421828646,
+      222.0898261308489
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-TOL": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9693758124309206,
+     "coverage_env_mean_ci": [
+      0.9419064350198024,
+      0.9860564384879786
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.9550689655172414,
+     "env_guarantee_rate": 0.9404761904761905,
+     "env_guarantee_rate_ci": [
+      0.8665342670860329,
+      0.980392421767844
+     ],
+     "width_env_mean": 204.16945187560046,
+     "width_env_mean_ci": [
+      201.75085144275837,
+      206.76065630236198
+     ],
+     "interval_score_env_mean": 214.28396796329002,
+     "interval_score_env_mean_ci": [
+      206.91893416007332,
+      226.95384370870727
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-TOL-CV": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9634292600382537,
+     "coverage_env_mean_ci": [
+      0.9347647099468843,
+      0.9814895578406332
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.9167701863354036,
+     "env_guarantee_rate": 0.9047619047619048,
+     "env_guarantee_rate_ci": [
+      0.8209403467172924,
+      0.957979573457174
+     ],
+     "width_env_mean": 190.42933485324662,
+     "width_env_mean_ci": [
+      189.5698130924121,
+      191.27897767549854
+     ],
+     "interval_score_env_mean": 202.45564197105696,
+     "interval_score_env_mean_ci": [
+      194.50092909092322,
+      216.4620281166139
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-SCP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9231970242540609,
+     "coverage_env_mean_ci": [
+      0.8901193440342244,
+      0.9508542362305012
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.7889159067882472,
+     "env_guarantee_rate": 0.7738095238095238,
+     "env_guarantee_rate_ci": [
+      0.669529131699373,
+      0.8579857944829145
+     ],
+     "width_env_mean": 173.41030775923667,
+     "width_env_mean_ci": [
+      167.534674488252,
+      179.17750682732307
+     ],
+     "interval_score_env_mean": 204.31488490800984,
+     "interval_score_env_mean_ci": [
+      188.9225542685851,
+      228.6043251381523
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-TOL": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9556531361326609,
+     "coverage_env_mean_ci": [
+      0.9259238840807101,
+      0.9761215143548553
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.8817195767195768,
+     "env_guarantee_rate": 0.8809523809523809,
+     "env_guarantee_rate_ci": [
+      0.7919451014387607,
+      0.9414105074553334
+     ],
+     "width_env_mean": 198.80559893626727,
+     "width_env_mean_ci": [
+      193.18542384949802,
+      204.2540569857001
+     ],
+     "interval_score_env_mean": 215.68589037063654,
+     "interval_score_env_mean_ci": [
+      204.75343332402204,
+      233.2129500319401
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-TOL-CV": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9634996996756959,
+     "coverage_env_mean_ci": [
+      0.9339950991828525,
+      0.9822220984046097
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.8927359098228664,
+     "env_guarantee_rate": 0.8809523809523809,
+     "env_guarantee_rate_ci": [
+      0.7919451014387607,
+      0.9414105074553334
+     ],
+     "width_env_mean": 197.14694365355228,
+     "width_env_mean_ci": [
+      191.70557957216087,
+      202.4881984180457
+     ],
+     "interval_score_env_mean": 209.35046752305146,
+     "interval_score_env_mean_ci": [
+      200.16198807663892,
+      223.1030653777017
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.8547336065295769,
+     "coverage_env_mean_ci": [
+      0.8077409031534468,
+      0.8962635477503639
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.5407088122605364,
+     "env_guarantee_rate": 0.6190476190476191,
+     "env_guarantee_rate_ci": [
+      0.506556151693238,
+      0.7228868464768682
+     ],
+     "width_env_mean": 137.0190319893043,
+     "width_env_mean_ci": [
+      135.6482162269321,
+      138.80109409488475
+     ],
+     "interval_score_env_mean": 202.42339791609206,
+     "interval_score_env_mean_ci": [
+      176.7439136585913,
+      238.06045757949596
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "Param2L": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9027677686787989,
+     "coverage_env_mean_ci": [
+      0.8680361969241137,
+      0.9319950483012689
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.7679811525915188,
+     "env_guarantee_rate": 0.6785714285714286,
+     "env_guarantee_rate_ci": [
+      0.5677575201996715,
+      0.7763737796048662
+     ],
+     "width_env_mean": 148.00763385267132,
+     "width_env_mean_ci": [
+      147.3365224235952,
+      148.6233805717559
+     ],
+     "interval_score_env_mean": 186.58816800256022,
+     "interval_score_env_mean_ci": [
+      168.84832527914446,
+      214.64806755600816
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "QGBM": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.6260825582531998,
+     "coverage_env_mean_ci": [
+      0.5725473658033823,
+      0.6804094449564081
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.259256698357822,
+     "env_guarantee_rate": 0.15476190476190477,
+     "env_guarantee_rate_ci": [
+      0.08505934650281938,
+      0.25009768087184137
+     ],
+     "width_env_mean": 79.26530321621549,
+     "width_env_mean_ci": [
+      76.72460064908128,
+      81.86650765476791
+     ],
+     "interval_score_env_mean": 255.90540716109138,
+     "interval_score_env_mean_ci": [
+      215.54983978563345,
+      303.01704013372347
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CQR": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.7069385508837331,
+     "coverage_env_mean_ci": [
+      0.6546687542877406,
+      0.757471414086884
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.347014820042343,
+     "env_guarantee_rate": 0.25,
+     "env_guarantee_rate_ci": [
+      0.16189497300347014,
+      0.3564158237432018
+     ],
+     "width_env_mean": 94.91232178568987,
+     "width_env_mean_ci": [
+      92.39347401667021,
+      97.59039276975595
+     ],
+     "interval_score_env_mean": 222.45848721292498,
+     "interval_score_env_mean_ci": [
+      190.3208612640931,
+      260.85094423049827
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CVplus": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.8880838315597961,
+     "coverage_env_mean_ci": [
+      0.8515613791121713,
+      0.9200343629178189
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.7421656397245379,
+     "env_guarantee_rate": 0.6309523809523809,
+     "env_guarantee_rate_ci": [
+      0.5186641452466931,
+      0.733719249896752
+     ],
+     "width_env_mean": 141.14299903674313,
+     "width_env_mean_ci": [
+      140.66072926678945,
+      141.66728058702586
+     ],
+     "interval_score_env_mean": 186.7633043901803,
+     "interval_score_env_mean_ci": [
+      167.2866786875476,
+      216.40392980122743
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-SCP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.8897498521926488,
+     "coverage_env_mean_ci": [
+      0.8531447816548589,
+      0.9218484628918597
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.7476096411743386,
+     "env_guarantee_rate": 0.6309523809523809,
+     "env_guarantee_rate_ci": [
+      0.5186641452466931,
+      0.733719249896752
+     ],
+     "width_env_mean": 142.15911364435976,
+     "width_env_mean_ci": [
+      141.54799570586272,
+      142.82682690381938
+     ],
+     "interval_score_env_mean": 186.93229547966442,
+     "interval_score_env_mean_ci": [
+      167.66073498123762,
+      216.53391344664547
+     ],
+     "frac_env_infinite": 0.0
+    }
+   }
+  },
+  "rn_ridge": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.7232578422878655,
+     "coverage_env_mean_ci": [
+      0.6753757904291182,
+      0.7698182506756367
+     ],
+     "coverage_env_min": 0.11111111111111112,
+     "coverage_env_q10": 0.40272727272727277,
+     "env_guarantee_rate": 0.2261904761904762,
+     "env_guarantee_rate_ci": [
+      0.14201420551708555,
+      0.33047086830062683
+     ],
+     "width_env_mean": 111.66194192322935,
+     "width_env_mean_ci": [
+      106.32883591720704,
+      118.36119486939262
+     ],
+     "interval_score_env_mean": 252.79006797648339,
+     "interval_score_env_mean_ci": [
+      217.2910521766068,
+      291.0035204237994
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CQR": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9261283270589001,
+     "coverage_env_mean_ci": [
+      0.8937806088947721,
+      0.951464236110042
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.7993538942026157,
+     "env_guarantee_rate": 0.7976190476190477,
+     "env_guarantee_rate_ci": [
+      0.6958628983363659,
+      0.8774576776791209
+     ],
+     "width_env_mean": 164.91116521893116,
+     "width_env_mean_ci": [
+      160.92138279255477,
+      169.07744078911648
+     ],
+     "interval_score_env_mean": 192.35194815100303,
+     "interval_score_env_mean_ci": [
+      179.79442305500572,
+      211.22061915717566
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CVplus": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.874975228066976,
+     "coverage_env_mean_ci": [
+      0.8336002830363147,
+      0.9120771026865244
+     ],
+     "coverage_env_min": 0.07209302325581395,
+     "coverage_env_q10": 0.6115270935960591,
+     "env_guarantee_rate": 0.6428571428571429,
+     "env_guarantee_rate_ci": [
+      0.5308368961844492,
+      0.7444856900582992
+     ],
+     "width_env_mean": 143.7757930882663,
+     "width_env_mean_ci": [
+      142.20052091638777,
+      145.78823948651112
+     ],
+     "interval_score_env_mean": 193.20245707808448,
+     "interval_score_env_mean_ci": [
+      176.1131964695844,
+      212.34814262179248
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-SCP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.8802837041782985,
+     "coverage_env_mean_ci": [
+      0.8403100426206572,
+      0.9144816169512789
+     ],
+     "coverage_env_min": 0.05813953488372092,
+     "coverage_env_q10": 0.6697241379310345,
+     "env_guarantee_rate": 0.6666666666666666,
+     "env_guarantee_rate_ci": [
+      0.5553820267126957,
+      0.7658146898973088
+     ],
+     "width_env_mean": 155.25737314985605,
+     "width_env_mean_ci": [
+      153.2051963268591,
+      157.4697855393597
+     ],
+     "interval_score_env_mean": 210.75903755212335,
+     "interval_score_env_mean_ci": [
+      188.9860815568247,
+      238.17757755355885
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9316341139562668,
+     "coverage_env_mean_ci": [
+      0.9021855013753363,
+      0.9570198578084791
+     ],
+     "coverage_env_min": 0.301123595505618,
+     "coverage_env_q10": 0.8079065200314218,
+     "env_guarantee_rate": 0.8452380952380952,
+     "env_guarantee_rate_ci": [
+      0.7499023191281586,
+      0.9149406534971806
+     ],
+     "width_env_mean": 184.90132702720976,
+     "width_env_mean_ci": [
+      180.85918528748203,
+      188.99248699764289
+     ],
+     "interval_score_env_mean": 214.9446986533231,
+     "interval_score_env_mean_ci": [
+      199.23467102303687,
+      236.0471211398795
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL-CV": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9206165243006941,
+     "coverage_env_mean_ci": [
+      0.8873200733226018,
+      0.9492215069710688
+     ],
+     "coverage_env_min": 0.2202247191011236,
+     "coverage_env_q10": 0.7290875801037534,
+     "env_guarantee_rate": 0.7857142857142857,
+     "env_guarantee_rate_ci": [
+      0.6826447599579,
+      0.8677758462787001
+     ],
+     "width_env_mean": 171.44490258608033,
+     "width_env_mean_ci": [
+      170.56763024699157,
+      172.2885790088275
+     ],
+     "interval_score_env_mean": 203.79915857630718,
+     "interval_score_env_mean_ci": [
+      189.16263364339073,
+      224.00344507853035
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-SCP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.874579288239529,
+     "coverage_env_mean_ci": [
+      0.8323564379285815,
+      0.9119883400078832
+     ],
+     "coverage_env_min": 0.002325581395348837,
+     "coverage_env_q10": 0.6685555555555556,
+     "env_guarantee_rate": 0.6309523809523809,
+     "env_guarantee_rate_ci": [
+      0.5186641452466931,
+      0.733719249896752
+     ],
+     "width_env_mean": 155.68974750176253,
+     "width_env_mean_ci": [
+      151.23389385851692,
+      160.211201446554
+     ],
+     "interval_score_env_mean": 216.79518012137873,
+     "interval_score_env_mean_ci": [
+      192.07082273463183,
+      247.7012698356856
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-TOL": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9154599729122067,
+     "coverage_env_mean_ci": [
+      0.8784585548161082,
+      0.9460114395760484
+     ],
+     "coverage_env_min": 0.11395348837209303,
+     "coverage_env_q10": 0.7924444444444445,
+     "env_guarantee_rate": 0.7738095238095238,
+     "env_guarantee_rate_ci": [
+      0.669529131699373,
+      0.8579857944829145
+     ],
+     "width_env_mean": 181.529454475289,
+     "width_env_mean_ci": [
+      175.85139762900437,
+      187.35865100392297
+     ],
+     "interval_score_env_mean": 221.34134205155274,
+     "interval_score_env_mean_ci": [
+      203.0549846884068,
+      244.61367283550848
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-TOL-CV": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9279829293648296,
+     "coverage_env_mean_ci": [
+      0.89559149739491,
+      0.9544385548011909
+     ],
+     "coverage_env_min": 0.12134831460674156,
+     "coverage_env_q10": 0.8138035714285714,
+     "env_guarantee_rate": 0.7738095238095238,
+     "env_guarantee_rate_ci": [
+      0.669529131699373,
+      0.8579857944829145
+     ],
+     "width_env_mean": 176.00866636706726,
+     "width_env_mean_ci": [
+      171.62138582751794,
+      180.48238141820218
+     ],
+     "interval_score_env_mean": 207.525646392689,
+     "interval_score_env_mean_ci": [
+      189.91673141412906,
+      232.94928058938066
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-SCP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.8822789663024654,
+     "coverage_env_mean_ci": [
+      0.8428188065762844,
+      0.916340602368931
+     ],
+     "coverage_env_min": 0.06511627906976744,
+     "coverage_env_q10": 0.6727586206896552,
+     "env_guarantee_rate": 0.6904761904761905,
+     "env_guarantee_rate_ci": [
+      0.5802040341227077,
+      0.7868599251723184
+     ],
+     "width_env_mean": 155.94113840728156,
+     "width_env_mean_ci": [
+      153.91648424679911,
+      158.1349131441486
+     ],
+     "interval_score_env_mean": 210.64726555936556,
+     "interval_score_env_mean_ci": [
+      189.09318123237156,
+      237.82077054905312
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-TOL": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9443100671705926,
+     "coverage_env_mean_ci": [
+      0.9181524448630473,
+      0.9664687585818237
+     ],
+     "coverage_env_min": 0.3258426966292135,
+     "coverage_env_q10": 0.856390416339356,
+     "env_guarantee_rate": 0.8690476190476191,
+     "env_guarantee_rate_ci": [
+      0.7777590387260145,
+      0.9327764480883606
+     ],
+     "width_env_mean": 194.20199862633496,
+     "width_env_mean_ci": [
+      191.1599187329692,
+      197.26217646478423
+     ],
+     "interval_score_env_mean": 218.98338915728718,
+     "interval_score_env_mean_ci": [
+      205.51953793850384,
+      237.88699718191944
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-TOL-CV": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.928168441681205,
+     "coverage_env_mean_ci": [
+      0.8977249310215788,
+      0.9544545065330958
+     ],
+     "coverage_env_min": 0.25617977528089886,
+     "coverage_env_q10": 0.7583933475740007,
+     "env_guarantee_rate": 0.7857142857142857,
+     "env_guarantee_rate_ci": [
+      0.6826447599579,
+      0.8677758462787001
+     ],
+     "width_env_mean": 176.00729392577568,
+     "width_env_mean_ci": [
+      174.55785202032467,
+      177.55955887698266
+     ],
+     "interval_score_env_mean": 203.9183843744146,
+     "interval_score_env_mean_ci": [
+      190.81283402616936,
+      221.92092103789244
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-SCP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.8768083211875054,
+     "coverage_env_mean_ci": [
+      0.834717478505859,
+      0.9141107702527731
+     ],
+     "coverage_env_min": 0.002325581395348837,
+     "coverage_env_q10": 0.6742222222222223,
+     "env_guarantee_rate": 0.6309523809523809,
+     "env_guarantee_rate_ci": [
+      0.5186641452466931,
+      0.733719249896752
+     ],
+     "width_env_mean": 156.38034061956827,
+     "width_env_mean_ci": [
+      151.95864871865814,
+      160.87260370462312
+     ],
+     "interval_score_env_mean": 216.58695826660227,
+     "interval_score_env_mean_ci": [
+      192.02394499716635,
+      247.22207098592202
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-TOL": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9337738379356795,
+     "coverage_env_mean_ci": [
+      0.9000042435565364,
+      0.9606110046467365
+     ],
+     "coverage_env_min": 0.12558139534883722,
+     "coverage_env_q10": 0.880857142857143,
+     "env_guarantee_rate": 0.8690476190476191,
+     "env_guarantee_rate_ci": [
+      0.7777590387260145,
+      0.9327764480883606
+     ],
+     "width_env_mean": 193.74570507391758,
+     "width_env_mean_ci": [
+      188.99602916347465,
+      198.5619896356194
+     ],
+     "interval_score_env_mean": 223.7090644909608,
+     "interval_score_env_mean_ci": [
+      208.57636385160515,
+      243.98148348071493
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-TOL-CV": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.9382772876987465,
+     "coverage_env_mean_ci": [
+      0.9087008599385512,
+      0.962062108874096
+     ],
+     "coverage_env_min": 0.15056179775280898,
+     "coverage_env_q10": 0.8296806722689076,
+     "env_guarantee_rate": 0.8333333333333334,
+     "env_guarantee_rate_ci": [
+      0.7362003530914099,
+      0.9057762603441759
+     ],
+     "width_env_mean": 183.10519291160503,
+     "width_env_mean_ci": [
+      178.72376289444517,
+      187.59632967521335
+     ],
+     "interval_score_env_mean": 209.7685567158674,
+     "interval_score_env_mean_ci": [
+      194.1692895843489,
+      232.90323151853076
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.8547336065295769,
+     "coverage_env_mean_ci": [
+      0.8077409031534468,
+      0.8962635477503639
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.5407088122605364,
+     "env_guarantee_rate": 0.6190476190476191,
+     "env_guarantee_rate_ci": [
+      0.506556151693238,
+      0.7228868464768682
+     ],
+     "width_env_mean": 137.0190319893043,
+     "width_env_mean_ci": [
+      135.6482162269321,
+      138.80109409488475
+     ],
+     "interval_score_env_mean": 202.42339791609206,
+     "interval_score_env_mean_ci": [
+      176.7439136585913,
+      238.06045757949596
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "Param2L": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.8332839920973876,
+     "coverage_env_mean_ci": [
+      0.7815005369317274,
+      0.8800540295308252
+     ],
+     "coverage_env_min": 0.06744186046511627,
+     "coverage_env_q10": 0.522821447162936,
+     "env_guarantee_rate": 0.5952380952380952,
+     "env_guarantee_rate_ci": [
+      0.4825300068480819,
+      0.7010291395193295
+     ],
+     "width_env_mean": 133.00444263079658,
+     "width_env_mean_ci": [
+      132.18764936432015,
+      133.7871345207128
+     ],
+     "interval_score_env_mean": 211.43460396632096,
+     "interval_score_env_mean_ci": [
+      182.51105390176744,
+      246.61724155600177
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "QGBM": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.6260825582531998,
+     "coverage_env_mean_ci": [
+      0.5725473658033823,
+      0.6804094449564081
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.259256698357822,
+     "env_guarantee_rate": 0.15476190476190477,
+     "env_guarantee_rate_ci": [
+      0.08505934650281938,
+      0.25009768087184137
+     ],
+     "width_env_mean": 79.26530321621549,
+     "width_env_mean_ci": [
+      76.72460064908128,
+      81.86650765476791
+     ],
+     "interval_score_env_mean": 255.90540716109138,
+     "interval_score_env_mean_ci": [
+      215.54983978563345,
+      303.01704013372347
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CQR": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.7069385508837331,
+     "coverage_env_mean_ci": [
+      0.6546687542877406,
+      0.757471414086884
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.347014820042343,
+     "env_guarantee_rate": 0.25,
+     "env_guarantee_rate_ci": [
+      0.16189497300347014,
+      0.3564158237432018
+     ],
+     "width_env_mean": 94.91232178568987,
+     "width_env_mean_ci": [
+      92.39347401667021,
+      97.59039276975595
+     ],
+     "interval_score_env_mean": 222.45848721292498,
+     "interval_score_env_mean_ci": [
+      190.3208612640931,
+      260.85094423049827
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CVplus": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.6935495320069673,
+     "coverage_env_mean_ci": [
+      0.6355869713796994,
+      0.7480430700396343
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.2714810924369748,
+     "env_guarantee_rate": 0.2261904761904762,
+     "env_guarantee_rate_ci": [
+      0.14201420551708555,
+      0.33047086830062683
+     ],
+     "width_env_mean": 98.37298549430948,
+     "width_env_mean_ci": [
+      96.80212403637006,
+      99.96325297937574
+     ],
+     "interval_score_env_mean": 258.8363451158263,
+     "interval_score_env_mean_ci": [
+      213.49718304674275,
+      311.04360522658544
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-SCP": {
+     "n_env": 84,
+     "n_seeds": 5,
+     "coverage_env_mean": 0.7008112221509091,
+     "coverage_env_mean_ci": [
+      0.6426267887965206,
+      0.7548083015686669
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.25418103448275864,
+     "env_guarantee_rate": 0.25,
+     "env_guarantee_rate_ci": [
+      0.16189497300347014,
+      0.3564158237432018
+     ],
+     "width_env_mean": 99.68198035445218,
+     "width_env_mean_ci": [
+      97.99992794935231,
+      101.38964359452308
+     ],
+     "interval_score_env_mean": 257.9614365222626,
+     "interval_score_env_mean_ci": [
+      212.98485977819726,
+      310.48340579004605
+     ],
+     "frac_env_infinite": 0.0
+    }
+   }
+  }
+ },
  "release_g2f_forward": {
   "lgbm": {
    "absolute": {
@@ -5515,6 +8527,579 @@
      "interval_score_env_mean_ci": [
       151.87347114678943,
       207.58665508643608
+     ],
+     "frac_env_infinite": 0.0
+    }
+   }
+  }
+ },
+ "release_g2f_forward_null": {
+  "null": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.43102907228673726,
+     "coverage_env_mean_ci": [
+      0.27220758492547875,
+      0.5922586693609458
+     ],
+     "coverage_env_min": 0.0,
+     "coverage_env_q10": 0.10158730158730159,
+     "env_guarantee_rate": 0.10526315789473684,
+     "env_guarantee_rate_ci": [
+      0.013012164371777464,
+      0.33137666445676595
+     ],
+     "width_env_mean": 95.42199038901327,
+     "width_env_mean_ci": [
+      91.72143693550854,
+      101.26761294935707
+     ],
+     "interval_score_env_mean": 742.4298686452084,
+     "interval_score_env_mean_ci": [
+      355.4576892758464,
+      1307.2079191445594
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CQR": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9594105576044263,
+     "coverage_env_mean_ci": [
+      0.930277274795054,
+      0.98110513642367
+     ],
+     "coverage_env_min": 0.7492063492063492,
+     "coverage_env_q10": 0.9161504640937957,
+     "env_guarantee_rate": 0.9473684210526315,
+     "env_guarantee_rate_ci": [
+      0.7397193458047858,
+      0.9986683711958205
+     ],
+     "width_env_mean": 177.74106445262387,
+     "width_env_mean_ci": [
+      173.61931609662946,
+      182.52950863772793
+     ],
+     "interval_score_env_mean": 187.3717060359791,
+     "interval_score_env_mean_ci": [
+      179.52935955591488,
+      197.84591185688834
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9158728450832337,
+     "coverage_env_mean_ci": [
+      0.8661284740002536,
+      0.9570410312387341
+     ],
+     "coverage_env_min": 0.6015873015873016,
+     "coverage_env_q10": 0.7820420127015144,
+     "env_guarantee_rate": 0.6842105263157895,
+     "env_guarantee_rate_ci": [
+      0.43449843115384906,
+      0.8742393641270166
+     ],
+     "width_env_mean": 151.64477987913423,
+     "width_env_mean_ci": [
+      151.64477987913423,
+      151.64477987913423
+     ],
+     "interval_score_env_mean": 174.5796026942401,
+     "interval_score_env_mean_ci": [
+      161.29623110918237,
+      191.8748205977538
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9539084178883811,
+     "coverage_env_mean_ci": [
+      0.9231006495516576,
+      0.9783693603525128
+     ],
+     "coverage_env_min": 0.7492063492063492,
+     "coverage_env_q10": 0.8902296042989741,
+     "env_guarantee_rate": 0.8421052631578947,
+     "env_guarantee_rate_ci": [
+      0.6042154487333258,
+      0.9661737509982353
+     ],
+     "width_env_mean": 181.1297435592438,
+     "width_env_mean_ci": [
+      181.1297435592438,
+      181.1297435592438
+     ],
+     "interval_score_env_mean": 193.4019586869356,
+     "interval_score_env_mean_ci": [
+      186.10725657145463,
+      203.37596699469177
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9696319365720072,
+     "coverage_env_mean_ci": [
+      0.9453339802290025,
+      0.9882656860710627
+     ],
+     "coverage_env_min": 0.8063492063492064,
+     "coverage_env_q10": 0.9116267708842207,
+     "env_guarantee_rate": 0.9473684210526315,
+     "env_guarantee_rate_ci": [
+      0.7397193458047858,
+      0.9986683711958205
+     ],
+     "width_env_mean": 183.7834650497363,
+     "width_env_mean_ci": [
+      183.7834650497363,
+      183.7834650497363
+     ],
+     "interval_score_env_mean": 190.92119698834094,
+     "interval_score_env_mean_ci": [
+      186.18761474620462,
+      197.70039328060003
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9764910034935097,
+     "coverage_env_mean_ci": [
+      0.9564963095746066,
+      0.9920103156625601
+     ],
+     "coverage_env_min": 0.8444444444444444,
+     "coverage_env_q10": 0.9286761113825109,
+     "env_guarantee_rate": 0.9473684210526315,
+     "env_guarantee_rate_ci": [
+      0.7397193458047858,
+      0.9986683711958205
+     ],
+     "width_env_mean": 187.70364788962857,
+     "width_env_mean_ci": [
+      187.7036478896285,
+      187.70364788962857
+     ],
+     "interval_score_env_mean": 193.1278582828719,
+     "interval_score_env_mean_ci": [
+      189.34261356773544,
+      198.38608472756331
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9550646901721159,
+     "coverage_env_mean_ci": [
+      0.9278919633423759,
+      0.9785669822672449
+     ],
+     "coverage_env_min": 0.8134831460674157,
+     "coverage_env_q10": 0.8779558652729383,
+     "env_guarantee_rate": 0.7894736842105263,
+     "env_guarantee_rate_ci": [
+      0.5443469181084943,
+      0.9394754622907102
+     ],
+     "width_env_mean": 183.6380646711687,
+     "width_env_mean_ci": [
+      179.70553687650786,
+      187.94544413078575
+     ],
+     "interval_score_env_mean": 195.51537581157868,
+     "interval_score_env_mean_ci": [
+      187.32361658402527,
+      204.8697733773007
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9748132421068304,
+     "coverage_env_mean_ci": [
+      0.9570070271968184,
+      0.9897637437541741
+     ],
+     "coverage_env_min": 0.8820224719101123,
+     "coverage_env_q10": 0.9176949620427881,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 194.55474697104233,
+     "width_env_mean_ci": [
+      190.19878918910703,
+      199.30590833436648
+     ],
+     "interval_score_env_mean": 200.38126261438057,
+     "interval_score_env_mean_ci": [
+      194.5286295052111,
+      206.6760065265836
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9875881744190856,
+     "coverage_env_mean_ci": [
+      0.9764186342022104,
+      0.9964494785242943
+     ],
+     "coverage_env_min": 0.9269841269841269,
+     "coverage_env_q10": 0.9491744015632632,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8235330881930346,
+      1.0
+     ],
+     "width_env_mean": 202.98630828088363,
+     "width_env_mean_ci": [
+      198.38496474926362,
+      208.01906567725206
+     ],
+     "interval_score_env_mean": 205.22019510620044,
+     "interval_score_env_mean_ci": [
+      200.30609199060305,
+      210.55085232930784
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9551838005704527,
+     "coverage_env_mean_ci": [
+      0.924770096511815,
+      0.9791215892526335
+     ],
+     "coverage_env_min": 0.7507936507936508,
+     "coverage_env_q10": 0.8980850024425988,
+     "env_guarantee_rate": 0.8947368421052632,
+     "env_guarantee_rate_ci": [
+      0.668623335543234,
+      0.9869878356282226
+     ],
+     "width_env_mean": 182.64766678433944,
+     "width_env_mean_ci": [
+      182.445294493184,
+      182.84622467850954
+     ],
+     "interval_score_env_mean": 194.28943704646076,
+     "interval_score_env_mean_ci": [
+      187.35192840532088,
+      203.79944737457055
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9828521782828712,
+     "coverage_env_mean_ci": [
+      0.9682413343764517,
+      0.9937633333475748
+     ],
+     "coverage_env_min": 0.8825396825396824,
+     "coverage_env_q10": 0.9518124084025403,
+     "env_guarantee_rate": 0.9473684210526315,
+     "env_guarantee_rate_ci": [
+      0.7397193458047858,
+      0.9986683711958205
+     ],
+     "width_env_mean": 209.45150671628647,
+     "width_env_mean_ci": [
+      209.13613150941057,
+      209.84228913247267
+     ],
+     "interval_score_env_mean": 213.17798877879767,
+     "interval_score_env_mean_ci": [
+      210.59042906272583,
+      216.84346292502656
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9778504138890601,
+     "coverage_env_mean_ci": [
+      0.958403603359691,
+      0.9926439773457191
+     ],
+     "coverage_env_min": 0.8476190476190476,
+     "coverage_env_q10": 0.9412603810454323,
+     "env_guarantee_rate": 0.9473684210526315,
+     "env_guarantee_rate_ci": [
+      0.7397193458047858,
+      0.9986683711958205
+     ],
+     "width_env_mean": 190.2015417200631,
+     "width_env_mean_ci": [
+      189.31853455834892,
+      191.14219055568847
+     ],
+     "interval_score_env_mean": 194.96946847877464,
+     "interval_score_env_mean_ci": [
+      191.36721684801202,
+      199.71224085011366
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9558815031710547,
+     "coverage_env_mean_ci": [
+      0.9289186495052052,
+      0.9791758761545886
+     ],
+     "coverage_env_min": 0.8157303370786517,
+     "coverage_env_q10": 0.8782733255903987,
+     "env_guarantee_rate": 0.7894736842105263,
+     "env_guarantee_rate_ci": [
+      0.5443469181084943,
+      0.9394754622907102
+     ],
+     "width_env_mean": 184.8029049805856,
+     "width_env_mean_ci": [
+      180.80819580740632,
+      189.19177382990657
+     ],
+     "interval_score_env_mean": 196.19621305501846,
+     "interval_score_env_mean_ci": [
+      188.18786588397236,
+      205.34564048827625
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-TOL": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9857438775532958,
+     "coverage_env_mean_ci": [
+      0.9741701088980492,
+      0.9952042921991116
+     ],
+     "coverage_env_min": 0.9179775280898876,
+     "coverage_env_q10": 0.9550448585231193,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8235330881930346,
+      1.0
+     ],
+     "width_env_mean": 215.75366796230733,
+     "width_env_mean_ci": [
+      210.94500486058988,
+      221.01404504606504
+     ],
+     "interval_score_env_mean": 219.00998812580437,
+     "interval_score_env_mean_ci": [
+      213.56067770754203,
+      224.7370072422646
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-TOL-CV": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.989122559295057,
+     "coverage_env_mean_ci": [
+      0.9786210041630267,
+      0.9975008361454788
+     ],
+     "coverage_env_min": 0.9317460317460317,
+     "coverage_env_q10": 0.9617879824132878,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8235330881930346,
+      1.0
+     ],
+     "width_env_mean": 205.1030793862225,
+     "width_env_mean_ci": [
+      200.1900959478198,
+      210.40867650871542
+     ],
+     "interval_score_env_mean": 207.15366345158864,
+     "interval_score_env_mean_ci": [
+      202.02977038313176,
+      212.56285991865153
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8811753166068679,
+     "coverage_env_mean_ci": [
+      0.792723167146445,
+      0.948088604634921
+     ],
+     "coverage_env_min": 0.3333333333333333,
+     "coverage_env_q10": 0.6992408557625949,
+     "env_guarantee_rate": 0.6842105263157895,
+     "env_guarantee_rate_ci": [
+      0.43449843115384906,
+      0.8742393641270166
+     ],
+     "width_env_mean": 139.77530138773406,
+     "width_env_mean_ci": [
+      135.52567324770158,
+      145.926634160249
+     ],
+     "interval_score_env_mean": 175.6356205153378,
+     "interval_score_env_mean_ci": [
+      151.87793169206319,
+      207.57496820003155
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "Param2L": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.9099177217423572,
+     "coverage_env_mean_ci": [
+      0.857703852641949,
+      0.9534292490253689
+     ],
+     "coverage_env_min": 0.573015873015873,
+     "coverage_env_q10": 0.7802442598925257,
+     "env_guarantee_rate": 0.631578947368421,
+     "env_guarantee_rate_ci": [
+      0.38357792331440527,
+      0.8371141278449004
+     ],
+     "width_env_mean": 148.54624789830123,
+     "width_env_mean_ci": [
+      148.54624789830123,
+      148.54624789830123
+     ],
+     "interval_score_env_mean": 174.17184458470388,
+     "interval_score_env_mean_ci": [
+      159.64794569716926,
+      192.88575368899717
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "QGBM": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.5753801156735752,
+     "coverage_env_mean_ci": [
+      0.4582363430080731,
+      0.6901892313716257
+     ],
+     "coverage_env_min": 0.06825396825396826,
+     "coverage_env_q10": 0.240399127955727,
+     "env_guarantee_rate": 0.15789473684210525,
+     "env_guarantee_rate_ci": [
+      0.03382624900176467,
+      0.3957845512666743
+     ],
+     "width_env_mean": 82.36928165746805,
+     "width_env_mean_ci": [
+      76.24534264715751,
+      89.61008946579786
+     ],
+     "interval_score_env_mean": 264.9511847187231,
+     "interval_score_env_mean_ci": [
+      193.7124098194778,
+      347.77925725085737
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CQR": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.674141488365805,
+     "coverage_env_mean_ci": [
+      0.5612998241369987,
+      0.7816307048541395
+     ],
+     "coverage_env_min": 0.10634920634920635,
+     "coverage_env_q10": 0.33823578735535803,
+     "env_guarantee_rate": 0.2631578947368421,
+     "env_guarantee_rate_ci": [
+      0.09146578490766653,
+      0.5120293453458726
+     ],
+     "width_env_mean": 97.2156415463827,
+     "width_env_mean_ci": [
+      91.23104992011245,
+      104.91786313230914
+     ],
+     "interval_score_env_mean": 227.41224840124596,
+     "interval_score_env_mean_ci": [
+      171.61650484388605,
+      293.6252821151277
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CVplus": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8911562974373104,
+     "coverage_env_mean_ci": [
+      0.8324277605179269,
+      0.9399893654159993
+     ],
+     "coverage_env_min": 0.5079365079365079,
+     "coverage_env_q10": 0.7741768441621886,
+     "env_guarantee_rate": 0.5263157894736842,
+     "env_guarantee_rate_ci": [
+      0.2886432479169988,
+      0.7555253105338039
+     ],
+     "width_env_mean": 141.136060299833,
+     "width_env_mean_ci": [
+      141.136060299833,
+      141.136060299833
+     ],
+     "interval_score_env_mean": 173.98175695679137,
+     "interval_score_env_mean_ci": [
+      156.07497705481777,
+      196.76197727898452
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-SCP": {
+     "n_env": 19,
+     "n_seeds": 10,
+     "coverage_env_mean": 0.8913294100980393,
+     "coverage_env_mean_ci": [
+      0.832933201071462,
+      0.940723928493706
+     ],
+     "coverage_env_min": 0.5111111111111111,
+     "coverage_env_q10": 0.7654225696140694,
+     "env_guarantee_rate": 0.5789473684210527,
+     "env_guarantee_rate_ci": [
+      0.3349978440117354,
+      0.7974785610228372
+     ],
+     "width_env_mean": 141.19515936439055,
+     "width_env_mean_ci": [
+      141.19515936439055,
+      141.19515936439055
+     ],
+     "interval_score_env_mean": 174.0154018188717,
+     "interval_score_env_mean_ci": [
+      156.12507488400198,
+      196.72201108272074
      ],
      "frac_env_infinite": 0.0
     }
@@ -8041,6 +11626,579 @@
      "interval_score_env_mean_ci": [
       4514.52304021737,
       5809.304140053703
+     ],
+     "frac_env_infinite": 0.0
+    }
+   }
+  }
+ },
+ "release_soynam_loeo_null": {
+  "null": {
+   "absolute": {
+    "BayesRidge": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.4836901089807814,
+     "coverage_env_mean_ci": [
+      0.32631511022294696,
+      0.6485590981003997
+     ],
+     "coverage_env_min": 0.000782625709254549,
+     "coverage_env_q10": 0.001252376315667455,
+     "env_guarantee_rate": 0.16666666666666666,
+     "env_guarantee_rate_ci": [
+      0.035785083121574676,
+      0.41417749139477406
+     ],
+     "width_env_mean": 2980.4732053038892,
+     "width_env_mean_ci": [
+      2581.524344152682,
+      3473.861807987023
+     ],
+     "interval_score_env_mean": 15179.915596418225,
+     "interval_score_env_mean_ci": [
+      8704.837597612413,
+      22692.1129540803
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-CQR": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 1.0,
+     "coverage_env_mean_ci": [
+      1.0,
+      1.0
+     ],
+     "coverage_env_min": 1.0,
+     "coverage_env_q10": 1.0,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": Infinity,
+     "width_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "interval_score_env_mean": Infinity,
+     "interval_score_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "frac_env_infinite": 1.0
+    },
+    "E-CVplus": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.9474753829043411,
+     "coverage_env_mean_ci": [
+      0.9149517578537333,
+      0.9757849955991716
+     ],
+     "coverage_env_min": 0.7633372274143302,
+     "coverage_env_q10": 0.8362988921396528,
+     "env_guarantee_rate": 0.8333333333333334,
+     "env_guarantee_rate_ci": [
+      0.5858225086052259,
+      0.9642149168784253
+     ],
+     "width_env_mean": 4163.822721008738,
+     "width_env_mean_ci": [
+      4141.021073068057,
+      4188.749183869448
+     ],
+     "interval_score_env_mean": 4489.696792274355,
+     "interval_score_env_mean_ci": [
+      4312.545399411345,
+      4701.481245893423
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "E-SCP": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 1.0,
+     "coverage_env_mean_ci": [
+      1.0,
+      1.0
+     ],
+     "coverage_env_min": 1.0,
+     "coverage_env_q10": 1.0,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": Infinity,
+     "width_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "interval_score_env_mean": Infinity,
+     "interval_score_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "frac_env_infinite": 1.0
+    },
+    "E-TOL": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 1.0,
+     "coverage_env_mean_ci": [
+      1.0,
+      1.0
+     ],
+     "coverage_env_min": 1.0,
+     "coverage_env_q10": 1.0,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": Infinity,
+     "width_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "interval_score_env_mean": Infinity,
+     "interval_score_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "frac_env_infinite": 1.0
+    },
+    "E-TOL-CV": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.9781682383072806,
+     "coverage_env_mean_ci": [
+      0.9659613177511972,
+      0.9889168388098893
+     ],
+     "coverage_env_min": 0.9148169781931464,
+     "coverage_env_q10": 0.9405444858489114,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": 4640.123419340758,
+     "width_env_mean_ci": [
+      4584.0349084635245,
+      4698.929297475568
+     ],
+     "interval_score_env_mean": 4754.956110303316,
+     "interval_score_env_mean_ci": [
+      4662.524088999724,
+      4862.584165091614
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EN-SCP": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 1.0,
+     "coverage_env_mean_ci": [
+      1.0,
+      1.0
+     ],
+     "coverage_env_min": 1.0,
+     "coverage_env_q10": 1.0,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": Infinity,
+     "width_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "interval_score_env_mean": Infinity,
+     "interval_score_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "frac_env_infinite": 1.0
+    },
+    "EN-TOL": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 1.0,
+     "coverage_env_mean_ci": [
+      1.0,
+      1.0
+     ],
+     "coverage_env_min": 1.0,
+     "coverage_env_q10": 1.0,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": Infinity,
+     "width_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "interval_score_env_mean": Infinity,
+     "interval_score_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "frac_env_infinite": 1.0
+    },
+    "EN-TOL-CV": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.9904717855277835,
+     "coverage_env_mean_ci": [
+      0.9733344200155661,
+      0.9996065592277938
+     ],
+     "coverage_env_min": 0.8510825043885313,
+     "coverage_env_q10": 0.9938538828103101,
+     "env_guarantee_rate": 0.9444444444444444,
+     "env_guarantee_rate_ci": [
+      0.7270564003266314,
+      0.9985944438326306
+     ],
+     "width_env_mean": 6821.1677536360185,
+     "width_env_mean_ci": [
+      6054.138219682017,
+      7758.522766233726
+     ],
+     "interval_score_env_mean": 6889.517736629172,
+     "interval_score_env_mean_ci": [
+      6166.70533116042,
+      7796.738670949628
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EW-SCP": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 1.0,
+     "coverage_env_mean_ci": [
+      1.0,
+      1.0
+     ],
+     "coverage_env_min": 1.0,
+     "coverage_env_q10": 1.0,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": Infinity,
+     "width_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "interval_score_env_mean": Infinity,
+     "interval_score_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "frac_env_infinite": 1.0
+    },
+    "EW-TOL": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 1.0,
+     "coverage_env_mean_ci": [
+      1.0,
+      1.0
+     ],
+     "coverage_env_min": 1.0,
+     "coverage_env_q10": 1.0,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": Infinity,
+     "width_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "interval_score_env_mean": Infinity,
+     "interval_score_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "frac_env_infinite": 1.0
+    },
+    "EW-TOL-CV": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.9781682383072806,
+     "coverage_env_mean_ci": [
+      0.9659613177511972,
+      0.9889168388098893
+     ],
+     "coverage_env_min": 0.9148169781931464,
+     "coverage_env_q10": 0.9405444858489114,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": 4640.123419340758,
+     "width_env_mean_ci": [
+      4584.0349084635245,
+      4698.929297475568
+     ],
+     "interval_score_env_mean": 4754.956110303316,
+     "interval_score_env_mean_ci": [
+      4662.524088999724,
+      4862.584165091614
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "EWN-SCP": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 1.0,
+     "coverage_env_mean_ci": [
+      1.0,
+      1.0
+     ],
+     "coverage_env_min": 1.0,
+     "coverage_env_q10": 1.0,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": Infinity,
+     "width_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "interval_score_env_mean": Infinity,
+     "interval_score_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "frac_env_infinite": 1.0
+    },
+    "EWN-TOL": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 1.0,
+     "coverage_env_mean_ci": [
+      1.0,
+      1.0
+     ],
+     "coverage_env_min": 1.0,
+     "coverage_env_q10": 1.0,
+     "env_guarantee_rate": 1.0,
+     "env_guarantee_rate_ci": [
+      0.8146980318621477,
+      1.0
+     ],
+     "width_env_mean": Infinity,
+     "width_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "interval_score_env_mean": Infinity,
+     "interval_score_env_mean_ci": [
+      Infinity,
+      Infinity
+     ],
+     "frac_env_infinite": 1.0
+    },
+    "EWN-TOL-CV": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.9904717855277835,
+     "coverage_env_mean_ci": [
+      0.9733344200155661,
+      0.9996065592277938
+     ],
+     "coverage_env_min": 0.8510825043885313,
+     "coverage_env_q10": 0.9938538828103101,
+     "env_guarantee_rate": 0.9444444444444444,
+     "env_guarantee_rate_ci": [
+      0.7270564003266314,
+      0.9985944438326306
+     ],
+     "width_env_mean": 6821.1677536360185,
+     "width_env_mean_ci": [
+      6054.138219682017,
+      7758.522766233726
+     ],
+     "interval_score_env_mean": 6889.517736629172,
+     "interval_score_env_mean_ci": [
+      6166.70533116042,
+      7796.738670949628
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "LMM-SEP": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.8843337233895139,
+     "coverage_env_mean_ci": [
+      0.8107323153452749,
+      0.949565798113332
+     ],
+     "coverage_env_min": 0.478,
+     "coverage_env_q10": 0.6632377564065565,
+     "env_guarantee_rate": 0.7222222222222222,
+     "env_guarantee_rate_ci": [
+      0.46519803441694385,
+      0.9030507874744406
+     ],
+     "width_env_mean": 4110.405182212973,
+     "width_env_mean_ci": [
+      3981.908136545157,
+      4239.006900162973
+     ],
+     "interval_score_env_mean": 5099.553808502073,
+     "interval_score_env_mean_ci": [
+      4512.7799451287365,
+      5814.970106692935
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "Param2L": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.9055562261600684,
+     "coverage_env_mean_ci": [
+      0.8527844176254418,
+      0.9520174577628873
+     ],
+     "coverage_env_min": 0.6293808411214954,
+     "coverage_env_q10": 0.7266117573629803,
+     "env_guarantee_rate": 0.7777777777777778,
+     "env_guarantee_rate_ci": [
+      0.5236272342635198,
+      0.9359079522823335
+     ],
+     "width_env_mean": 3691.2896849293547,
+     "width_env_mean_ci": [
+      3656.7030474893663,
+      3724.709981229021
+     ],
+     "interval_score_env_mean": 4365.381334677866,
+     "interval_score_env_mean_ci": [
+      4024.7873033477226,
+      4758.461045919714
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "QGBM": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.5255318424530366,
+     "coverage_env_mean_ci": [
+      0.36744832841997155,
+      0.6791693473289877
+     ],
+     "coverage_env_min": 0.02267860619038349,
+     "coverage_env_q10": 0.03126978193146417,
+     "env_guarantee_rate": 0.05555555555555555,
+     "env_guarantee_rate_ci": [
+      0.0014055561673694222,
+      0.27294359967336845
+     ],
+     "width_env_mean": 2021.664951817934,
+     "width_env_mean_ci": [
+      1841.0681634085895,
+      2209.4445234922423
+     ],
+     "interval_score_env_mean": 9791.275766787012,
+     "interval_score_env_mean_ci": [
+      6254.178367277048,
+      13658.541606440114
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CQR": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.5549296598179089,
+     "coverage_env_mean_ci": [
+      0.4006382756311731,
+      0.7086868269843114
+     ],
+     "coverage_env_min": 0.0322,
+     "coverage_env_q10": 0.03771205950719749,
+     "env_guarantee_rate": 0.05555555555555555,
+     "env_guarantee_rate_ci": [
+      0.0014055561673694222,
+      0.27294359967336845
+     ],
+     "width_env_mean": 2169.512797382345,
+     "width_env_mean_ci": [
+      1981.2968370479139,
+      2367.0994593592654
+     ],
+     "interval_score_env_mean": 9186.785773058344,
+     "interval_score_env_mean_ci": [
+      5924.667928306874,
+      12807.366111155108
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-CVplus": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.8899211673178952,
+     "coverage_env_mean_ci": [
+      0.8322457754081929,
+      0.9415637067363014
+     ],
+     "coverage_env_min": 0.5735981308411215,
+     "coverage_env_q10": 0.7018199258825824,
+     "env_guarantee_rate": 0.6111111111111112,
+     "env_guarantee_rate_ci": [
+      0.3574512058930626,
+      0.8270141452102482
+     ],
+     "width_env_mean": 3540.0265882309363,
+     "width_env_mean_ci": [
+      3510.7473500813076,
+      3566.8916805318877
+     ],
+     "interval_score_env_mean": 4359.465595641518,
+     "interval_score_env_mean_ci": [
+      3946.4975496998904,
+      4836.956759011041
+     ],
+     "frac_env_infinite": 0.0
+    },
+    "R-SCP": {
+     "n_env": 18,
+     "n_seeds": 2,
+     "coverage_env_mean": 0.889456237814626,
+     "coverage_env_mean_ci": [
+      0.831748179274259,
+      0.9411844604071752
+     ],
+     "coverage_env_min": 0.5782710280373832,
+     "coverage_env_q10": 0.7026265769455822,
+     "env_guarantee_rate": 0.6111111111111112,
+     "env_guarantee_rate_ci": [
+      0.3574512058930626,
+      0.8270141452102482
+     ],
+     "width_env_mean": 3538.1200047399657,
+     "width_env_mean_ci": [
+      3510.6656896152176,
+      3564.048103007773
+     ],
+     "interval_score_env_mean": 4355.979013720872,
+     "interval_score_env_mean_ci": [
+      3945.2989002940512,
+      4825.843841021596
      ],
      "frac_env_infinite": 0.0
     }

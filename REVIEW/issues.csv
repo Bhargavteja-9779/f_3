@@ -1,0 +1,145 @@
+id,round,severity,summary,status,fix_commit,evidence_file,needs_experiment
+R00-1,1,FATAL,"Mandatory items missing: authors/affiliations, CRediT contributions, funding, code repository/DOI in data availability (placeholders) - desk return",open,,REVIEW/review_R00.md,no
+R00-2,1,FATAL,"Predictors have no skill vs a constant (G2F RMSE 55.3 ridge vs 44.2 constant; SoyNAM 1108 vs 1140, LMM 1215); genotype-free naive tolerance interval matches/beats E-TOL/E-TOL-CV (G2F 95%/188 vs 84%/175, 74%/170; SoyNAM 94%/4668 vs 94%/4810); add null predictor and naive-interval baselines",open,,REVIEW/review_R00.md,yes
+R00-3,1,MAJOR,"G2F yield unit unverified (Ismean.x, assumed bu/ac); results reported in 'yield/trait units' - confirm and convert to Mg/ha",open,,REVIEW/review_R00.md,no
+R00-4,1,MAJOR,AI statement asserts human verification but AUTHOR_VERIFICATION_CHECKLIST entirely unticked; references flagged unverified,open,,REVIEW/review_R00.md,no
+R00-5,1,MODERATE,'Frozen code' claim contradicted: 23 confirmatory SoyNAM accesses at 23 commits with src/gxecp/models.py changes; document runs and show identity,open,,REVIEW/review_R00.md,no
+R00-6,1,MODERATE,Novelty overstated: env-level conformal = Dunn 2023/Lee 2026; E-TOL = standard PAC order statistic; temper priority claims,open,,REVIEW/review_R00.md,no
+R00-7,1,MINOR,Contribution-to-field statement and specialty section missing,open,,REVIEW/review_R00.md,no
+R00-8,1,MINOR,"Declare possible overlap with sibling projects (f_1,f_2,f_4) mentioned in checklist",open,,REVIEW/review_R00.md,no
+R00-9,1,MINOR,Data availability lacks NASA POWER coordinates/access date and exact G2F files,open,,REVIEW/review_R00.md,no
+R00-10,1,MINOR,Not on Frontiers template,open,,REVIEW/review_R00.md,no
+R01-1,1,MAJOR,Primary target (absolute yield) irrelevant to selection; recommended E-TOL-CV intervals uninformatively wide by own rule (G2F 170 vs 80; SoyNAM 4810 vs 2170 kg/ha); decision analysis selects zero hybrids,open,,REVIEW/review_R01.md,yes
+R01-2,1,MAJOR,"SoyNAM predictor non-genomic: ridge penalty at grid max in 90/90 folds, within-env r 0.08, RMSE 1108 > test SD 1085; 100-PC truncation in NAM panel; external validation does not test GP intervals",open,,REVIEW/review_R01.md,yes
+R01-3,1,MAJOR,Records are entry means (Ismean.x; SoyNAM duplicates averaged) not plots; final limitation inverted; G2F yield unit unverified ('yield units'); no h2/replication/subset selection reported,open,,REVIEW/review_R01.md,no
+R01-4,1,MAJOR,"LMM-SEP comparator misspecified (homoscedastic residual, no year, no residual GxE) and targets marginal not per-env coverage; need heterogeneous-variance LMM and model-based (alpha,delta) interval",open,,REVIEW/review_R01.md,yes
+R01-5,1,MAJOR,"Headline per-env result variant-selected (abstract uses E-TOL 84% not pre-registered E-TOL-CV 74% = 14/19 vs LMM 13/19); E-CQR (0.95 rate, best score) never discussed",open,,REVIEW/review_R01.md,no
+R01-6,1,MODERATE,Check-informed reveal assumes random entries; real checks/early entries non-exchangeable; no full LMM refit competitor,open,,REVIEW/review_R01.md,yes
+R01-7,1,MODERATE,Year-shift explanation untested; single forward year; SoyNAM LOEO is not a new-year design; add leave-one-year-out,open,,REVIEW/review_R01.md,yes
+R01-8,1,MODERATE,No variance components/h2/GxE share reported or linked to interval width,open,,REVIEW/review_R01.md,no
+R02-1,1,MAJOR,"Claim that per-environment tolerance guarantee not applied at environment level is false: Duchi et al. 2024 (alpha,delta)-coverage; Park et al. 2022 PAC meta-learning; authors' own novelty map concedes",open,,REVIEW/review_R02.md,no
+R02-2,1,MAJOR,Guarantee mis-described: E-TOL is marginal not training-conditional/tolerance; E-TOL-CV (OOF thresholds around full fit) has no guarantee; E-CVplus pooling validity only asymptotic,open,,REVIEW/review_R02.md,no
+R02-3,1,MAJOR,"Check-informed intervals anticipated (Fisch et al. 2021; Park et al. 2022; Mallick 2026; Duchi 2024); invariance proposition elementary, E15 cannot fail; Amendment 3 post hoc novelty-driven, undisclosed",open,,REVIEW/review_R02.md,no
+R02-4,1,MAJOR,"Missing related work incl. items in authors' own matrix: Melki 2023, potato CQR 2026, ProtCOVER, Allohibi/Shahbazi 2026, Ding 2023, possible FPS 2026 conformal-GP sesame paper",open,,REVIEW/review_R02.md,no
+R02-5,1,MODERATE,Row-level undercoverage predictable from residual ICC; present as quantification with analytic expectation,open,,REVIEW/review_R02.md,no
+R02-6,1,MODERATE,Enviromic weighting is a direct port with pre-predicted null result; demote to supplement,open,,REVIEW/review_R02.md,no
+R03-1,1,MAJOR,"19 G2F test environments share one year shift and one calibration threshold; Clopper-Pearson/bootstrap CIs assume independence; effective n for new-year claim is 1; need leave-one-year-out (G2F, SoyNAM) and two-level bootstrap",open,,REVIEW/review_R03.md,yes
+R03-2,1,MAJOR,H2 failure criterion (CP upper <0.90) cannot fail unless rate <=68% at n=19 (observed primary 74%); no power analysis; 'did not differ'/'statistically indistinguishable' used as equivalence,open,,REVIEW/review_R03.md,no
+R03-3,1,MAJOR,"Abstract reports the best-performing variant per predictor (E-TOL 84% for ridge, E-TOL-CV 100% for LGBM, LMM-E-TOL-CV 95%) instead of pre-registered primary E-TOL-CV (74%, CI 49-91%)",open,,REVIEW/review_R03.md,no
+R03-4,1,MAJOR,"Pre-registered primary test E-TOL-CV vs LMM-SEP per-env coverage on locked G2F (HL 0.02, Holm p=0.36) computed but unreported, while significant SoyNAM analogue is reported; full statistics table not in Supplement",open,,REVIEW/review_R03.md,no
+R03-5,1,MODERATE,"env_guarantee_rate thresholds seed-averaged coverage, not the per-realisation event of the guarantee; per-seed rate ranges 0.74-0.95 for E-TOL and is not shown",open,,REVIEW/review_R03.md,no
+R03-6,1,MODERATE,Holm only within small families; dozens of uncorrected secondary p-values used for claims (e.g. distance rho=-0.26 p=0.04 as warning flag),open,,REVIEW/review_R03.md,no
+R03-7,1,MODERATE,SoyNAM LOEO keeps same-year environments in training (no new-year test) and its ridge penalty is at grid edge in 90/90 folds (within-env r 0.08); cannot confirm G2F new-year result,open,,REVIEW/review_R03.md,yes
+R03-8,1,MAJOR,Responses are entry means (G2F Ismean.x; SoyNAM duplicates averaged) but manuscript says plot-level and Limitations claims plot-level evaluation; replication and h2 not reported,open,,REVIEW/review_R03.md,no
+R03-9,1,MINOR,Infinite intervals shown as coverage 1.00 in Table 2,open,,REVIEW/review_R03.md,no
+R03-10,1,MINOR,Hodges-Lehmann estimates diverge from mean differences (e.g. 2.6 vs 28.1); report both,open,,REVIEW/review_R03.md,no
+R03-11,1,MINOR,G2F yield unit not stated ('yield units'; bu/acre unverified),open,,REVIEW/review_R03.md,no
+R04-1,1,MAJOR,"The check-informed ""guarantee carries over unchanged"" claim is false for the implemented estimator",open,,REVIEW/review_R04.md,
+R04-2,1,MAJOR,"The E15 ""shift-invariance"" simulation is a tautology, and it is post hoc, not pre-registered as the manuscript implies",open,,REVIEW/review_R04.md,
+R04-3,1,MAJOR,"The reveal is uniformly random in code but motivated as ""checks"" or ""early-harvested entries""",open,,REVIEW/review_R04.md,
+R04-4,1,MAJOR,"The LMM-SEP baseline is a homoscedastic, single-variance model, yet the text calls it ""correctly specified""",open,,REVIEW/review_R04.md,
+R04-5,1,MODERATE,"""CHK-E-CVplus"" and ""CHK-R-CVplus"" are not CV+",open,,REVIEW/review_R04.md,
+R04-6,1,MODERATE,"Calibration environments are used to tune the predictor of the ""exact"" split methods",open,,REVIEW/review_R04.md,
+R04-7,1,MODERATE,"The quantile-boosting baselines are not tuned, contradicting Methods 2.3",open,,REVIEW/review_R04.md,
+R04-8,1,MODERATE,"The per-environment ""guarantee rate"" and its CI do not estimate the quantity that the theorem bounds",open,,REVIEW/review_R04.md,
+R04-9,1,MODERATE,"The weighted variants are described as weighted conformal prediction, but the weights are not likelihood ratios, and the bandwidth rule uses δ for the marginal (SCP) variants",open,,REVIEW/review_R04.md,
+R04-10,1,MINOR,"Calibration units for E-SCP and E-TOL are environments, not the site-year groups used for splitting. The duplicate-weather 2015 trial pairs therefore count as two exchangeable units (`pipeline.py:152-155`; `conformal.py:40-57`).",open,,REVIEW/review_R04.md,
+R04-11,1,MINOR,"""Plot"" is used throughout, but the response is `Ismean.x`, a hybrid × environment record mean (`data/DATASETS.md:13`), so coverage is of entry means, not plots. The G2F unit (bu/ac) is still unverified.",open,,REVIEW/review_R04.md,
+R04-12,1,MINOR,"The centred target subtracts the test environment's own observed mean (`pipeline.py:49-52`), an oracle quantity that is unavailable before harvest. Say so wherever centred-yield intervals are recommended for ranking.",open,,REVIEW/review_R04.md,
+R04-13,1,MINOR,"Release runs are described as ""frozen code"", but the 23 `release_soynam_loeo` accesses span 23 commits. `src/gxecp/models.py` (ridge-path tuning, thread count) and `run_all.py` changed between the first and last access (`results/test_access_log.csv`; `git diff eb31e20 9716cae -- src`). `tests/test_ridge_path.py` checks that the changes are numerically neutral, but this should be disclosed.",open,,REVIEW/review_R04.md,
+R04-14,1,MINOR,"No unit tests cover `pipeline_reveal.py`, `pipeline_lmmbase.py`, the CV variants, or the coverage of E-TOL-CV. `tests/` covers only the conformal helpers.",open,,REVIEW/review_R04.md,
+R04-15,1,MINOR,"In `pipeline.py:138`, `thr_n` does not depend on the test environment but is recomputed inside the loop. This is cosmetic only.",open,,REVIEW/review_R04.md,
+R04-16,1,MINOR,"The infinite intervals of E-SCP and E-TOL on SoyNAM are counted as ""Env. rate 1.00 [0.81, 1.00]"" in Table 2 (`tables/table2_main.csv`). Show them as ""n/a (∞)"" rather than as coverage.",open,,REVIEW/review_R04.md,
+R05-1,1,FATAL,"Leave-one-year-out with authors' pipeline: E-TOL-CV per-env rate 0.905/0.714/0.696/0.737 for 2014/15/16/17, pooled 64/84=0.76 (CI 0.66-0.85) -> pre-registered H2 failure rule met for new years; guarantee rests on one test year",open,,REVIEW/review_R05.md,yes
+R05-2,1,MAJOR,"SoyNAM is not a valid external test: LOEO not forward (pre-defined forward split unreported), predictor has no genomic skill (penalty at grid edge 90/90, within-env r 0.08, centred R2~0.02), E-TOL-CV = max of 17 thresholds, EC at assumed coordinates",open,,REVIEW/review_R05.md,yes
+R05-3,1,MAJOR,"Records are hybrid/line x environment means (Ismean, 1 record per entry-env), not plots; replication, adjustment, heritability and G2F units undescribed/unverified",open,,REVIEW/review_R05.md,no
+R05-4,1,MAJOR,"Per-environment coverage is driven by the environment-mean error (Spearman |offset| vs coverage -0.72; all 2017 failures are offsets +68 to +113); genotype dimension irrelevant to the guarantee, CV00 claims misleading",open,,REVIEW/review_R05.md,no
+R05-5,1,MODERATE,Year subgroup heterogeneity unreported: dev-CV E-TOL-CV rate 0.95/0.95/0.78 for 2014/15/16,open,,REVIEW/review_R05.md,no
+R05-6,1,MODERATE,'About 30 environments suffice' derived from same-year random folds; not valid for new years (LOYO fails with 42-44 envs),open,,REVIEW/review_R05.md,yes
+R05-7,1,MODERATE,"Enviromic-distance and H3 null underpowered (19 envs) and confounded by EC quality (assumed SoyNAM coordinates, imputation)",open,,REVIEW/review_R05.md,no
+R05-8,1,MINOR,G2F EC missing values imputed with mean over all 84 environments including 2017 test,open,,REVIEW/review_R05.md,no
+R05-9,1,MINOR,SoyNAM release accessed ~23 times across many commits; disclose that src was unchanged,open,,REVIEW/review_R05.md,no
+R05-10,1,MINOR,Small environments (n=5 dev; 17-23 test) make the >=0.90 indicator coarse; sensitivity excluding n<30,open,,REVIEW/review_R05.md,no
+R05-11,1,MINOR,SoyNAM year imbalance (2 envs in 2011) and NE_2013 exclusion not discussed,open,,REVIEW/review_R05.md,no
+R05-12,1,MINOR,Treatment of 11 reciprocal-cross hybrid pairs with identical genotypes not stated,open,,REVIEW/review_R05.md,no
+R06-1,1,MAJOR,"The proposed intervals are uninformatively wide by the paper's own pre-registered rule, and no decision use is demonstrated",open,,REVIEW/review_R06.md,
+R06-2,1,MAJOR,"The simplest baselines are competitive, so the cost-benefit case for the conformal layer is not made",open,,REVIEW/review_R06.md,
+R06-3,1,MODERATE,No compute or memory reporting in the manuscript,open,,REVIEW/review_R06.md,
+R06-4,1,MODERATE,"The split methods need at least 9 calibration environments, so they are unusable for many programmes, and the ""about 30 environments ... reach quickly"" claim is optimistic",open,,REVIEW/review_R06.md,
+R06-5,1,MODERATE,The check-informed scenario is not operationally realistic as implemented,open,,REVIEW/review_R06.md,
+R06-6,1,MODERATE,No deployable interface for breeders,open,,REVIEW/review_R06.md,
+R06-7,1,MODERATE,The quick-mode runtime claim is wrong,open,,REVIEW/review_R06.md,
+R06-8,1,MINOR,The LightGBM thread count depends on `OMP_NUM_THREADS` or `GXECP_LGB_THREADS` (`src/gxecp/models.py:15`). Its determinism across thread counts is asserted in a comment but not tested.,open,,REVIEW/review_R06.md,
+R06-9,1,MINOR,"The Henderson MME inverse is dense, (p+q)² with q ≈ 1,285 for G2F (`src/gxecp/lmm.py:59-60`). This is fine here, but say that scaling to a full G kernel or thousands of environments was not assessed.",open,,REVIEW/review_R06.md,
+R06-10,1,MINOR,SoyNAM LMM-base costs about 19 min per seed because REML is refitted 11 times per split. Note that the cheaper LMM-E-TOL-CV needs only the 5 fold fits.,open,,REVIEW/review_R06.md,
+R07-1,1,FATAL,Primary predictor worse than intercept-only: 2017 RMSE rn_ridge 55.3 vs training grand mean 44.2 (SD test 40.1); grand mean + tolerance calibration gives 95% env rate vs 74%; SoyNAM grand mean beats LMM; no trivial baseline reported,open,,REVIEW/review_R07.md,yes
+R07-2,1,MAJOR,Per-env gain is a width effect: LMM-SEP at nominal 95% (width 168) covers 79% of 2017 envs vs E-TOL-CV 74% (width 170); width-matched Param2L/E-CVplus/R-CVplus equal E-TOL-CV on 2017 and dev,open,,REVIEW/review_R07.md,no
+R07-3,1,MAJOR,"Outcome switching in Abstract: pre-registered H2 statistic E-TOL-CV (74%, CI 49-91) omitted; E-TOL (84%) shown for primary, E-TOL-CV only for best-case LightGBM (100%), plus post hoc LMM (95%)",open,,REVIEW/review_R07.md,no
+R07-4,1,MAJOR,"On SoyNAM (m=17) E-TOL-CV equals the maximum of 17 environment thresholds; 'confirmation' is a worst-case rule, needs naive max baseline",open,,REVIEW/review_R07.md,no
+R07-5,1,MAJOR,No full-marker GBLUP/BGLR baseline; 'mixed model' is PC-restricted; SoyNAM ridge penalty at grid edge in 90/90 folds and within-env r 0.08,open,,REVIEW/review_R07.md,yes
+R07-6,1,MODERATE,Amendment 3 invariance is an algebraic identity (simulation cannot fail); CHK-LMM comparator handicapped by shrinkage; unshrunk offset baseline missing,open,,REVIEW/review_R07.md,yes
+R07-7,1,MODERATE,"Pre-registered 'uninformatively wide' rule (width >= 2 SD: 80 G2F, 2170 SoyNAM) never applied; all methods exceed it by 1.7-4.4x",open,,REVIEW/review_R07.md,no
+R07-8,1,MODERATE,Unequal predictor specifications (LMM 5 EC PCs vs ridge 56 EC + 1120 products); rn_ridge's 2017 bias likely from EC over-parameterisation; LightGBM highlighted post hoc,open,,REVIEW/review_R07.md,yes
+R07-9,1,MINOR,"Asymmetric HL bootstrap CIs (e.g. -37.6, CI -117.3 to -30.5) should be checked",open,,REVIEW/review_R07.md,no
+R07-10,1,MINOR,G2F yield units not stated (bu/ac unverified),open,,REVIEW/review_R07.md,no
+R07-11,1,MINOR,LightGBM 8-config grid small; report grid edges for LGBM,open,,REVIEW/review_R07.md,no
+R07-12,1,MINOR,Selection-rule result lacks random-selection reference,open,,REVIEW/review_R07.md,no
+R08-1,1,MAJOR,"Three manuscript inputs are not produced by any README step, and one is produced by no script at all",open,,REVIEW/review_R08.md,
+R08-2,1,MODERATE,The committed manuscript and data summary are stale relative to the test-access log,open,,REVIEW/review_R08.md,
+R08-3,1,MODERATE,`pip install -e .` in `setup_env.sh` makes a second checkout silently read and write the first one,open,,REVIEW/review_R08.md,
+R08-4,1,MODERATE,The quick-mode claims are wrong,open,,REVIEW/review_R08.md,
+R08-5,1,MODERATE,"The README says nothing about how long the full reproduction takes, and does not explain how to build the submitted PDF, DOCX and Supplementary",open,,REVIEW/review_R08.md,
+R08-6,1,MODERATE,The stated Python requirement is inconsistent with the pinned packages,open,,REVIEW/review_R08.md,
+R08-7,1,MINOR,"`tables/table_calsize.csv` regenerates with a different row order (the LMM-SEP rows move), so it is not byte-reproducible. Sort the rows explicitly.",open,,REVIEW/review_R08.md,
+R08-8,1,MINOR,"`scripts/aggregate.py` emits a scipy `RuntimeWarning` (invalid value in the wilcoxon z) for an all-zero difference vector. The p-value is then `nan` in `secondary_summary.json` (`sens_soynam/permec/p`). Report it as ""identical"" rather than NaN.",open,,REVIEW/review_R08.md,
+R08-9,1,MINOR,"`style_lint.py`, which `make manuscript` runs, reports 5 problems on the current manuscript, including a paragraph with no number or citation.",open,,REVIEW/review_R08.md,
+R08-10,1,MINOR,"The README uses `pytest -q tests`. That works only if `gxecp` is importable, which depends on the editable install (see R08-3); `python -m pytest` behaves the same way.",open,,REVIEW/review_R08.md,
+R08-11,1,MINOR,"`get_data.py` was only exercised in checksum-only mode because the raw files were present. The download path (Zenodo, CRAN Archive) and the NASA POWER weather retrieval for SoyNAM (Section 2.1.2) could not be verified offline. The README does not say how the SoyNAM EC are obtained, or whether they are cached in `data/derived`.",open,,REVIEW/review_R08.md,
+R09-1,1,MAJOR,E-CQR never discussed although it has best G2F per-env rate (0.95) and better interval score (187) than E-TOL/E-TOL-CV; contradicts 'only the tolerance construction' claims,open,,REVIEW/review_R09.md,no
+R09-2,1,MAJOR,"Infinite intervals (SoyNAM E-SCP/E-CQR/E-TOL, LMM-E-TOL) tabulated/plotted as coverage 1.00/rate 100% in Table 2 and Figs 2,3,6",open,,REVIEW/review_R09.md,no
+R09-3,1,MAJOR,"Response is hybrid/line x environment means, not plots; 'plot' used throughout and final limitation states the opposite of what was done",open,,REVIEW/review_R09.md,no
+R09-4,1,MODERATE,"Pre-registered 2xSD width rule applied only to tolerance intervals; LMM-SEP, E-CVplus, even R-SCP also uninformatively wide",open,,REVIEW/review_R09.md,no
+R09-5,1,MODERATE,"~25 method acronyms, Table 1 incomplete, inconsistent notation (sigma vs s), four names for units, long sentences",open,,REVIEW/review_R09.md,no
+R09-6,1,MODERATE,Figure/table defects: Fig1/Fig4/Table1 not cited; Fig4 unlabelled points incl. E-CQR; Fig6 title collision; median vs mean bars; Table 2 hyphen breaks,open,,REVIEW/review_R09.md,no
+R09-7,1,MODERATE,"Methods gaps: PC scaling factor, QGBM/E-CQR learner and tuning, bandwidth mass rule, handling of 5-record envs under k=5/10 reveal",open,,REVIEW/review_R09.md,no
+R09-8,1,MINOR,Title over-emphasises genomic prediction; suggest reframing,open,,REVIEW/review_R09.md,no
+R09-9,1,MINOR,"'1108 and 1108', '0.977 and 0.977' phrasing",open,,REVIEW/review_R09.md,no
+R09-10,1,MINOR,"HL -37.6 at edge of CI (-117.3,-30.5); check bootstrap",open,,REVIEW/review_R09.md,no
+R09-11,1,MINOR,Inconsistent HL difference sign conventions,open,,REVIEW/review_R09.md,no
+R09-12,1,MINOR,Amendment 3 simulation buried in Section 3.6,open,,REVIEW/review_R09.md,no
+R09-13,1,MINOR,CV0/CV00/CV+ naming confusion,open,,REVIEW/review_R09.md,no
+R09-14,1,MINOR,style_lint repetitive sentence openers in Results,open,,REVIEW/review_R09.md,no
+R10-1,1,MAJOR,"Unfair central comparison with mixed model (misspecified, target mismatch, one-environment margin, E-CQR ignored)",open,,REVIEW/review_R10.md,yes
+R10-2,1,MAJOR,External SoyNAM validation does not test genomic prediction,open,,REVIEW/review_R10.md,yes
+R10-3,1,MAJOR,Methodological novelty overclaimed; reframe as first MET/GP evaluation and cite prior work,open,,REVIEW/review_R10.md,no
+R10-4,1,MAJOR,"Breeding relevance not demonstrated; units, means-vs-plots and h2 issues",open,,REVIEW/review_R10.md,yes
+R10-5,1,MAJOR,Test-lock integrity: 43 SoyNAM release accesses from 26 commits labelled frozen; changes/metric effects undisclosed; Amendment 3 post hoc,open,,REVIEW/review_R10.md,no
+R10-6,1,MODERATE,19/18 environments; H2 failure rule nearly unfalsifiable (fails only at <=13/19); one forward year,open,,REVIEW/review_R10.md,yes
+R10-7,1,MODERATE,Check-informed scenario realism (random reveal),open,,REVIEW/review_R10.md,yes
+R10-8,1,MODERATE,No variance-component interpretation or year-shift diagnosis,open,,REVIEW/review_R10.md,partly
+R11-1,1,FATAL,"Predictor-free baseline (training grand mean + same env-level tolerance calibration) beats primary E-TOL-CV: G2F 2017 rate 94.7% vs 73.7%, IS 190.7 vs 229.4; SoyNAM rate 100% vs 94.4%, width 4676 vs 4810, IS 4782 vs 4934; no shown value of genomic prediction for intervals",open,,REVIEW/review_R11.md,yes
+R11-2,1,MAJOR,"Confirmatory pre-registered evidence largely failed (H1 SoyNAM, Amendment 2, H3, width rule, n.s. primary G2F test) yet Abstract/Conclusions read positive",open,,REVIEW/review_R11.md,no
+R11-3,1,MAJOR,Novelty overstated: grouped/hierarchical conformal and tolerance bounds are known; check offset = classical check adjustment/BLUP; invariance trivial; Amendment 3 added to pass novelty gate,open,,REVIEW/review_R11.md,no
+R11-4,1,MAJOR,"'Check-informed' intervals reveal random entries, not fixed check genotypes or early-maturing entries; environments with 5 entries unhandled; practical claim untested",open,,REVIEW/review_R11.md,yes
+R11-5,1,MODERATE,"E-CQR beats recommended E-TOL/E-TOL-CV on locked G2F (rate 94.7%, IS 187.4 vs 212.6/229.4) but is not discussed",open,,REVIEW/review_R11.md,no
+R11-6,1,MODERATE,Model-based competitor limited to one homoscedastic LMM without year effect or heterogeneous residual variances,open,,REVIEW/review_R11.md,yes
+R11-7,1,MODERATE,"Missing unit, replication/h2, runtime, calibration curves across alpha",open,,REVIEW/review_R11.md,no
+R11-8,1,MODERATE,Year-shift limitation evaluated on a single test year; no leave-one-year-out on either dataset,open,,REVIEW/review_R11.md,yes
+R11-9,1,MINOR,'Forty families' vs 39 in data,open,,REVIEW/review_R11.md,no
+R12-1,1,FATAL,"Methods claim all 63 test accesses listed in Table S1, but Supplement lists only 38; 25 later SoyNAM release/secondary accesses undisclosed; prereg 'run once' violated (23/20/4 runs) without per-row explanation",open,,REVIEW/review_R12.md,no
+R12-2,1,FATAL,Selective reporting: non-significant pre-registered primary G2F test omitted while SoyNAM analogue reported; abstract picks best variants per predictor,open,,REVIEW/review_R12.md,no
+R12-3,1,FATAL,"Amendment 3 (2026-12-03, after all locked results seen, triggered by failed novelty gate) described as 'pre-registered simulation' and used to 'explain' test-year results; timing not disclosed",open,,REVIEW/review_R12.md,no
+R12-4,1,FATAL,"AI statement claims authors checked code, analyses, sources and text, but AUTHOR_VERIFICATION_CHECKLIST.md is entirely unchecked (incl. 5 references verified only via web summaries)",open,,REVIEW/review_R12.md,no
+R12-5,1,MODERATE,SoyNAM release runs started (21:25-21:26) before Amendment 2 commit (21:34); 'before any SoyNAM result computed' unverifiable; stale fold checkpoints in release dirs,open,,REVIEW/review_R12.md,no
+R12-6,1,MODERATE,SoyNAM licence unconfirmed/not stated; soynam_pkg citation missing from verification.csv; Sarzaeim 2022 link unconfirmed,open,,REVIEW/review_R12.md,no
+R12-7,1,MINOR,Pre-registration deviations list not reproduced in manuscript,open,,REVIEW/review_R12.md,no
+R12-8,1,MINOR,Access-log reason field identical for all rows; no outcome/resume flag,open,,REVIEW/review_R12.md,no
+R13-1,1,MAJOR,Title/abstract frame intervals as genomic G×E prediction uncertainty; predictors lack skill and genome-free baseline reproduces results,open,,REVIEW/review_R13.md,yes
+R13-2,1,MAJOR,"Abstract cherry-picks best variant per predictor (E-TOL 84%, LGBM E-TOL-CV 100%, post hoc 95%); pre-registered primary E-TOL-CV/rn_ridge = 74% (49-91%) omitted",open,,REVIEW/review_R13.md,no
+R13-3,1,MAJOR,Abstract hides that all well-covering intervals exceed pre-registered uninformative-width rule and cannot separate any entry; conclusion recommends pipeline adoption,open,,REVIEW/review_R13.md,no
+R13-4,1,MODERATE,"Figures show infinite intervals as 100% coverage, implying split tolerance validated on SoyNAM",open,,REVIEW/review_R13.md,no
+R13-5,1,MODERATE,Promised finite-sample per-environment guarantee not delivered for new year (74%) nor computable on SoyNAM; abstract understates,open,,REVIEW/review_R13.md,no
+R13-6,1,MINOR,Abstract misstates Amendment 2 failure criterion,open,,REVIEW/review_R13.md,no
+R13-7,1,MINOR,'plots' in abstract should be entry means,open,,REVIEW/review_R13.md,no
+R13-8,1,MINOR,Abstract uses unverified yield unit,open,,REVIEW/review_R13.md,no
+R13-9,1,MINOR,Fig 1 never cited,open,,REVIEW/review_R13.md,no

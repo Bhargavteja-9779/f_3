@@ -1,0 +1,11 @@
+alpha: 0.1
+config_hash: 717b4a6ba9
+dataset: g2f
+delta: 0.1
+design: forward
+experiment: posthoc_g2f_forward_reveal_checks
+learner: rn_ridge
+quick: false
+seed: 4
+target: absolute
+version: 0.1.0

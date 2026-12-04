@@ -10,7 +10,8 @@ ORDER = ["CHK-E-CVplus", "CHK-E-TOL-CV", "CHK-R-CVplus", "CHK-LMM", "E-TOL-CV (k
          "E-SCP", "E-CVplus", "E-CQR", "E-TOL", "E-TOL-CV", "EN-SCP", "EN-TOL", "EW-SCP", "EW-TOL", "EWN-SCP",
          "EWN-TOL", "EN-TOL-CV", "EW-TOL-CV", "EWN-TOL-CV",
          "LMM-R-CVplus", "LMM-E-CVplus", "LMM-E-TOL", "LMM-E-TOL-CV"]
-GROUP = {m: ("Model-based" if m in ("LMM-SEP", "BayesRidge", "Param2L", "CHK-LMM", "LMM-SEP (k=0)") else
+ORDER = ORDER + ["LMM-SEP-het"]
+GROUP = {m: ("Model-based" if m in ("LMM-SEP", "LMM-SEP-het", "BayesRidge", "Param2L", "CHK-LMM", "LMM-SEP (k=0)") else
              "Row-level" if m in ("QGBM", "R-SCP", "R-CVplus", "R-CQR", "CHK-R-CVplus", "LMM-R-CVplus") else "Environment-level")
          for m in ORDER}
 
@@ -28,6 +29,12 @@ def main_table(M, exp, lr="rn_ridge", tg="absolute", methods=ORDER):
     for m in methods:
         s = M.get(exp, {}).get(lr, {}).get(tg, {}).get(m)
         if not s:
+            continue
+        if s.get("frac_env_infinite", 0) >= 1.0:  # unbounded in every environment: coverage is trivial, not shown (R09-2)
+            na = "n/a (∞)"
+            rows.append({"Method": m, "Family": GROUP[m], "Coverage (env mean)": na, "95% CI": "",
+                         "Env. with cov. >= 0.90": na, "95% CI (CP)": "", "Min env. cov.": na,
+                         "Mean width": "∞", "Interval score": "∞", "n env": s["n_env"], "seeds": s["n_seeds"]})
             continue
         rows.append({"Method": m, "Family": GROUP[m], "Coverage (env mean)": f(s["coverage_env_mean"]),
                      "95% CI": ci(s["coverage_env_mean_ci"]),
@@ -64,6 +71,45 @@ def manuscript_table(M, methods, name, caption):
                          "Min. env. coverage": r["Min env. cov."], "Mean width": r["Mean width"],
                          "Interval score": r["Interval score"]})
     save(pd.DataFrame(rows), name, caption)
+
+
+def posthoc_table(M):
+    """Supplementary post hoc table (D4, D5, Amendment 4): key methods by design and centre."""
+    runs = [("G2F 2017 (forward)", "release_g2f_forward", "rn_ridge"), ("G2F 2017 (forward)", "release_g2f_forward_null", "null"),
+            ("G2F 2017 (forward)", "posthoc_g2f_forward_gblup", "gblup"),
+            ("SoyNAM (leave-one-environment-out)", "release_soynam_loeo", "rn_ridge"),
+            ("SoyNAM (leave-one-environment-out)", "release_soynam_loeo_null", "null"),
+            ("SoyNAM (leave-one-environment-out)", "posthoc_soynam_loeo_gblup", "gblup"),
+            ("SoyNAM 2013 (forward)", "posthoc_soynam_forward", "rn_ridge"), ("SoyNAM 2013 (forward)", "posthoc_soynam_forward", "null"),
+            ("SoyNAM 2013 (forward)", "posthoc_soynam_forward", "gblup")]
+    names = {"rn_ridge": "Reaction-norm ridge", "null": "Training mean (null)", "gblup": "GBLUP (REML)"}
+    rows = []
+    for lab, exp, lr in runs:
+        for tg in ("absolute", "centred"):
+            S = M.get(exp, {}).get(lr, {}).get(tg)
+            if not S:
+                continue
+            for m in ["LMM-SEP", "LMM-SEP-het", "R-CVplus", "E-CVplus", "E-CQR", "E-TOL-CV"]:
+                x = S.get(m)
+                if not x:
+                    continue
+                inf = x.get("frac_env_infinite", 0) >= 1.0
+                rows.append({"Design": lab, "Centre": names[lr], "Target": tg, "Method": m,
+                             "Coverage": "n/a (∞)" if inf else f(x["coverage_env_mean"]),
+                             "Env. rate [95% CI]": "n/a (∞)" if inf else f"{f(x['env_guarantee_rate'], 2)} {ci(x['env_guarantee_rate_ci'], 2)}",
+                             "Mean width": "∞" if inf else f(x["width_env_mean"], 1),
+                             "Interval score": "∞" if inf else f(x["interval_score_env_mean"], 1)})
+    L = RES / "loyo_summary.json"
+    if L.exists():
+        Y = json.load(open(L))
+        for lr in ("rn_ridge", "null"):
+            for m in ("LMM-SEP", "E-CQR", "E-TOL", "E-TOL-CV"):
+                for grp, x in sorted(Y.get(lr, {}).get(m, {}).items()):
+                    rows.append({"Design": f"G2F leave-one-year-out: {grp}", "Centre": names[lr], "Target": "absolute",
+                                 "Method": m, "Coverage": f(x["coverage_env_mean"]),
+                                 "Env. rate [95% CI]": f"{f(x['env_guarantee_rate'], 2)} {ci(x['env_guarantee_rate_ci'], 2)}",
+                                 "Mean width": f(x["width_env_mean"], 1), "Interval score": f(x["interval_score_env_mean"], 1)})
+    save(pd.DataFrame(rows), "tableS_posthoc", "Post hoc analyses (D4, D5, Amendment 4)")
 
 
 def secondary_tables(SS):
@@ -136,6 +182,7 @@ def main():
                                          "p": f(t["p"], 4) if t.get("p") is not None else "NA",
                                          "p (Holm)": f(t["p_holm"], 4) if "p_holm" in t else "NA"})
         save(pd.DataFrame(rows), "table_statistics", "Paired Wilcoxon signed-rank tests over test environments")
+    posthoc_table(M)
     if (RES / "secondary_summary.json").exists():
         secondary_tables(json.load(open(RES / "secondary_summary.json")))
     print("tables written:", sorted(p.name for p in TAB.glob("*.md")))

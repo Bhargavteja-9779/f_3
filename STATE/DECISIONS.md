@@ -31,3 +31,69 @@ All 25 candidates with scores: How reliable are prediction intervals for genomic
 
 ## 2026-12-03T14:00Z User instruction (session 17)
 - Focus mainly on major issues, not minor ones. Review rounds: resolve fatal/major findings; minor/moderate polish only if cheap. Alternative (full polish of all minor items) rejected per user.
+
+## 2026-12-03 E.6.5 novelty iteration 2 (session 19)
+Diagnosis: gate v2 failed only on novelty (2 < P75 3); E-SCP/E-CVplus/E-TOL apply known grouped-conformal results.
+Proposals: (1) studentized-LMM tolerance score (rejected: SEP nearly constant within a new env, no width gain);
+(2) shift-invariance proposition for check-informed tolerance + dev-only shift simulation (CHOSEN: explains G2F 2017
+result, cheap, no test access); (3) adaptive k selection rule; (4) Mondrian per-region tolerance; (5) GxE-slope offset
+(revealed entries estimate env slope as well as offset; needs k>=10, weak at k=5).
+Choice (2) -> Amendment 3 / E15. Result: CHK-E-TOL-CV rate 0.909 at all m (invariance confirmed); E-TOL-CV 0.916->0.412,
+LMM-SEP 0.650->0.274, CHK-LMM 0.673->0.623 at m=2. Manuscript: Methods 2.4 proposition, Results 3.6 para, Discussion 4.3.
+- R0-R13 grouping decision (session 20): 14 roles run as 5 independent fresh subagents (presentation; domain/novelty/AE; statistics/rejector/integrity; code/compute/reproduction; data/competitor). Alternative: 14 separate agents. Reason: user asked to use tokens wisely; each agent still gets only manuscript+repo (J.1).
+
+## 2026-12-03 (session 21) Reframing after R0-R13 and post hoc analyses
+- Decision: reframe the paper as an evaluation study. Reason: the predictor-free reference (D4) and leave-one-year-out (D5) show that for absolute yield the per-environment coverage of environment-level tolerance calibration is governed by the spread of environment means, not by the genomic predictor; the novelty of the constructions themselves is limited (Duchi 2024, Dunn 2023). Alternatives considered: (a) keep the method framing (rejected: contradicted by D4 and by R02/R10/R11); (b) drop absolute yield and report only centred yield (rejected: selective reporting).
+- Title (H.2, recheck): top candidates (statement titles, scored on finding/clarity/search terms/specificity/no hype/no acronyms/length):
+  1. "Calibration across environments, not genomic information, governs the coverage of prediction intervals for yield in untested environments" (chosen; 18 words)
+  2. "Prediction intervals for yield in untested environments must be calibrated across environments: evidence from maize and soybean"
+  3. "Environment-level calibration of prediction intervals for genomic prediction in untested environments: a pre-registered evaluation"
+  4. "How well do prediction intervals cover untested environments? A pre-registered evaluation in maize and soybean trials" (question title discouraged by guidelines)
+  5. "Calibrating prediction intervals across environments for genomic prediction of yield in untested environments" (previous; overstates the genomic role)
+- User instructions (session 21): fix FATAL/MAJOR issues only, leave MINOR; run all experiments requested for novelty (no deferral to limitations). Authors: P N Bhargav Teja (first), second author placeholder (corresponding), both VIT Vellore; no funding; no competing interests; code available on request.
+- 2026-12-03 (later, session 21): title revised after GBLUP results (G2F GBLUP best point predictor and best interval score among per-environment-protecting intervals): "Prediction intervals for yield in untested environments need calibration across environments: a pre-registered evaluation in maize and soybean" (19 words). Previous choice overstated "not genomic information".
+
+## 2026-12-04 Session 22 — novelty iteration 2 (user: stop reviews, improve novelty, run experiments first)
+Context: R0-R13 showed the per-environment coverage of E-TOL-CV comes mainly from width (grand-mean null + E-TOL-CV matches it).
+The strongest existing result is check-informed calibration (CHK-E-TOL-CV: G2F 2017 k=5 env rate 0.95, width 133, IS 142
+vs LMM-SEP 0.68/140/176). Direction: make check-informed intervals sharper while keeping the per-environment guarantee.
+Candidate centres (all fitted on training environments only; same reveal rule applied to every calibration environment):
+  C1 rn_ridge + check offset (existing CHK-E-TOL-CV), C2 null + check offset, C3 GBLUP + check offset,
+  C4 CHK-RN: genomic reaction norm y = mu + g_g + (1 + b_g) h_e, g_g and b_g genomic (REML ridge on marker PCs),
+     h_e of the new environment estimated from its k revealed entries.
+Candidate scales: S0 none; S1 environment scale from the revealed residuals (shrunk towards the pooled scale).
+DEVELOPMENT PROTOCOL (fixed before any run): G2F development environments only (2014-2016). Two designs:
+  (a) dev_g2f environment folds, seeds 0-4 (25 folds); (b) leave-one-development-year-out (3 folds, year shift).
+  alpha = delta = 0.10, k in {1,3,5,10}, primary k = 5, random reveal (as Amendment 1).
+SELECTION RULE: among centre x scale variants whose env_guarantee_rate (tolerance version) is >= 0.90 in design (a) and
+>= 0.85 in design (b), choose the lowest mean interval score averaged over (a) and (b) at k = 5. The chosen variant is
+then registered as Amendment 5 and run ONCE on the G2F 2017 locked test and on SoyNAM (LOEO), reported as post hoc
+relative to prereg-v1 with all variants' dev results in the Supplement. The test year is NOT used for selection.
+- 2026-12-04 Selection (rule above, dev only): passing variants at k=5: C2-S1, C3-S0, C3-S1, C4-S0, C4-S1. Lowest mean IS:
+  C3-S0 (GBLUP + check offset, no scaling; 139.5) -> registered as Amendment 5 (CHK-GBLUP-E-TOL-CV). Run once on G2F
+  2017 (seeds 0-9) and SoyNAM LOEO (seeds 0-4), with C1/C2 (ridge/null + check offset) as disclosed comparators.
+
+## 2026-12-04 Session 22 — Amendment 6 experiment battery (user: more and more varied experiments)
+All exploration on G2F development environments (designs a = env folds seeds 0-4, b = leave-one-dev-year-out);
+then ONE consolidated locked run (G2F 2017 + SoyNAM LOEO + all-year LOYO), logged. Pre-specified questions:
+ X1 How many checks? k in {0,1,2,3,5,10,20}; width/IS curves; "checks needed to match a model-based interval".
+ X2 Which entries to phenotype? placement rules: random | most-tested genotypes | genomically diverse (farthest-point on
+    marker PCs) | genomically central (closest to the trial centroid). Chosen on dev by lowest IS at k=5 among rules
+    with rate >= 0.85 in both designs; others reported.
+ X3 Year-shift stress: common shift m*SD(env means), m in {-2,-1,0,1,2}, added to test yields after fitting.
+    Expectation (proposition, Methods 2.4): check-offset methods invariant; no-check methods collapse.
+ X4 Calibration size: training environments subsampled to {10, 20, 30, all} (dev folds), C3 at k in {0,5}.
+ X5 Conditional coverage: per-environment coverage separately for genotypes tested in >= 1 training environment
+    vs never tested (CV1-like vs CV00-like rows); target >= 0.90 for both groups.
+ X6 Leave-one-year-out over all four G2F years (2014-2017) for C1/C2/C3 at k in {0,5} (locked run; 2017 fold reuses
+    the test year, disclosed).
+Primary method throughout: C3-S0 (GBLUP + check offset, Amendment 5).
+ X7 Simulation with known truth (no observed phenotypes used; G2F marker PCs give realistic relatedness). Factors:
+    env-scale heterogeneity tau in {0, 0.35} (sd_j = sigma*exp(N(0,tau^2))), common shift of new environments
+    m in {0, 2} x sigma_E, GxE share {low, high}, training environments {20, 60}. 200 replicates per cell, 20 new
+    environments each. Methods: null/GBLUP + E-TOL-CV (k=0), null/GBLUP + check offset (k=5), parametric mixed-model
+    interval (homoscedastic, REML-free moment estimates) without and with check BLUP. Metric: share of new environments
+    with coverage >= 0.90 (target 0.90), mean width.
+- 2026-12-04 X2 selection (dev rule): k=5 mean IS over designs a/b: random 139.5, diverse 134.5, central 149.5,
+  tested 150.0; all pass rate >= 0.85 -> "diverse" (farthest-point on marker PCs) is the preferred placement. The locked
+  run reports all four rules; the primary method stays C3 + random placement (Amendment 5), diverse is a secondary result.
