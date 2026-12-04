@@ -72,3 +72,28 @@ relative to prereg-v1 with all variants' dev results in the Supplement. The test
 - 2026-12-04 Selection (rule above, dev only): passing variants at k=5: C2-S1, C3-S0, C3-S1, C4-S0, C4-S1. Lowest mean IS:
   C3-S0 (GBLUP + check offset, no scaling; 139.5) -> registered as Amendment 5 (CHK-GBLUP-E-TOL-CV). Run once on G2F
   2017 (seeds 0-9) and SoyNAM LOEO (seeds 0-4), with C1/C2 (ridge/null + check offset) as disclosed comparators.
+
+## 2026-12-04 Session 22 — Amendment 6 experiment battery (user: more and more varied experiments)
+All exploration on G2F development environments (designs a = env folds seeds 0-4, b = leave-one-dev-year-out);
+then ONE consolidated locked run (G2F 2017 + SoyNAM LOEO + all-year LOYO), logged. Pre-specified questions:
+ X1 How many checks? k in {0,1,2,3,5,10,20}; width/IS curves; "checks needed to match a model-based interval".
+ X2 Which entries to phenotype? placement rules: random | most-tested genotypes | genomically diverse (farthest-point on
+    marker PCs) | genomically central (closest to the trial centroid). Chosen on dev by lowest IS at k=5 among rules
+    with rate >= 0.85 in both designs; others reported.
+ X3 Year-shift stress: common shift m*SD(env means), m in {-2,-1,0,1,2}, added to test yields after fitting.
+    Expectation (proposition, Methods 2.4): check-offset methods invariant; no-check methods collapse.
+ X4 Calibration size: training environments subsampled to {10, 20, 30, all} (dev folds), C3 at k in {0,5}.
+ X5 Conditional coverage: per-environment coverage separately for genotypes tested in >= 1 training environment
+    vs never tested (CV1-like vs CV00-like rows); target >= 0.90 for both groups.
+ X6 Leave-one-year-out over all four G2F years (2014-2017) for C1/C2/C3 at k in {0,5} (locked run; 2017 fold reuses
+    the test year, disclosed).
+Primary method throughout: C3-S0 (GBLUP + check offset, Amendment 5).
+ X7 Simulation with known truth (no observed phenotypes used; G2F marker PCs give realistic relatedness). Factors:
+    env-scale heterogeneity tau in {0, 0.35} (sd_j = sigma*exp(N(0,tau^2))), common shift of new environments
+    m in {0, 2} x sigma_E, GxE share {low, high}, training environments {20, 60}. 200 replicates per cell, 20 new
+    environments each. Methods: null/GBLUP + E-TOL-CV (k=0), null/GBLUP + check offset (k=5), parametric mixed-model
+    interval (homoscedastic, REML-free moment estimates) without and with check BLUP. Metric: share of new environments
+    with coverage >= 0.90 (target 0.90), mean width.
+- 2026-12-04 X2 selection (dev rule): k=5 mean IS over designs a/b: random 139.5, diverse 134.5, central 149.5,
+  tested 150.0; all pass rate >= 0.85 -> "diverse" (farthest-point on marker PCs) is the preferred placement. The locked
+  run reports all four rules; the primary method stays C3 + random placement (Amendment 5), diverse is a secondary result.

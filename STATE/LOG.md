@@ -63,3 +63,4 @@
 - 2026-12-03T21:38Z Stopped by user (session 21). Jobs killed; all results, checkpoints and state committed.
 - 2026-12-03T22:31Z Session 22: novelty iteration 2 on G2F dev; selected GBLUP + check offset (C3-S0); Amendment 5 G2F 2017 run once: rate 0.89, width 122, IS 133 (vs LMM-SEP 176, ridge+checks 142, null+checks 143). SoyNAM LOEO running.
 - 2026-12-03T22:31Z Amendment 5 SoyNAM LOEO (once, logged): C3-S0 k=5 rate 0.94 [0.73,1.00], width 3447, IS 3647 (ridge+checks 3942, null+checks 3723 [HL -78 p<1e-4], LMM-SEP 5099, CHK-LMM 3405 but rate 0.78). Width still > 2xSD rule (2170).
+- 2026-12-04T05:02Z Amendment 6 dev battery X1-X5 done (results/novelty3): k-curve saturates ~k=10; diverse placement best (IS 134.5) and most-tested checks worst (150); shift invariance exact (rate 0.89 for m=-2..2 vs 0.32-0.40 without checks); 10 calibration envs enough with checks; never-tested genotypes rate 0.82/0.89. Simulation X7 running.
