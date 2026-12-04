@@ -81,7 +81,7 @@ def run_fold(args):
                 continue
             tr_envs = np.random.default_rng(seed * 31 + fi).choice(tr_envs, cs, replace=False)
         tri = np.where(np.isin(e, tr_envs))[0]; tei = np.where(np.isin(e, test))[0]
-        params = M.tune("rn_ridge", N2._D["X"][tri], y[tri], grp[e[tri]], seed)[0] if "C1" in cfg["centres"] else None
+        params = M.tune("rn_ridge", N2._D["X"][tri], y[tri], grp[e[tri]], seed)[0] if ("C1" in cfg["centres"] and "X" in N2._D) else None
         fold, K = M.env_folds(grp[e[tri]], 5, seed)
         cnt_te = env_count(g[tri], e[tri], g[tei]); cnt_tr = np.empty(len(tri), int)
         for kf in range(K):
