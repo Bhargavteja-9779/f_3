@@ -1,0 +1,13 @@
+id,round,severity,summary,status,fix_commit,evidence_file
+R00-1,R00,MAJOR,"Abstract headlines split E-TOL (84%) instead of pre-registered primary E-TOL-CV (74%, CI 49-91%); mixes predictors/post hoc results",open,,experiments/PREREGISTRATION.md;tables/table2_main.csv;manuscript/build/manuscript.md:11
+R00-2,R00,MAJOR,"Pre-registered width rule (>=2x SD of yield) applied only to E-TOL-CV; every method in Table 2 exceeds it in both datasets (G2F thr 80, SoyNAM 2170); rule not implemented in code; predictor RMSE > test yield SD",open,,results/data_summary.json;tables/table2_main.csv;results/point_accuracy.csv
+R00-3,R00,MAJOR,"Pre-registration deviations (release runs restarted at 30+ commits; models.py changed after first release run) not reported in manuscript, which says 'frozen code'",open,,experiments/PREREGISTRATION.md;results/test_access_log.csv;src/gxecp/models.py
+R00-4,R00,MAJOR,"E-CQR (best env-level method on G2F test: rate 95%, IS 187) and Param2L (best IS on SoyNAM) not discussed; E-CQR also infinite on SoyNAM but not mentioned",open,,tables/table2_main.csv;manuscript/build/manuscript.md:78-88
+R00-5,R00,MAJOR,"Mandatory Supplementary Material section/statement missing",open,,manuscript/build/manuscript.md
+R00-6,R00,MAJOR,"Figure 1, Figure 4 and Table 1 never cited in main text; figure citation order",open,,manuscript/build/manuscript.md
+R00-7,R00,MAJOR,"Data Availability repository URL/Zenodo DOI is a placeholder",open,,manuscript/build/manuscript.md:207
+R00-8,R00,MODERATE,"G2F yield physical units not stated ('yield units')",open,,manuscript/build/manuscript.md:11;tables/table2_main.md
+R00-9,R00,MODERATE,"Pending SoyNAM alpha/delta sensitivity TODO in Results 3.8 and DRAFT banner in PDF (known running job; not FATAL)",open,,manuscript/build/manuscript.md:131;manuscript/Final_Manuscript.pdf
+R00-10,R00,MODERATE,"Genotype PCs computed on all genotypes incl. test-only ones (label-free); state explicitly, relevant to CV00",open,,src/gxecp/features.py
+R00-11,R00,MODERATE,"Text says 40 SoyNAM families; data contain 39",open,,results/data_summary.json;manuscript/build/manuscript.md:37
+R00-12,R00,MINOR,"Formatting/reference nits: p = 0.0000; unbalanced parenthesis; Henderson pages; G3/Jarquin inconsistencies; missing volumes; S2/S3/S5 uncited; RGBA TIFFs; word-count header mismatch",open,,manuscript/build/manuscript.md
