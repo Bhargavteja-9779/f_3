@@ -10369,6 +10369,107 @@
   "type": "journal-article",
   "volume": "17"
  },
+ "10.1214/24-STS973": {
+  "DOI": "10.1214/24-sts973",
+  "article-number": null,
+  "author": [
+   {
+    "affiliation": [
+     {
+      "name": "John C. Duchi is an Associate Professor, Department of Statistics & Department of Electrical Engineering, Stanford University, Stanford, California 94305, USA"
+     }
+    ],
+    "family": "Duchi",
+    "given": "John C.",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "first"
+   },
+   {
+    "affiliation": [
+     {
+      "name": "Suyash Gupta is a Senior Applied Researcher, LinkedIn, Sunnyvale, California 94085, USA"
+     }
+    ],
+    "family": "Gupta",
+    "given": "Suyash",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "additional"
+   },
+   {
+    "affiliation": [
+     {
+      "name": "Kuanhao Jiang is a Ph.D. Student, Department of Statistics, Harvard University, Cambridge, Massachusetts 02138, USA"
+     }
+    ],
+    "family": "Jiang",
+    "given": "Kuanhao",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "additional"
+   },
+   {
+    "affiliation": [
+     {
+      "name": "Pragya Sur is an Assistant Professor, Department of Statistics, Harvard University, Cambridge, Massachusetts 02138, USA"
+     }
+    ],
+    "family": "Sur",
+    "given": "Pragya",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "additional"
+   }
+  ],
+  "container-title": [
+   "Statistical Science"
+  ],
+  "editor": null,
+  "issue": "3",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     1
+    ]
+   ]
+  },
+  "page": "392-416",
+  "published-online": null,
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     1
+    ]
+   ]
+  },
+  "publisher": "Institute of Mathematical Statistics",
+  "title": [
+   "Predictive Inference in Multi-Environment Scenarios"
+  ],
+  "type": "journal-article",
+  "volume": "40"
+ },
  "10.1214/26-ejs2506": {
   "DOI": "10.1214/26-ejs2506",
   "article-number": null,
@@ -14039,6 +14140,100 @@
   "type": "journal-article",
   "volume": "17"
  },
+ "10.3389/fpls.2026.2021142": {
+  "DOI": "10.3389/fpls.2026.2021142",
+  "article-number": "2021142",
+  "author": [
+   {
+    "affiliation": [
+     {
+      "name": "Department of Genetics and Plant Breeding, College of Agriculture, Agriculture University Jodhpur",
+      "place": [
+       "Jodhpur, India"
+      ]
+     }
+    ],
+    "family": "Kumar",
+    "given": "Praveen",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "first"
+   },
+   {
+    "affiliation": [
+     {
+      "name": "Department of Agricultural Chemistry, CCRD College",
+      "place": [
+       "Muzaffarnagar, India"
+      ]
+     }
+    ],
+    "family": "Bharteey",
+    "given": "Prem Kumar",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "additional"
+   },
+   {
+    "affiliation": [
+     {
+      "name": "Department of Agrometeorology, College of Agriculture, Agriculture University Jodhpur",
+      "place": [
+       "Jodhpur, India"
+      ]
+     }
+    ],
+    "family": "Swami",
+    "given": "Priyanka",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "additional"
+   }
+  ],
+  "container-title": [
+   "Frontiers in Plant Science"
+  ],
+  "editor": null,
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     30
+    ]
+   ]
+  },
+  "page": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     30
+    ]
+   ]
+  },
+  "published-print": null,
+  "publisher": "Frontiers Media SA",
+  "title": [
+   "Calibrated genomic selection: split-conformal prediction intervals for deep and linear genomic prediction in simulated sesame (Sesamum indicum L.) panels"
+  ],
+  "type": "journal-article",
+  "volume": "17"
+ },
  "10.3390/math14214055": {
   "DOI": "10.3390/math14214055",
   "article-number": null,
@@ -14545,6 +14740,87 @@
   ],
   "type": "journal-article",
   "volume": "10"
+ },
+ "10.52202/068431-2748": {
+  "DOI": "10.52202/068431-2748",
+  "article-number": null,
+  "author": [
+   {
+    "affiliation": [],
+    "family": "Park",
+    "given": "Sangdon",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "first"
+   },
+   {
+    "affiliation": [],
+    "family": "Dobriban",
+    "given": "Edgar",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "additional"
+   },
+   {
+    "affiliation": [],
+    "family": "Lee",
+    "given": "Insup",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "additional"
+   },
+   {
+    "affiliation": [],
+    "family": "Bastani",
+    "given": "Osbert",
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ],
+    "sequence": "additional"
+   }
+  ],
+  "container-title": [
+   "Advances in Neural Information Processing Systems 35"
+  ],
+  "editor": null,
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "page": "37920-37931",
+  "published-online": null,
+  "published-print": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+  "title": [
+   "PAC Prediction Sets for Meta-Learning"
+  ],
+  "type": "proceedings-article",
+  "volume": null
  },
  "10.52202/075280-2817": {
   "DOI": "10.52202/075280-2817",

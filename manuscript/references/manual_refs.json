@@ -25,11 +25,6 @@
   "source": "arXiv API (verification.csv); ICLR venue to confirm",
   "check": true
  },
- "duchi2024": {
-  "text": "Duchi, J. C., Gupta, S., Jiang, K., and Sur, P. (2024). Predictive inference in multi-environment scenarios [Preprint]. arXiv: 2403.16336",
-  "source": "arXiv abs page (verification.csv); author list to confirm",
-  "check": true
- },
  "sarzaeim2022data": {
   "text": "Sarzaeim, P., Munoz-Arriola, F., and Jarquin, D. (2022). Large-scale and multi-dimensional climate, genetics, and phenotypes database for maize yield predictability in the U.S. and Canada [Dataset]. Zenodo. doi: 10.5281/zenodo.6366736",
   "source": "Zenodo REST API (verification.csv)",
@@ -44,5 +39,10 @@
   "text": "Mallick, S., Tchetgen Tchetgen, E., Dobriban, E., and Lee, Y. (2026). Generalized hierarchical conformal prediction. arXiv: 2608.15500",
   "source": "OpenAlex W7203668718 (doi 10.48550/arXiv.2608.15500); authors and abstract checked 2026-12-03",
   "check": false
+ },
+ "fisch2021": {
+  "text": "Fisch, A., Schuster, T., Jaakkola, T., and Barzilay, R. (2021). Few-shot conformal prediction with auxiliary tasks. In Proceedings of the 38th International Conference on Machine Learning, PMLR 139. arXiv: 2102.08898",
+  "source": "OpenAlex W3133094150 (title, authors, year, venue ICML 2021; doi 10.48550/arxiv.2102.08898), checked 2026-12-04; PMLR volume number to confirm",
+  "check": true
  }
 }
