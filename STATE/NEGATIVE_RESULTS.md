@@ -20,3 +20,9 @@
   leave-one-out kernel-ridge prediction of a hybrid's within-environment residual reached r = 0.29 (MSE -10%); with
   k = 5 the gain would be negligible. Not pursued.
 - Centre choice matters little once checks are revealed: k=5 IS ridge 143, null 147, GBLUP 140, reaction norm 140.
+- Amendment 6 X2 placement: the dev winner (genomically diverse checks) did NOT replicate on locked data (k=5 IS:
+  G2F 2017 diverse 139 vs random 133; G2F LOYO 135 vs 135; SoyNAM 3831 vs 3647, where "central" was best at 3405).
+  No placement rule is consistently better than random; reported as a null result.
+- SoyNAM k=1: one revealed entry WIDENS intervals (width 5071 vs 4633 at k=0): within-trial noise makes a single plot a
+  poor anchor. Practical minimum ~3 entries.
+- G2F leave-one-year-out (all 4 years): GBLUP + 5 checks rate 0.87 [0.78,0.93], slightly below nominal (target inside CI).

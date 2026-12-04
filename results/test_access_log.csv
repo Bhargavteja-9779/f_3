@@ -88,3 +88,5 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-04T05:11:08.301183+00:00,bc4df93,0.1.0,amendment6_x2_ts,"amendment6_consolidated_locked_run_after_dev_battery"
 2026-12-04T05:15:12.854308+00:00,db0f7f9,0.1.0,amendment6_x1_ts,"amendment6_consolidated_locked_run_rerun_after_KeyError_X_on_soynam"
 2026-12-04T05:24:45.950554+00:00,db0f7f9,0.1.0,amendment6_x2_ts,"amendment6_consolidated_locked_run_rerun_after_KeyError_X_on_soynam"
+2026-12-04T05:34:50.281005+00:00,e41d388,0.1.0,amendment6_x3_ts,"amendment6_consolidated_locked_run_rerun_after_KeyError_X_on_soynam"
+2026-12-04T05:44:42.700811+00:00,e41d388,0.1.0,amendment6_x5_ts,"amendment6_consolidated_locked_run_rerun_after_KeyError_X_on_soynam"

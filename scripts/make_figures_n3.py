@@ -42,14 +42,12 @@ def kcurve():
             for i, fld in enumerate(("interval_score_env_mean", "env_guarantee_rate")):
                 ys = [v[fld] for _, v in pts]
                 ax[i, j].plot(xs, ys, color=COL[c], marker=MK[c], ms=5, lw=1.6, label=NAME[c])
-                if j == 0 and i == 0:
-                    ax[i, j].annotate(NAME[c], (xs[-1], ys[-1]), xytext=(4, 0), textcoords="offset points", color=INK, va="center", fontsize=8)
         ax[0, j].set_title(title, fontsize=9, color=INK, loc="left")
         ax[1, j].axhline(0.9, color=INK2, lw=0.9, ls="--"); ax[1, j].set_ylim(0.5, 1.02)
         ax[1, j].set_xscale("symlog", linthresh=1); ax[1, j].set_xticks(ks); ax[1, j].set_xticklabels(ks)
         ax[1, j].set_xlabel("Revealed entries per new trial (k)")
     ax[0, 0].set_ylabel("Mean interval score\n(lower is better)"); ax[1, 0].set_ylabel("Share of environments\nwith coverage ≥ 0.90")
-    ax[0, 2].legend(loc="upper right", fontsize=8)
+    ax[0, 0].legend(loc="upper right", fontsize=8)
     fig.tight_layout(); save(fig, "fig_n3_kcurve")
 
 
@@ -68,9 +66,10 @@ def shift():
                 lab = f"{ls_lbl}, {'no checks' if k == 0 else '5 checks'}"
                 ax[j].plot(xs, ys, color=COL[c], ls=ls, marker=MK[c], ms=5, lw=1.6, label=lab)
         ax[j].axhline(0.9, color=INK2, lw=0.9, ls="--"); ax[j].set_title(title, fontsize=9, color=INK, loc="left")
-        ax[j].set_xlabel("Common shift of the new year (SD of environment means)"); ax[j].set_xticks(ms)
+        ax[j].set_xticks(ms)
     ax[0].set_ylabel("Share of environments\nwith coverage ≥ 0.90"); ax[0].set_ylim(0, 1.02)
     ax[2].legend(loc="lower center", fontsize=7.5)
+    fig.supxlabel("Common shift of the new year, in SD of training-environment means", fontsize=9, color=INK)
     fig.tight_layout(); save(fig, "fig_n3_shift")
 
 
