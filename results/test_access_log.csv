@@ -93,3 +93,4 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-04T05:55:33.325788+00:00,507b7b6,0.1.0,posthoc_soynam_loeo_gblup,"posthoc_amendment4_after_R0-R13"
 2026-12-04T08:14:32.244099+00:00,d33a502,0.1.0,secondary_sens_soynam,"prereg-v1_secondary_frozen_code"
 2026-12-04T08:38:48.981774+00:00,dab9f14,0.1.0,posthoc_soynam_loeo_gblup,"posthoc_amendment4_after_R0-R13"
+2026-12-04T14:45:28.661912+00:00,db26861,0.1.0,posthoc_soynam_loeo_gblup,"posthoc_amendment4_after_R0-R13"
