@@ -1,4 +1,5 @@
 # HANDOFF (updated 2026-12-03, session 13)
+## Session 18 (branch claude/fervent-ramanujan-vc7wtc, same container): GitHub fetch/push refused (account link must be reconnected) -> commits are local until pushed. sens_soynam relaunched 08:14Z (62/90). Tables/figures/draft DOCX rebuilt. Reviews R00-R03 started as fresh subagents with REVIEW/REVIEWER_BRIEF.md (focus FATAL/MAJOR per user).
 ## STOPPED by user at end of session 17 (usage limit; continuing in a new account). Nothing running. All checkpoints committed.
 - Status: all SoyNAM release runs COMPLETE; sens_soynam 62/90 fold files (resumes automatically). Relaunch: get_data.py; pip install -e .; NT=1 nohup setsid scripts/run_secondary_queue.sh sens_soynam >/dev/null 2>&1 & ; nohup setsid scripts/autocommit.sh >/dev/null 2>&1 &
 - Manuscript: Results 3.8 SoyNAM CV00 + enviromic-distance paragraph written (session 17). Only TODO left: SoyNAM alpha/delta sensitivity sentence (needs sens_soynam; run aggregate_secondary).
