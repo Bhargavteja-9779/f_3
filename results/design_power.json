@@ -1,0 +1,8 @@
+{
+ "h2_n_env": 19,
+ "h2_max_failing_count": 13,
+ "h2_max_failing_rate": 0.6842105263157895,
+ "pac_min_m": 22,
+ "pac_gamma": 0.1,
+ "pac_delta": 0.1
+}
