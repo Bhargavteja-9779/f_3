@@ -96,3 +96,4 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-04T14:45:28.661912+00:00,db26861,0.1.0,posthoc_soynam_loeo_gblup,"posthoc_amendment4_after_R0-R13"
 2026-12-05T15:15:08.032148+00:00,379eaad,0.1.0,posthoc_soynam_loeo_gblup,"posthoc_amendment4_after_R0-R13"
 2026-12-05T15:28:36.107623+00:00,2b0e9ce,0.1.0,posthoc_lmm_tol_saved_predictions,"posthoc_C2-7_analysis_of_saved_predictions"
+2026-12-05T16:43:08.181900+00:00,e23a932,0.1.0,posthoc_soynam_forward,"posthoc_amendment4_after_R0-R13"
