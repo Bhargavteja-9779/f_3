@@ -31,11 +31,11 @@
  "90%": "nominal coverage 1-alpha as a percentage (PREREGISTRATION)",
  "0.25": "simulation design constant: G×E variance level sGE2 in {0.25, 1} (PREREGISTRATION Amendment 6, X7)",
  "60": "simulation design constant: number of training environments in {20, 60} (PREREGISTRATION Amendment 6, X7)",
- "200": "design constants: 200 marker PCs in simulation X7 and 200 replicates per cell (PREREGISTRATION Amendment 6)",
- "1,000": "number of SoyNAM marker PCs in the GBLUP-type genomic ridge (PREREGISTRATION section on Amendment 4)",
+ "200": "X7 design constants: replicates per cell (PREREGISTRATION line 265) and marker PCs (scripts/simulation_x7.py)",
+ "1,000": "number of SoyNAM marker PCs in the genomic ridge of Amendment 4 (PREREGISTRATION line 179)",
  "2011": "trial calendar year (SoyNAM data source)",
  "4": "label: Amendment 4 / Deviation D4 number, and seed range 0-4 (PREREGISTRATION)",
  "6": "label: Amendment 6 number (PREREGISTRATION)",
- "9": "seed range 0-9 for the G2F reveal runs (PREREGISTRATION Amendment 5)",
+ "9": "seed range 0-9 (PREREGISTRATION seeds section, line 119)",
  "632014": "postal code of the author affiliation (not a result)"
 }

@@ -1,0 +1,11 @@
+alpha: 0.1
+config_hash: dbff9fc2b7
+dataset: soynam
+delta: 0.1
+design: loeo
+experiment: posthoc_soynam_loeo_reveal_checks
+learner: rn_ridge
+quick: false
+seed: 0
+target: absolute
+version: 0.1.0
