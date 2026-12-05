@@ -38,7 +38,7 @@ def main():
     arc = OUT / "Supplementary_Data_Sheet_1_code_and_results.zip"
     subprocess.run(["git", "archive", "--format=zip", "-o", str(arc), "HEAD", "--", ".", ":(exclude)data/raw",
                     ":(exclude)STATE", ":(exclude)REVIEW", ":(exclude)submission", ":(exclude)MASTER_PROMPT.md",
-                    ":(exclude)CLAUDE.md", ":(exclude)journal_selection", ":(exclude)benchmark"], cwd=ROOT, check=True)
+                    ":(exclude)CLAUDE.md", ":(glob,exclude)results/runs/**/*pred*.csv.gz", ":(glob,exclude)results/runs/**/predictions.csv.gz", ":(exclude)journal_selection", ":(exclude)benchmark"], cwd=ROOT, check=True)
     # placeholder gate
     bad = []
     for f in ["01_Cover_Letter.docx", "02_Manuscript.docx", "03_Supplementary_Material.docx"]:

@@ -41,9 +41,39 @@
 | SoyNAM (leave-one-environment-out) | Reaction-norm ridge  | centred  | E-TOL-CV       | 0.971      | 0.94 [0.73, 1.00]    | 3154.8       | 3360.5           |
 | SoyNAM (leave-one-environment-out) | Training mean (null) | absolute | LMM-SEP        | 0.884      | 0.72 [0.47, 0.90]    | 4110.4       | 5099.6           |
 | SoyNAM (leave-one-environment-out) | Training mean (null) | absolute | R-CVplus       | 0.890      | 0.61 [0.36, 0.83]    | 3540.0       | 4359.5           |
-| SoyNAM (leave-one-environment-out) | Training mean (null) | absolute | E-CVplus       | 0.947      | 0.83 [0.59, 0.96]    | 4163.8       | 4489.7           |
+| SoyNAM (leave-one-environment-out) | Training mean (null) | absolute | E-CVplus       | 0.948      | 0.83 [0.59, 0.96]    | 4184.1       | 4505.0           |
 | SoyNAM (leave-one-environment-out) | Training mean (null) | absolute | E-CQR          | n/a (∞)    | n/a (∞)              | ∞            | ∞                |
-| SoyNAM (leave-one-environment-out) | Training mean (null) | absolute | E-TOL-CV       | 0.978      | 1.00 [0.81, 1.00]    | 4640.1       | 4755.0           |
+| SoyNAM (leave-one-environment-out) | Training mean (null) | absolute | E-TOL-CV       | 0.978      | 1.00 [0.81, 1.00]    | 4648.4       | 4762.2           |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | absolute | LMM-SEP        | 0.885      | 0.72 [0.47, 0.90]    | 4112.1       | 5099.1           |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | absolute | LMM-SEP-het    | 0.886      | 0.72 [0.47, 0.90]    | 4126.9       | 5094.2           |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | absolute | R-CVplus       | 0.892      | 0.67 [0.41, 0.87]    | 3527.5       | 4332.9           |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | absolute | E-CVplus       | 0.947      | 0.83 [0.59, 0.96]    | 4146.4       | 4479.0           |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | absolute | E-CQR          | n/a (∞)    | n/a (∞)              | ∞            | ∞                |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | absolute | E-TOL-CV       | 0.979      | 1.00 [0.81, 1.00]    | 4633.4       | 4748.6           |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | centred  | LMM-SEP        | 0.894      | 0.61 [0.36, 0.83]    | 2227.8       | 2988.3           |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | centred  | LMM-SEP-het    | 0.897      | 0.61 [0.36, 0.83]    | 2252.7       | 2988.7           |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | centred  | R-CVplus       | 0.894      | 0.56 [0.31, 0.78]    | 2164.2       | 2935.3           |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | centred  | E-CVplus       | 0.952      | 0.89 [0.65, 0.99]    | 2762.7       | 3094.4           |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | centred  | E-CQR          | n/a (∞)    | n/a (∞)              | ∞            | ∞                |
+| SoyNAM (leave-one-environment-out) | GBLUP (REML)         | centred  | E-TOL-CV       | 0.973      | 0.94 [0.73, 1.00]    | 3161.2       | 3354.0           |
+| SoyNAM 2013 (forward)              | Reaction-norm ridge  | absolute | LMM-SEP        | 0.812      | 0.43 [0.10, 0.82]    | 4497.7       | 6337.2           |
+| SoyNAM 2013 (forward)              | Reaction-norm ridge  | absolute | LMM-SEP-het    | 0.807      | 0.43 [0.10, 0.82]    | 4464.7       | 6366.8           |
+| SoyNAM 2013 (forward)              | Reaction-norm ridge  | absolute | R-CVplus       | 0.858      | 0.57 [0.18, 0.90]    | 3323.7       | 4441.1           |
+| SoyNAM 2013 (forward)              | Reaction-norm ridge  | absolute | E-CVplus       | 0.983      | 1.00 [0.59, 1.00]    | 4957.6       | 5046.4           |
+| SoyNAM 2013 (forward)              | Reaction-norm ridge  | absolute | E-CQR          | n/a (∞)    | n/a (∞)              | ∞            | ∞                |
+| SoyNAM 2013 (forward)              | Reaction-norm ridge  | absolute | E-TOL-CV       | 0.978      | 1.00 [0.59, 1.00]    | 4758.2       | 4880.8           |
+| SoyNAM 2013 (forward)              | Training mean (null) | absolute | LMM-SEP        | 0.812      | 0.43 [0.10, 0.82]    | 4497.7       | 6337.2           |
+| SoyNAM 2013 (forward)              | Training mean (null) | absolute | LMM-SEP-het    | 0.807      | 0.43 [0.10, 0.82]    | 4464.7       | 6366.8           |
+| SoyNAM 2013 (forward)              | Training mean (null) | absolute | R-CVplus       | 0.884      | 0.57 [0.18, 0.90]    | 3414.5       | 4265.9           |
+| SoyNAM 2013 (forward)              | Training mean (null) | absolute | E-CVplus       | 0.983      | 1.00 [0.59, 1.00]    | 4795.5       | 4886.3           |
+| SoyNAM 2013 (forward)              | Training mean (null) | absolute | E-CQR          | n/a (∞)    | n/a (∞)              | ∞            | ∞                |
+| SoyNAM 2013 (forward)              | Training mean (null) | absolute | E-TOL-CV       | 0.973      | 1.00 [0.59, 1.00]    | 4527.6       | 4676.6           |
+| SoyNAM 2013 (forward)              | GBLUP (REML)         | absolute | LMM-SEP        | 0.812      | 0.43 [0.10, 0.82]    | 4497.7       | 6337.2           |
+| SoyNAM 2013 (forward)              | GBLUP (REML)         | absolute | LMM-SEP-het    | 0.807      | 0.43 [0.10, 0.82]    | 4464.7       | 6366.8           |
+| SoyNAM 2013 (forward)              | GBLUP (REML)         | absolute | R-CVplus       | 0.881      | 0.57 [0.18, 0.90]    | 3450.8       | 4340.9           |
+| SoyNAM 2013 (forward)              | GBLUP (REML)         | absolute | E-CVplus       | 0.983      | 1.00 [0.59, 1.00]    | 4927.4       | 5021.2           |
+| SoyNAM 2013 (forward)              | GBLUP (REML)         | absolute | E-CQR          | n/a (∞)    | n/a (∞)              | ∞            | ∞                |
+| SoyNAM 2013 (forward)              | GBLUP (REML)         | absolute | E-TOL-CV       | 0.980      | 1.00 [0.59, 1.00]    | 4774.0       | 4883.0           |
 | G2F leave-one-year-out: 2014       | Reaction-norm ridge  | absolute | LMM-SEP        | 0.854      | 0.57 [0.34, 0.78]    | 135.9        | 189.3            |
 | G2F leave-one-year-out: 2015       | Reaction-norm ridge  | absolute | LMM-SEP        | 0.849      | 0.52 [0.30, 0.74]    | 135.7        | 204.8            |
 | G2F leave-one-year-out: 2016       | Reaction-norm ridge  | absolute | LMM-SEP        | 0.839      | 0.70 [0.47, 0.87]    | 136.9        | 234.3            |

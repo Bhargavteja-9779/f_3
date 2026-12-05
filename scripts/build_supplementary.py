@@ -38,7 +38,7 @@ PREREG = {"release_g2f_forward", "release_soynam_loeo", "release_g2f_forward_rev
           "secondary_sens_g2f", "secondary_sens_soynam", "secondary_cv00_soynam"}
 AMEND_BEFORE = {"release_g2f_forward_lmmbase": "Registered amendment (Amendment 2, before the run; G2F part reported as post hoc)",
                 "release_soynam_loeo_lmmbase": "Registered amendment (Amendment 2, before any SoyNAM result; confirmatory)"}
-RESTART_CHANGE = {"fbdb79b": "fold-level checkpoints", "eebd805": "ridge tuning with Gram-matrix reuse, numerically equivalent",
+RESTART_CHANGE = {"3cc36da": "memory-saving CV+ evaluation, identical intervals (f)", "fbdb79b": "fold-level checkpoints", "eebd805": "ridge tuning with Gram-matrix reuse, numerically equivalent",
                   "7d845ad": "LightGBM thread count, identical predictions"}
 
 
@@ -81,6 +81,10 @@ def table_access():
             n = "First launch, with the one-line fix of (c)"
         elif ts.startswith("2026-12-03 19:32:56"):
             n = "Relaunch of the run of (b) with the correct reason"
+        elif ts.startswith("2026-12-05 20:04"):
+            n = "Restarted alone after an out-of-memory stop (f)"
+        elif "memory_diagnosis" in str(r.get("reason", "")):
+            n = "Diagnosis of the out-of-memory stop under a memory cap; stopped before any unit finished (f)"
         elif ex.startswith("posthoc_lmm_tol"):
             n = "Analysis of saved predictions; no model fitted (d)"
         elif ex == "posthoc_soynam_forward" and ex in seen and ts.startswith("2026-12-03 20:34"):
@@ -124,7 +128,10 @@ def table_access():
             "(c) Amendment 6, SoyNAM part: ridge tuning was requested although the SoyNAM battery has no ridge centre. "
             "(d) Post hoc parametric per-environment interval LMM-TOL (Section 2.7) computed from predictions saved by "
             "earlier runs. "
-            "(e) Results of this run are still being computed at submission ([pending] values in the main text).\n\n"
+            "(e) Duplicate log row: the job queue logged the same launch twice. "
+            "(f) The post hoc SoyNAM forward split stopped twice on the memory limit; a diagnosis run under a memory cap "
+            "stopped before any unit finished, and the run was completed after a memory-only change to the CV+ evaluation "
+            "that gives identical intervals.\n\n"
             + md_table(d))
 
 

@@ -10,6 +10,10 @@
 | posthoc_g2f_forward_gblup   | gblup      | absolute |   43.93  |          0.421 |     44.292 |              0.393 |
 | posthoc_g2f_forward_gblup   | gblup      | centred  |   24.612 |          0.421 |     26.955 |              0.399 |
 | posthoc_g2f_loyo            | rn_ridge   | absolute |   47.877 |          0.258 |     46.467 |              0.299 |
+| posthoc_soynam_forward      | gblup      | absolute | 1120.7   |          0.196 |   1584.11  |              0.082 |
+| posthoc_soynam_forward      | rn_ridge   | absolute | 1146.84  |          0.075 |   1584.11  |              0.082 |
+| posthoc_soynam_loeo_gblup   | gblup      | absolute | 1048.27  |          0.25  |   1214.94  |              0.098 |
+| posthoc_soynam_loeo_gblup   | gblup      | centred  |  658.443 |          0.25  |    676.824 |              0.098 |
 | release_g2f_forward         | lgbm       | absolute |   41.771 |          0.509 |     44.292 |              0.393 |
 | release_g2f_forward         | main_ridge | absolute |   61.127 |          0.267 |     44.292 |              0.393 |
 | release_g2f_forward         | rn_ridge   | absolute |   55.337 |          0.32  |     44.292 |              0.393 |

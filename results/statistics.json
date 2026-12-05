@@ -2370,6 +2370,1497 @@
    }
   }
  },
+ "posthoc_soynam_forward": {
+  "gblup": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.06065472513897463,
+      "hodges_lehmann": 0.08263292719780962,
+      "hl_ci": [
+       0.031164427003982142,
+       0.18918714495143846
+      ],
+      "mean_diff": 0.10172262601626349,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.06077825818406435,
+      "hodges_lehmann": 0.0830226209997991,
+      "hl_ci": [
+       0.031089927223237168,
+       0.1906911764705882
+      ],
+      "mean_diff": 0.10215766739700058,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.41612149532710274,
+      "hodges_lehmann": 0.3979249158138257,
+      "hl_ci": [
+       0.126989376025209,
+       0.6455727554179567
+      ],
+      "mean_diff": 0.3943472860075573,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.38169781931464164,
+      "hodges_lehmann": 0.3778694984981691,
+      "hl_ci": [
+       0.11828975668668532,
+       0.6664344175302187
+      ],
+      "mean_diff": 0.3992144005678005,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.09845201238390089,
+      "hodges_lehmann": 0.1300234508571693,
+      "hl_ci": [
+       0.023100679431747984,
+       0.32784750151905323
+      ],
+      "mean_diff": 0.17136316149503955,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.03421865348980857,
+      "hodges_lehmann": 0.03653973799931781,
+      "hl_ci": [
+       0.0005839984426708744,
+       0.31160784313725487
+      ],
+      "mean_diff": 0.11929931146447996,
+      "p": 0.078125,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.03827450980392155,
+      "hodges_lehmann": 0.04843632086652419,
+      "hl_ci": [
+       0.0196702609756582,
+       0.1221253191751378
+      ],
+      "mean_diff": 0.06345272944957603,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.08953560371517022,
+      "hodges_lehmann": 0.12779434868998663,
+      "hl_ci": [
+       0.02186534898085246,
+       0.3220068984307938
+      ],
+      "mean_diff": 0.1687633059187295,
+      "p": 0.015625,
+      "p_holm": 0.125
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": -3449.7103865996905,
+      "hodges_lehmann": -3306.115773936177,
+      "hl_ci": [
+       -3584.7132225028854,
+       -2869.131667594601
+      ],
+      "mean_diff": -3262.526942231479,
+      "p": 0.015625,
+      "p_holm": 0.046875
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": 0.0,
+      "hodges_lehmann": 0.0,
+      "hl_ci": [
+       0.0,
+       0.0
+      ],
+      "mean_diff": 0.0,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": -3449.7103865996905,
+      "hodges_lehmann": -3306.115773936177,
+      "hl_ci": [
+       -3584.7132225028854,
+       -2869.131667594601
+      ],
+      "mean_diff": -3262.526942231479,
+      "p": 0.015625,
+      "p_holm": 0.046875
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": -22.397487907322102,
+      "hodges_lehmann": -729.1730632242952,
+      "hl_ci": [
+       -3304.518606709079,
+       221.85828815359673
+      ],
+      "mean_diff": -1454.2670594538806,
+      "p": 0.46875,
+      "p_holm": 0.9375
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": 116.27855887744408,
+      "hodges_lehmann": -579.7828273599503,
+      "hl_ci": [
+       -3184.929195374794,
+       375.25258091292017
+      ],
+      "mean_diff": -1316.0458598164057,
+      "p": 0.578125,
+      "p_holm": 0.9375
+     }
+    ]
+   }
+  },
+  "null": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.08270588235294107,
+      "hodges_lehmann": 0.08544022957269021,
+      "hl_ci": [
+       0.03933083017812375,
+       0.16566538996611496
+      ],
+      "mean_diff": 0.09913930329661964,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.08266666666666667,
+      "hodges_lehmann": 0.08541877043904123,
+      "hl_ci": [
+       0.03930837719172062,
+       0.16443473770394013
+      ],
+      "mean_diff": 0.09884329979730598,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.44299065420560757,
+      "hodges_lehmann": 0.3995532909955373,
+      "hl_ci": [
+       0.12287201142314857,
+       0.6245820433436531
+      ],
+      "mean_diff": 0.39409965075316017,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.40856697819314647,
+      "hodges_lehmann": 0.38873984680951634,
+      "hl_ci": [
+       0.1141723920846249,
+       0.6607443420564714
+      ],
+      "mean_diff": 0.39896676531340336,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.07746130030959741,
+      "hodges_lehmann": 0.12477577283859342,
+      "hl_ci": [
+       0.019333333333333313,
+       0.3307867249211539
+      ],
+      "mean_diff": 0.17111552624064244,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.27574793125397834,
+      "hodges_lehmann": 0.3749071320672259,
+      "hl_ci": [
+       0.12251767896870952,
+       0.8115264797507789
+      ],
+      "mean_diff": 0.392959693194868,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.052274509803921454,
+      "hodges_lehmann": 0.051901159835497396,
+      "hl_ci": [
+       0.019281872173515263,
+       0.09808049535603713
+      ],
+      "mean_diff": 0.05839159804875122,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.053993808049535574,
+      "hodges_lehmann": 0.11890889977357796,
+      "hl_ci": [
+       0.009058823529411897,
+       0.30809114078489247
+      ],
+      "mean_diff": 0.16164086863936392,
+      "p": 0.03125,
+      "p_holm": 0.125
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": -3473.842754801047,
+      "hodges_lehmann": -3066.192360859327,
+      "hl_ci": [
+       -3502.8606736388997,
+       -2295.2796273959016
+      ],
+      "mean_diff": -2912.4581843865517,
+      "p": 0.015625,
+      "p_holm": 0.046875
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": 0.0,
+      "hodges_lehmann": 0.0,
+      "hl_ci": [
+       0.0,
+       0.0
+      ],
+      "mean_diff": 0.0,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": -3473.842754801047,
+      "hodges_lehmann": -3066.192360859327,
+      "hl_ci": [
+       -3502.8606736388997,
+       -2295.2796273959016
+      ],
+      "mean_diff": -2912.4581843865517,
+      "p": 0.015625,
+      "p_holm": 0.046875
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": -231.40684761867033,
+      "hodges_lehmann": -966.2299043920714,
+      "hl_ci": [
+       -3483.9305903262675,
+       5.383683751932949
+      ],
+      "mean_diff": -1660.6306128675128,
+      "p": 0.109375,
+      "p_holm": 0.21875
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": -13.021081427784338,
+      "hodges_lehmann": -710.6814099315714,
+      "hl_ci": [
+       -3339.841474749719,
+       243.5275388982991
+      ],
+      "mean_diff": -1450.9259796139324,
+      "p": 0.46875,
+      "p_holm": 0.46875
+     }
+    ]
+   }
+  },
+  "rn_ridge": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.08121568627450981,
+      "hodges_lehmann": 0.1085650880939201,
+      "hl_ci": [
+       0.04249438470913732,
+       0.21099234845554826
+      ],
+      "mean_diff": 0.12335005337813985,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.08015686274509815,
+      "hodges_lehmann": 0.11092363790943907,
+      "hl_ci": [
+       0.04201515631019259,
+       0.21586061114221883
+      ],
+      "mean_diff": 0.1258427061344957,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.4277258566978194,
+      "hodges_lehmann": 0.4039854380074983,
+      "hl_ci": [
+       0.12695016033893453,
+       0.6359752321981422
+      ],
+      "mean_diff": 0.3949089083384943,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.39330218068535827,
+      "hodges_lehmann": 0.3839300206918417,
+      "hl_ci": [
+       0.11825054100041085,
+       0.6595142244668095
+      ],
+      "mean_diff": 0.39977602289873754,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.08885448916408656,
+      "hodges_lehmann": 0.1276240700522157,
+      "hl_ci": [
+       0.02421247683755401,
+       0.3288509205945044
+      ],
+      "mean_diff": 0.17192478382597656,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.035330450895614596,
+      "hodges_lehmann": 0.03681768735076932,
+      "hl_ci": [
+       0.0005839984426708744,
+       0.31152941176470594
+      ],
+      "mean_diff": 0.11986093379541699,
+      "p": 0.078125,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.03713725490196074,
+      "hodges_lehmann": 0.05181587803356766,
+      "hl_ci": [
+       0.018186157377762087,
+       0.11938136305823183
+      ],
+      "mean_diff": 0.06473189945949206,
+      "p": 0.015625,
+      "p_holm": 0.125
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 7,
+      "median_diff": 0.07523219814241477,
+      "hodges_lehmann": 0.12421849729679776,
+      "hl_ci": [
+       0.020753551575046325,
+       0.31364803053538187
+      ],
+      "mean_diff": 0.1660958642457501,
+      "p": 0.015625,
+      "p_holm": 0.125
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": -3556.5181612924334,
+      "hodges_lehmann": -3419.370486569821,
+      "hl_ci": [
+       -3620.607660535798,
+       -2361.978470550427
+      ],
+      "mean_diff": -3044.4032835448775,
+      "p": 0.015625,
+      "p_holm": 0.046875
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": 0.0,
+      "hodges_lehmann": 0.0,
+      "hl_ci": [
+       0.0,
+       0.0
+      ],
+      "mean_diff": 0.0,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": -3556.5181612924334,
+      "hodges_lehmann": -3419.370486569821,
+      "hl_ci": [
+       -3620.607660535798,
+       -2361.978470550427
+      ],
+      "mean_diff": -3044.4032835448775,
+      "p": 0.015625,
+      "p_holm": 0.046875
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": -42.51191868603473,
+      "hodges_lehmann": -746.030143684648,
+      "hl_ci": [
+       -3273.0448741821797,
+       206.06989777558738
+      ],
+      "mean_diff": -1456.4381997669975,
+      "p": 0.46875,
+      "p_holm": 0.9375
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 7,
+      "median_diff": 141.69915658674108,
+      "hodges_lehmann": -560.9995262879584,
+      "hl_ci": [
+       -3171.8765348376555,
+       405.1355372966973
+      ],
+      "mean_diff": -1290.8202951192682,
+      "p": 0.578125,
+      "p_holm": 0.9375
+     }
+    ]
+   }
+  }
+ },
+ "posthoc_soynam_loeo_gblup": {
+  "gblup": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.034198254582916365,
+      "hodges_lehmann": 0.046631470401018504,
+      "hl_ci": [
+       0.023195168119551746,
+       0.08138946745617687
+      ],
+      "mean_diff": 0.055171065931873646,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.03469291857835188,
+      "hodges_lehmann": 0.046844353914704095,
+      "hl_ci": [
+       0.022586102117061135,
+       0.08191651862683919
+      ],
+      "mean_diff": 0.055722088258151614,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.3117971184021839,
+      "hodges_lehmann": 0.401735301257763,
+      "hl_ci": [
+       0.20309137155155543,
+       0.5320358937270682
+      ],
+      "mean_diff": 0.3932662583577237,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.3575366670898451,
+      "hodges_lehmann": 0.4242495060214677,
+      "hl_ci": [
+       0.23642047363259722,
+       0.5595665634674922
+      ],
+      "mean_diff": 0.41920451157443667,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.01029869891881996,
+      "hodges_lehmann": 0.01867710599360034,
+      "hl_ci": [
+       0.0017795298185592223,
+       0.13926054670462
+      ],
+      "mean_diff": 0.0627645901675117,
+      "p": 0.0182342529296875,
+      "p_holm": 0.0182342529296875
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.26266888273801425,
+      "hodges_lehmann": 0.27318524395081323,
+      "hl_ci": [
+       0.09919703520691792,
+       0.48304678876678875
+      ],
+      "mean_diff": 0.3029349375634687,
+      "p": 0.0055999755859375,
+      "p_holm": 0.011199951171875
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.019966351300325758,
+      "hodges_lehmann": 0.03485332829699478,
+      "hl_ci": [
+       0.01544209215442105,
+       0.06238064926798226
+      ],
+      "mean_diff": 0.042957693252320205,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.032668132107691705,
+      "hodges_lehmann": 0.04957647058823522,
+      "hl_ci": [
+       0.016790698704046945,
+       0.16145517058364728
+      ],
+      "mean_diff": 0.09458084274880381,
+      "p": 0.0004207907816778689,
+      "p_holm": 0.0012623723450336066
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 18,
+      "median_diff": -2224.595948037693,
+      "hodges_lehmann": -2410.416570537059,
+      "hl_ci": [
+       -3082.155963835822,
+       -1745.7463375064772
+      ],
+      "mean_diff": -2508.164681014832,
+      "p": 7.62939453125e-06,
+      "p_holm": 2.288818359375e-05
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 18,
+      "median_diff": 0.0,
+      "hodges_lehmann": 0.0,
+      "hl_ci": [
+       0.0,
+       0.0
+      ],
+      "mean_diff": 0.0,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 18,
+      "median_diff": -2224.595948037693,
+      "hodges_lehmann": -2410.416570537059,
+      "hl_ci": [
+       -3082.155963835822,
+       -1745.7463375064772
+      ],
+      "mean_diff": -2508.164681014832,
+      "p": 7.62939453125e-06,
+      "p_holm": 2.288818359375e-05
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 18,
+      "median_diff": 195.20715220538386,
+      "hodges_lehmann": 161.945205512935,
+      "hl_ci": [
+       -593.0355418995696,
+       311.92187118959464
+      ],
+      "mean_diff": -350.4729785845577,
+      "p": 0.6094589233398438,
+      "p_holm": 0.6094589233398438
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 18,
+      "median_diff": -168.57459570298624,
+      "hodges_lehmann": -184.7370637394738,
+      "hl_ci": [
+       -966.0629079550426,
+       -24.985322377200745
+      ],
+      "mean_diff": -620.092409309388,
+      "p": 0.03423309326171875,
+      "p_holm": 0.0684661865234375
+     }
+    ]
+   },
+   "centred": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.05427831614764744,
+      "hodges_lehmann": 0.05793357933579324,
+      "hl_ci": [
+       0.0427267896678965,
+       0.07351186790505676
+      ],
+      "mean_diff": 0.05834337254144558,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.05485007069696868,
+      "hodges_lehmann": 0.05723012094207508,
+      "hl_ci": [
+       0.0417910447761195,
+       0.0728827951343679
+      ],
+      "mean_diff": 0.05797754657785118,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.05480200856364348,
+      "hodges_lehmann": 0.06231972615943304,
+      "hl_ci": [
+       0.04475315247508266,
+       0.09772654388858354
+      ],
+      "mean_diff": 0.07080152478198731,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.0717300739587387,
+      "hodges_lehmann": 0.07830217046634952,
+      "hl_ci": [
+       0.057067998364275396,
+       0.1148743319342842
+      ],
+      "mean_diff": 0.08414952655729202,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.0547558080720994,
+      "hodges_lehmann": 0.05728986887407511,
+      "hl_ci": [
+       0.04391999999999996,
+       0.07187185654931127
+      ],
+      "mean_diff": 0.05777516771103938,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.05627787644698867,
+      "hodges_lehmann": 0.05919390405663838,
+      "hl_ci": [
+       0.045413520632133386,
+       0.07215810257475958
+      ],
+      "mean_diff": 0.05854843262678972,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.04723908220390616,
+      "hodges_lehmann": 0.0493779357897004,
+      "hl_ci": [
+       0.03501960784313718,
+       0.06304524278088633
+      ],
+      "mean_diff": 0.0497577064024318,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 18,
+      "median_diff": 0.07395403058508193,
+      "hodges_lehmann": 0.07873216633841301,
+      "hl_ci": [
+       0.0583981916201484,
+       0.09864342179235647
+      ],
+      "mean_diff": 0.07915666631923328,
+      "p": 7.62939453125e-06,
+      "p_holm": 6.103515625e-05
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 18,
+      "median_diff": -1061.3047082697844,
+      "hodges_lehmann": -1000.1478197723418,
+      "hl_ci": [
+       -1199.7837092696564,
+       -788.3853580500663
+      ],
+      "mean_diff": -1022.5018575847444,
+      "p": 7.62939453125e-06,
+      "p_holm": 2.288818359375e-05
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 18,
+      "median_diff": 0.0,
+      "hodges_lehmann": 0.0,
+      "hl_ci": [
+       0.0,
+       0.0
+      ],
+      "mean_diff": 0.0,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 18,
+      "median_diff": -1061.3047082697844,
+      "hodges_lehmann": -1000.1478197723418,
+      "hl_ci": [
+       -1199.7837092696564,
+       -788.3853580500663
+      ],
+      "mean_diff": -1022.5018575847444,
+      "p": 7.62939453125e-06,
+      "p_holm": 2.288818359375e-05
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 18,
+      "median_diff": 517.627459888997,
+      "hodges_lehmann": 417.5004254395594,
+      "hl_ci": [
+       163.76858213649507,
+       601.7000162734391
+      ],
+      "mean_diff": 365.7102506684231,
+      "p": 0.0055999755859375,
+      "p_holm": 0.011199951171875
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 18,
+      "median_diff": 206.70688235207535,
+      "hodges_lehmann": 135.49405843788463,
+      "hl_ci": [
+       -34.87159601820258,
+       278.26298834708837
+      ],
+      "mean_diff": 106.12901117051781,
+      "p": 0.11870574951171875,
+      "p_holm": 0.11870574951171875
+     }
+    ]
+   }
+  }
+ },
+ "posthoc_soynam_loeo_reveal_checks_k1": {
+  "rn_ridge": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ]
+   }
+  }
+ },
+ "posthoc_soynam_loeo_reveal_checks_k10": {
+  "rn_ridge": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ]
+   }
+  }
+ },
+ "posthoc_soynam_loeo_reveal_checks_k3": {
+  "rn_ridge": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ]
+   }
+  }
+ },
+ "posthoc_soynam_loeo_reveal_checks_k5": {
+  "rn_ridge": {
+   "absolute": {
+    "coverage_vs_env_level": [
+     {
+      "a": "E-CVplus",
+      "b": "R-SCP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CVplus",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "R-CQR",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "QGBM",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "BayesRidge",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "Param2L",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "coverage",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "enviromic_efficiency": [
+     {
+      "a": "E-TOL-CV",
+      "b": "EN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EW-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-TOL-CV",
+      "b": "EWN-TOL-CV",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ],
+    "vs_lmm_interval_score": [
+     {
+      "a": "E-TOL-CV",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     },
+     {
+      "a": "E-CVplus",
+      "b": "LMM-SEP",
+      "metric": "interval_score",
+      "n": 0,
+      "p": null,
+      "note": "insufficient or infinite"
+     }
+    ]
+   }
+  }
+ },
  "release_g2f_forward": {
   "lgbm": {
    "absolute": {
@@ -4339,13 +5830,13 @@
       "b": "R-SCP",
       "metric": "coverage",
       "n": 18,
-      "median_diff": 0.03989477278960557,
-      "hodges_lehmann": 0.049377339274347565,
+      "median_diff": 0.04370153447419728,
+      "hodges_lehmann": 0.0501967315907042,
       "hl_ci": [
-       0.026483760683760682,
-       0.08439507107699729
+       0.026683871479571575,
+       0.08272829539295962
       ],
-      "mean_diff": 0.05801914508971522,
+      "mean_diff": 0.05815847051662512,
       "p": 7.62939453125e-06,
       "p_holm": 6.103515625e-05
      },
@@ -4354,13 +5845,13 @@
       "b": "R-CVplus",
       "metric": "coverage",
       "n": 18,
-      "median_diff": 0.040664860014875626,
-      "hodges_lehmann": 0.04815081686625605,
+      "median_diff": 0.04372114231733454,
+      "hodges_lehmann": 0.049974603863685574,
       "hl_ci": [
-       0.026484285862710677,
-       0.08487881343292147
+       0.026567203490678315,
+       0.08397658874189667
       ],
-      "mean_diff": 0.05755421558644599,
+      "mean_diff": 0.05850626743587014,
       "p": 7.62939453125e-06,
       "p_holm": 6.103515625e-05
      },
@@ -4369,13 +5860,13 @@
       "b": "R-CQR",
       "metric": "coverage",
       "n": 18,
-      "median_diff": 0.30729506022388275,
-      "hodges_lehmann": 0.4042558823529412,
+      "median_diff": 0.3108861898780012,
+      "hodges_lehmann": 0.4037273151378924,
       "hl_ci": [
-       0.19563332405798162,
-       0.5415687482891165
+       0.2020567785021855,
+       0.5383687617710052
       ],
-      "mean_diff": 0.392545723086432,
+      "mean_diff": 0.394347755280791,
       "p": 7.62939453125e-06,
       "p_holm": 6.103515625e-05
      },
@@ -4384,13 +5875,13 @@
       "b": "QGBM",
       "metric": "coverage",
       "n": 18,
-      "median_diff": 0.37074631624861737,
-      "hodges_lehmann": 0.42311632746796296,
+      "median_diff": 0.35662573856566243,
+      "hodges_lehmann": 0.4248760455536156,
       "hl_ci": [
-       0.2375005833352778,
-       0.5816398505603985
+       0.23522649344567148,
+       0.5759911332503114
       ],
-      "mean_diff": 0.42194354045130456,
+      "mean_diff": 0.4202860084975041,
       "p": 7.62939453125e-06,
       "p_holm": 6.103515625e-05
      },
@@ -4399,28 +5890,28 @@
       "b": "LMM-SEP",
       "metric": "coverage",
       "n": 18,
-      "median_diff": 0.01565500534925024,
-      "hodges_lehmann": 0.017831109435744674,
+      "median_diff": 0.015691535570235393,
+      "hodges_lehmann": 0.01906038116181058,
       "hl_ci": [
-       0.0033938413635055675,
-       0.13877494827798376
+       0.005882499823624487,
+       0.13921250394771573
       ],
-      "mean_diff": 0.06314165951482716,
-      "p": 0.03515697309591544,
-      "p_holm": 0.03515697309591544
+      "mean_diff": 0.06407372275711559,
+      "p": 0.02772031386394524,
+      "p_holm": 0.02772031386394524
      },
      {
       "a": "E-CVplus",
       "b": "BayesRidge",
       "metric": "coverage",
       "n": 18,
-      "median_diff": 0.43186754239466363,
-      "hodges_lehmann": 0.46638480392156867,
+      "median_diff": 0.43435493556908356,
+      "hodges_lehmann": 0.4678480392156863,
       "hl_ci": [
-       0.2686458188031803,
-       0.6821256344447386
+       0.2714406296689926,
+       0.6822383849567636
       ],
-      "mean_diff": 0.46378527392355967,
+      "mean_diff": 0.4647173371658481,
       "p": 0.00032806396484375,
       "p_holm": 0.00098419189453125
      },
@@ -4429,13 +5920,13 @@
       "b": "Param2L",
       "metric": "coverage",
       "n": 18,
-      "median_diff": 0.027220869817970506,
-      "hodges_lehmann": 0.03451112500950004,
+      "median_diff": 0.027134602574816147,
+      "hodges_lehmann": 0.03505802673456404,
       "hl_ci": [
-       0.016267459811377505,
-       0.05923737422600595
+       0.01623885759619209,
+       0.06330176613644417
       ],
-      "mean_diff": 0.04191915674427277,
+      "mean_diff": 0.042186718324567114,
       "p": 7.62939453125e-06,
       "p_holm": 6.103515625e-05
      },
@@ -4444,13 +5935,13 @@
       "b": "LMM-SEP",
       "metric": "coverage",
       "n": 18,
-      "median_diff": 0.032448997202339847,
-      "hodges_lehmann": 0.04137628242637015,
+      "median_diff": 0.032603413508701884,
+      "hodges_lehmann": 0.03997453851050281,
       "hl_ci": [
-       0.016702345495160087,
-       0.1610541399417656
+       0.016543882030485402,
+       0.16188554587949205
       ],
-      "mean_diff": 0.09383451491776672,
+      "mean_diff": 0.09392822618068257,
       "p": 0.0008458546226604534,
       "p_holm": 0.0016917092453209068
      }
@@ -4461,13 +5952,13 @@
       "b": "EN-TOL-CV",
       "metric": "interval_score",
       "n": 18,
-      "median_diff": -1947.3880866068616,
-      "hodges_lehmann": -1929.9290207869176,
+      "median_diff": -2462.33981926624,
+      "hodges_lehmann": -2262.922308416855,
       "hl_ci": [
-       -2516.85275014716,
-       -1348.058868299292
+       -2897.4894280834783,
+       -1702.4251291751082
       ],
-      "mean_diff": -2134.5616263258557,
+      "mean_diff": -2389.1050411462684,
       "p": 7.62939453125e-06,
       "p_holm": 2.288818359375e-05
      },
@@ -4491,13 +5982,13 @@
       "b": "EWN-TOL-CV",
       "metric": "interval_score",
       "n": 18,
-      "median_diff": -1947.3880866068616,
-      "hodges_lehmann": -1929.9290207869176,
+      "median_diff": -2462.33981926624,
+      "hodges_lehmann": -2262.922308416855,
       "hl_ci": [
-       -2516.85275014716,
-       -1348.058868299292
+       -2897.4894280834783,
+       -1702.4251291751082
       ],
-      "mean_diff": -2134.5616263258557,
+      "mean_diff": -2389.1050411462684,
       "p": 7.62939453125e-06,
       "p_holm": 2.288818359375e-05
      }
@@ -4508,13 +5999,13 @@
       "b": "LMM-SEP",
       "metric": "interval_score",
       "n": 18,
-      "median_diff": 180.93539317465002,
-      "hodges_lehmann": 140.88736769217576,
+      "median_diff": 186.95208321709833,
+      "hodges_lehmann": 166.08806374703545,
       "hl_ci": [
-       -620.1931409142358,
-       317.85741977476164
+       -575.2043931406456,
+       324.5685032229335
       ],
-      "mean_diff": -344.5976981987565,
+      "mean_diff": -337.384748561593,
       "p": 0.6094589233398438,
       "p_holm": 0.6094589233398438
      },
@@ -4523,15 +6014,15 @@
       "b": "LMM-SEP",
       "metric": "interval_score",
       "n": 18,
-      "median_diff": -134.0842618583597,
-      "hodges_lehmann": -148.6574768606929,
+      "median_diff": -119.49065201280246,
+      "hodges_lehmann": -130.29068930296307,
       "hl_ci": [
-       -980.5041123884612,
-       11.358812610733821
+       -960.053071970091,
+       37.700100053322785
       ],
-      "mean_diff": -609.8570162277176,
-      "p": 0.0599365234375,
-      "p_holm": 0.119873046875
+      "mean_diff": -594.5874155788756,
+      "p": 0.0987396240234375,
+      "p_holm": 0.197479248046875
      }
     ]
    }

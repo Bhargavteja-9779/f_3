@@ -72,6 +72,76 @@
     }
    }
   },
+  "posthoc_g2f_forward_reveal_checks": {
+   "rn_ridge": {
+    "absolute": {
+     "n_folds": 10,
+     "at_max": 0,
+     "at_min": 0,
+     "seeds": [
+      "seed_0",
+      "seed_1",
+      "seed_2",
+      "seed_3",
+      "seed_4",
+      "seed_5",
+      "seed_6",
+      "seed_7",
+      "seed_8",
+      "seed_9"
+     ],
+     "share_at_max": 0.0
+    }
+   }
+  },
+  "posthoc_g2f_loyo": {
+   "rn_ridge": {
+    "absolute": {
+     "n_folds": 20,
+     "at_max": 0,
+     "at_min": 0,
+     "seeds": [
+      "seed_0",
+      "seed_1",
+      "seed_2",
+      "seed_3",
+      "seed_4"
+     ],
+     "share_at_max": 0.0
+    }
+   }
+  },
+  "posthoc_soynam_forward": {
+   "rn_ridge": {
+    "absolute": {
+     "n_folds": 5,
+     "at_max": 5,
+     "at_min": 0,
+     "seeds": [
+      "seed_0",
+      "seed_1",
+      "seed_2",
+      "seed_3",
+      "seed_4"
+     ],
+     "share_at_max": 1.0
+    }
+   }
+  },
+  "posthoc_soynam_loeo_reveal_checks": {
+   "rn_ridge": {
+    "absolute": {
+     "n_folds": 36,
+     "at_max": 36,
+     "at_min": 0,
+     "seeds": [
+      "seed_0",
+      "seed_1"
+     ],
+     "share_at_max": 1.0
+    }
+   }
+  },
   "release_g2f_forward": {
    "rn_ridge": {
     "absolute": {
