@@ -66,6 +66,110 @@ dev_g2f_reveal_k3,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage
 dev_g2f_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,65,-46.994,-46.893,"[-49.380, -43.484]",0.0000,0.0000
 dev_g2f_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,65,15.389,12.769,"[9.351, 16.578]",0.0000,0.0000
 dev_g2f_reveal_k5,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,65,0.047,0.049,"[0.042, 0.059]",0.0000,0.0000
+posthoc_g2f_forward_gblup,gblup,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,19,0.009,0.015,"[0.006, 0.030]",0.0015,0.0074
+posthoc_g2f_forward_gblup,gblup,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,19,0.010,0.013,"[0.005, 0.027]",0.0051,0.0152
+posthoc_g2f_forward_gblup,gblup,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,19,0.243,0.238,"[0.156, 0.332]",0.0002,0.0014
+posthoc_g2f_forward_gblup,gblup,absolute,coverage_vs_env_level,E-CVplus,QGBM,coverage,19,0.401,0.336,"[0.249, 0.461]",0.0000,0.0000
+posthoc_g2f_forward_gblup,gblup,absolute,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,19,0.009,0.010,"[-0.022, 0.081]",0.4925,0.4925
+posthoc_g2f_forward_gblup,gblup,absolute,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,19,0.150,0.216,"[0.125, 0.361]",0.0002,0.0014
+posthoc_g2f_forward_gblup,gblup,absolute,coverage_vs_env_level,E-CVplus,Param2L,coverage,19,0.000,0.005,"[0.000, 0.011]",0.0077,0.0154
+posthoc_g2f_forward_gblup,gblup,absolute,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,19,0.034,0.046,"[0.019, 0.117]",0.0023,0.0091
+posthoc_g2f_forward_gblup,gblup,absolute,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,19,-8.551,-9.470,"[-14.511, -5.413]",0.0002,0.0005
+posthoc_g2f_forward_gblup,gblup,absolute,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,19,-1.454,-1.366,"[-3.029, -0.083]",0.0401,0.0401
+posthoc_g2f_forward_gblup,gblup,absolute,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,19,-10.066,-12.993,"[-17.782, -7.452]",0.0002,0.0005
+posthoc_g2f_forward_gblup,gblup,absolute,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,19,31.609,22.857,"[0.899, 36.448]",0.0546,0.1091
+posthoc_g2f_forward_gblup,gblup,absolute,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,19,7.325,6.258,"[-11.297, 12.869]",0.4653,0.4653
+posthoc_g2f_forward_gblup,gblup,centred,coverage_vs_env_level,E-CVplus,R-SCP,coverage,19,0.012,0.014,"[0.007, 0.022]",0.0010,0.0059
+posthoc_g2f_forward_gblup,gblup,centred,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,19,0.015,0.015,"[0.007, 0.022]",0.0033,0.0167
+posthoc_g2f_forward_gblup,gblup,centred,coverage_vs_env_level,E-CVplus,R-CQR,coverage,19,0.018,0.019,"[0.007, 0.034]",0.0065,0.0260
+posthoc_g2f_forward_gblup,gblup,centred,coverage_vs_env_level,E-CVplus,QGBM,coverage,19,0.077,0.078,"[0.056, 0.104]",0.0000,0.0000
+posthoc_g2f_forward_gblup,gblup,centred,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,19,0.020,0.016,"[0.000, 0.034]",0.1089,0.2179
+posthoc_g2f_forward_gblup,gblup,centred,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,19,0.016,0.010,"[-0.008, 0.025]",0.3011,0.3011
+posthoc_g2f_forward_gblup,gblup,centred,coverage_vs_env_level,E-CVplus,Param2L,coverage,19,0.000,0.007,"[0.000, 0.014]",0.0077,0.0260
+posthoc_g2f_forward_gblup,gblup,centred,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,19,0.053,0.053,"[0.033, 0.073]",0.0006,0.0042
+posthoc_g2f_forward_gblup,gblup,centred,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,19,-3.932,-4.543,"[-6.582, -1.985]",0.0010,0.0019
+posthoc_g2f_forward_gblup,gblup,centred,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,19,-0.625,-1.070,"[-1.814, -0.028]",0.0106,0.0106
+posthoc_g2f_forward_gblup,gblup,centred,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,19,-3.341,-4.880,"[-7.878, -2.087]",0.0006,0.0019
+posthoc_g2f_forward_gblup,gblup,centred,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,19,7.351,6.255,"[-6.040, 11.325]",0.2413,0.3913
+posthoc_g2f_forward_gblup,gblup,centred,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,19,-5.510,-5.261,"[-12.909, 3.285]",0.1956,0.3913
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,QGBM,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,Param2L,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k1,rn_ridge,absolute,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,QGBM,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,Param2L,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k10,rn_ridge,absolute,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,QGBM,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,Param2L,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k3,rn_ridge,absolute,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,QGBM,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,Param2L,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_forward_reveal_checks_k5,rn_ridge,absolute,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,0,inf,inf,,NA,NA
+posthoc_g2f_loyo,null,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,84,0.011,0.015,"[0.010, 0.019]",0.0000,0.0000
+posthoc_g2f_loyo,null,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,84,0.011,0.015,"[0.010, 0.022]",0.0000,0.0000
+posthoc_g2f_loyo,null,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,84,0.150,0.178,"[0.143, 0.221]",0.0000,0.0000
+posthoc_g2f_loyo,null,absolute,coverage_vs_env_level,E-CVplus,QGBM,coverage,84,0.235,0.267,"[0.219, 0.314]",0.0000,0.0000
+posthoc_g2f_loyo,null,absolute,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,84,0.013,0.022,"[0.010, 0.041]",0.0006,0.0006
+posthoc_g2f_loyo,null,absolute,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,84,0.399,0.420,"[0.357, 0.482]",0.0000,0.0000
+posthoc_g2f_loyo,null,absolute,coverage_vs_env_level,E-CVplus,Param2L,coverage,84,0.000,0.006,"[0.002, 0.009]",0.0000,0.0000
+posthoc_g2f_loyo,null,absolute,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,84,0.038,0.062,"[0.041, 0.099]",0.0000,0.0000
+posthoc_g2f_loyo,null,absolute,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,84,-4.457,-4.013,"[-7.521, -0.018]",0.0482,0.0482
+posthoc_g2f_loyo,null,absolute,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,84,-0.435,-1.510,"[-2.399, -0.563]",0.0001,0.0003
+posthoc_g2f_loyo,null,absolute,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,84,-8.094,-9.154,"[-13.634, -4.545]",0.0002,0.0004
+posthoc_g2f_loyo,null,absolute,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,84,33.231,28.122,"[7.596, 36.265]",0.0070,0.0139
+posthoc_g2f_loyo,null,absolute,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,84,11.609,6.021,"[-4.768, 11.748]",0.2118,0.2118
+posthoc_g2f_loyo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,84,0.141,0.159,"[0.133, 0.187]",0.0000,0.0000
+posthoc_g2f_loyo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,84,0.148,0.165,"[0.137, 0.195]",0.0000,0.0000
+posthoc_g2f_loyo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,84,0.142,0.151,"[0.119, 0.188]",0.0000,0.0000
+posthoc_g2f_loyo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,QGBM,coverage,84,0.217,0.233,"[0.195, 0.279]",0.0000,0.0000
+posthoc_g2f_loyo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,84,0.003,0.008,"[-0.001, 0.021]",0.1102,0.1102
+posthoc_g2f_loyo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,84,0.126,0.138,"[0.110, 0.170]",0.0000,0.0000
+posthoc_g2f_loyo,rn_ridge,absolute,coverage_vs_env_level,E-CVplus,Param2L,coverage,84,0.016,0.023,"[0.016, 0.034]",0.0000,0.0000
+posthoc_g2f_loyo,rn_ridge,absolute,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,84,0.031,0.047,"[0.026, 0.073]",0.0000,0.0000
+posthoc_g2f_loyo,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,84,-1.438,-2.048,"[-5.897, 1.723]",0.2987,0.2987
+posthoc_g2f_loyo,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,84,-0.939,-1.181,"[-2.392, -0.144]",0.0270,0.0539
+posthoc_g2f_loyo,rn_ridge,absolute,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,84,-3.581,-5.564,"[-9.737, -1.950]",0.0030,0.0091
+posthoc_g2f_loyo,rn_ridge,absolute,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,84,25.968,21.125,"[9.716, 27.879]",0.0058,0.0115
+posthoc_g2f_loyo,rn_ridge,absolute,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,84,5.490,3.645,"[-2.037, 8.406]",0.1399,0.1399
 release_g2f_forward,lgbm,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,19,0.344,0.361,"[0.280, 0.472]",0.0000,0.0000
 release_g2f_forward,lgbm,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,19,0.337,0.358,"[0.279, 0.463]",0.0000,0.0000
 release_g2f_forward,lgbm,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,19,0.268,0.283,"[0.178, 0.381]",0.0000,0.0000
@@ -188,6 +292,19 @@ release_soynam_loeo,rn_ridge,centred,vs_lmm_interval_score,E-CVplus,LMM-SEP,inte
 release_soynam_loeo_lmmbase,lmm,absolute,lmm_centred,LMM-E-TOL-CV,LMM-SEP,coverage,18,0.052,0.072,"[0.029, 0.168]",0.0003,0.0008
 release_soynam_loeo_lmmbase,lmm,absolute,lmm_centred,LMM-E-TOL-CV,LMM-SEP,interval_score,18,2842.335,2802.250,"[1463.952, 3248.296]",0.0003,0.0008
 release_soynam_loeo_lmmbase,lmm,absolute,lmm_centred,LMM-E-CVplus,LMM-SEP,interval_score,18,1539.083,1505.248,"[602.234, 1869.995]",0.0104,0.0104
+release_soynam_loeo_null,null,absolute,coverage_vs_env_level,E-CVplus,R-SCP,coverage,18,0.040,0.049,"[0.026, 0.084]",0.0000,0.0001
+release_soynam_loeo_null,null,absolute,coverage_vs_env_level,E-CVplus,R-CVplus,coverage,18,0.041,0.048,"[0.026, 0.085]",0.0000,0.0001
+release_soynam_loeo_null,null,absolute,coverage_vs_env_level,E-CVplus,R-CQR,coverage,18,0.307,0.404,"[0.196, 0.542]",0.0000,0.0001
+release_soynam_loeo_null,null,absolute,coverage_vs_env_level,E-CVplus,QGBM,coverage,18,0.371,0.423,"[0.238, 0.582]",0.0000,0.0001
+release_soynam_loeo_null,null,absolute,coverage_vs_env_level,E-CVplus,LMM-SEP,coverage,18,0.016,0.018,"[0.003, 0.139]",0.0352,0.0352
+release_soynam_loeo_null,null,absolute,coverage_vs_env_level,E-CVplus,BayesRidge,coverage,18,0.432,0.466,"[0.269, 0.682]",0.0003,0.0010
+release_soynam_loeo_null,null,absolute,coverage_vs_env_level,E-CVplus,Param2L,coverage,18,0.027,0.035,"[0.016, 0.059]",0.0000,0.0001
+release_soynam_loeo_null,null,absolute,coverage_vs_env_level,E-TOL-CV,LMM-SEP,coverage,18,0.032,0.041,"[0.017, 0.161]",0.0008,0.0017
+release_soynam_loeo_null,null,absolute,enviromic_efficiency,E-TOL-CV,EN-TOL-CV,interval_score,18,-1947.388,-1929.929,"[-2516.853, -1348.059]",0.0000,0.0000
+release_soynam_loeo_null,null,absolute,enviromic_efficiency,E-TOL-CV,EW-TOL-CV,interval_score,18,0.000,0.000,"[0.000, 0.000]",1.0000,1.0000
+release_soynam_loeo_null,null,absolute,enviromic_efficiency,E-TOL-CV,EWN-TOL-CV,interval_score,18,-1947.388,-1929.929,"[-2516.853, -1348.059]",0.0000,0.0000
+release_soynam_loeo_null,null,absolute,vs_lmm_interval_score,E-TOL-CV,LMM-SEP,interval_score,18,180.935,140.887,"[-620.193, 317.857]",0.6095,0.6095
+release_soynam_loeo_null,null,absolute,vs_lmm_interval_score,E-CVplus,LMM-SEP,interval_score,18,-134.084,-148.657,"[-980.504, 11.359]",0.0599,0.1199
 release_soynam_loeo_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,E-TOL-CV (k=0),interval_score,18,-5.893,80.137,"[-111.038, 256.975]",0.6095,0.6095
 release_soynam_loeo_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,interval_score,18,1086.653,1093.155,"[876.570, 1299.024]",0.0000,0.0000
 release_soynam_loeo_reveal_k1,rn_ridge,absolute,check_informed,CHK-E-TOL-CV,CHK-LMM,coverage,18,0.031,0.045,"[0.020, 0.077]",0.0001,0.0001

@@ -139,6 +139,37 @@ def secondary_tables(SS):
         save(pd.DataFrame(rows), f"table_sensitivity_{ds}", f"Sensitivity to alpha and delta ({ds}, reaction-norm ridge)")
 
 
+def table3_check_informed(M):
+    """Table 3 (manuscript): check-informed intervals with five revealed entries (Amendments 5-6) vs no revealed entries
+    and the mixed-model intervals. Built from results/novelty3/x1_*_summary.json and metrics.json only."""
+    designs = [("G2F 2017 (locked test year)", "tg", "release_g2f_forward_reveal_k5"),
+               ("G2F leave-one-year-out (2014-2017)", "ly", None),
+               ("SoyNAM (leave-one-environment-out)", "ts", "release_soynam_loeo_reveal_k5")]
+    cent = [("C3|none|k=0|m=0", "GBLUP, no revealed entries"), ("C1|random|k=5|m=0", "Ridge + offset of 5 entries"),
+            ("C2|random|k=5|m=0", "Training mean + offset of 5 entries"), ("C3|random|k=5|m=0", "GBLUP + offset of 5 entries (selected)")]
+    rows = []
+    def row(lab, name, x):
+        rows.append({"Design": lab, "Interval": name, "Environments": x.get("n_env", ""),
+                     "Mean coverage": f(x["coverage_env_mean"]),
+                     "Env. rate [95% CI]": f"{f(x['env_guarantee_rate'], 2)} {ci(x['env_guarantee_rate_ci'], 2)}",
+                     "Mean width": f(x["width_env_mean"], 0), "Interval score": f(x["interval_score_env_mean"], 0)})
+    for lab, key, exp in designs:
+        P = RES / "novelty3" / f"x1_{key}_summary.json"
+        if not P.exists():
+            continue
+        S = json.load(open(P))
+        for k, name in cent:
+            if k in S:
+                row(lab, "E-TOL-CV: " + name, S[k])
+        if exp and exp in M:
+            R = M[exp]["rn_ridge"]["absolute"]
+            for m, name in (("LMM-SEP (k=0)", "Mixed-model SE, no revealed entries"), ("CHK-LMM", "Mixed model updated with 5 entries (BLUP)")):
+                if m in R:
+                    x = dict(R[m]); x.setdefault("n_env", S.get("C3|random|k=5|m=0", {}).get("n_env", ""))
+                    row(lab, name, x)
+    save(pd.DataFrame(rows), "table3_check_informed", "Table 3 (manuscript): check-informed intervals, alpha = delta = 0.10")
+
+
 def main():
     M = json.load(open(RES / "metrics.json"))
     for exp in M:
@@ -147,6 +178,7 @@ def main():
                 df = main_table(M, exp, lr, tg)
                 save(df, f"table_{exp}_{lr}_{tg}", f"{exp}: learner {lr}, target {tg}, alpha = 0.10, delta = 0.10")
     manuscript_table(M, CORE, "table2_main", "Table 2 (manuscript)")
+    table3_check_informed(M)
     manuscript_table(M, ENVIROMIC, "tableS_enviromic", "Enviromic variants (supplementary)")
     # learner/target robustness: key methods only
     M = {k: v for k, v in M.items()}

@@ -12,3 +12,4 @@ data/cache/
 .pytest_cache/
 data/processed/
 results/runs/quick_*/
+submission/
