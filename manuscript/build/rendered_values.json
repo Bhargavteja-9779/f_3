@@ -44,24 +44,28 @@
 "value": "= 0.358"
 },
 {
+"placeholder": "{{metrics/release_g2f_forward_reveal_k5/rn_ridge/absolute/CHK-E-TOL-CV/env_guarantee_rate|pct}}",
+"value": "95"
+},
+{
+"placeholder": "{{metrics/release_soynam_loeo_reveal_k5/rn_ridge/absolute/CHK-E-TOL-CV/env_guarantee_rate|pct}}",
+"value": "89"
+},
+{
 "placeholder": "{{metrics/release_g2f_forward_null/null/absolute/E-TOL-CV/env_guarantee_rate|pct}}",
 "value": "95"
 },
 {
-"placeholder": "{{n3/x1_tg/C3:random:k=5:m=0/env_guarantee_rate|pct}}",
+"placeholder": "{{lmmtol/release_g2f_forward/pooled/LMM-TOL/env_guarantee_rate|pct}}",
+"value": "95"
+},
+{
+"placeholder": "{{lmmtol/release_soynam_loeo/pooled/LMM-TOL/env_guarantee_rate|pct}}",
 "value": "89"
 },
 {
-"placeholder": "{{n3/x1_tg/C3:random:k=5:m=0/env_guarantee_rate_ci/0|pct}}",
-"value": "67"
-},
-{
-"placeholder": "{{n3/x1_tg/C3:random:k=5:m=0/env_guarantee_rate_ci/1|pct}}",
-"value": "99"
-},
-{
-"placeholder": "{{n3/x1_ts/C3:random:k=5:m=0/env_guarantee_rate|pct}}",
-"value": "94"
+"placeholder": "{{n3/x1_tg/C3:random:k=5:m=0/env_guarantee_rate|pct}}",
+"value": "89"
 },
 {
 "placeholder": "{{n3/x1_tg/C3:random:k=5:m=0/interval_score_env_mean|.0f}}",
@@ -72,12 +76,8 @@
 "value": "176"
 },
 {
-"placeholder": "{{metrics/release_g2f_forward_reveal_k5/rn_ridge/absolute/CHK-LMM/interval_score_env_mean|.0f}}",
-"value": "125"
-},
-{
-"placeholder": "{{metrics/release_g2f_forward_reveal_k5/rn_ridge/absolute/CHK-LMM/env_guarantee_rate|pct}}",
-"value": "74"
+"placeholder": "{{n3/x1_tg/C3:none:k=0:m=0/env_guarantee_rate|pct}}",
+"value": "89"
 },
 {
 "placeholder": "{{n3/x3_tg/C3:none:k=0:m=2/env_guarantee_rate|pct}}",
@@ -156,8 +156,12 @@
 "value": "18"
 },
 {
+"placeholder": "{{supp/access_table}}",
+"value": "1"
+},
+{
 "placeholder": "{{access/n_access_log_rows}}",
-"value": "96"
+"value": "97"
 },
 {
 "placeholder": "{{supp/access_table}}",
@@ -178,6 +182,10 @@
 {
 "placeholder": "{{env/ram}}",
 "value": "16"
+},
+{
+"placeholder": "{{supp/access_table}}",
+"value": "1"
 },
 {
 "placeholder": "{{supp/access_table}}",

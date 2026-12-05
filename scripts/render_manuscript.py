@@ -5,7 +5,9 @@ Namespaces: data, env, access (results/data_summary.json); metrics (results/metr
 supplement numbering in manuscript/supp_numbering.json); grid (results/grid_edge.json, scripts/grid_edge.py);
 n2 (results/novelty2: dev_a, dev_b, tg = dev_tg_summary, ts = dev_ts_summary); n3 (results/novelty3/<x>_<design>_summary.json
 as n3/<x>_<design>/...); sim (results/simulation/x7.json plus derived ranges over cells, sim/range/<method>/<shift0|shift2|all>/
-<rate|width>_<min|max>). In n2/n3 keys, '|' is written ':' (e.g. n3/x1_tg/C3:random:k=5:m=0/env_guarantee_rate). The access
+<rate|width>_<min|max>); sim2 (same for results/simulation/x7_lmmtol.json, post hoc C2-7); seedr (results/per_seed_rates.json,
+scripts/per_seed_rates.py: per-seed rates, seedr/<exp>/<learner>/<target>/<method>/<mean|min|max>); lmmtol
+(results/posthoc_lmm_tol.json, scripts/posthoc_lmm_tol.py). In n2/n3 keys, '|' is written ':' (e.g. n3/x1_tg/C3:random:k=5:m=0/env_guarantee_rate). The access
 namespace is counted live from results/test_access_log.csv. Writes manuscript/build/manuscript.md and a sidecar
 manuscript/build/rendered_values.json (every substituted string with its source path) used by check_numbers.py.
 Fails on any unresolved placeholder, except placeholders that point to an experiment in PENDING (runs still in progress):
@@ -43,7 +45,7 @@ def sources():
     ns = {"data": ds["data"], "env": ds["env"], "access": ds["access"],
           "metrics": json.load(open(ROOT / "results/metrics.json")),
           "stats": json.load(open(ROOT / "results/statistics.json"))}
-    for name, f in [("sec", "results/secondary_summary.json"), ("point", "results/point_summary.json"), ("diag", "results/diagnostics/enviromic_diag.json"), ("dist", "results/distance_analysis.json"), ("supp", "manuscript/supp_numbering.json"), ("grid", "results/grid_edge.json"), ("shift", "results/secondary/shift_dev_summary.json"), ("loyo", "results/loyo_summary.json"), ("wf", "results/width_frontier.json")]:
+    for name, f in [("sec", "results/secondary_summary.json"), ("point", "results/point_summary.json"), ("diag", "results/diagnostics/enviromic_diag.json"), ("dist", "results/distance_analysis.json"), ("supp", "manuscript/supp_numbering.json"), ("grid", "results/grid_edge.json"), ("shift", "results/secondary/shift_dev_summary.json"), ("loyo", "results/loyo_summary.json"), ("wf", "results/width_frontier.json"), ("seedr", "results/per_seed_rates.json"), ("lmmtol", "results/posthoc_lmm_tol.json")]:
         if (ROOT / f).exists():
             ns[name] = json.load(open(ROOT / f))
     n2 = ROOT / "results/novelty2"
@@ -52,6 +54,8 @@ def sources():
     ns["n3"] = colon_keys({f.name[:-len("_summary.json")]: json.load(open(f)) for f in sorted((ROOT / "results/novelty3").glob("*_summary.json"))})
     if (ROOT / "results/simulation/x7.json").exists():
         ns["sim"] = sim_ns(json.load(open(ROOT / "results/simulation/x7.json")))
+    if (ROOT / "results/simulation/x7_lmmtol.json").exists():  # post hoc C2-7 rerun with LMM-TOL (100 replicates per cell)
+        ns["sim2"] = sim_ns(json.load(open(ROOT / "results/simulation/x7_lmmtol.json")))
     rows = list(csv.DictReader(open(ROOT / "results/test_access_log.csv")))
     ns["access"] = dict(n_access_log_rows=len(rows), by_experiment=dict(Counter(r["experiment"] for r in rows)))
     return ns

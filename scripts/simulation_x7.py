@@ -5,7 +5,8 @@ Model for plot i of genotype g in environment j:
     y = E_j + G_g + u_g w_j + e_i,  E_j ~ N(m_j, sE^2), G = Z b (var 1), u = Z c (var 1), w_j ~ N(0, sGE^2),
     e_i ~ N(0, sd_j^2), sd_j = sigma * exp(N(0, tau^2)); new environments have m_j = m * sE (common shift), training 0.
 Methods: E-TOL-CV around null / GBLUP (k = 0); check offset + E-TOL-CV (k = 5); parametric mixed-model interval
-(homoscedastic moments) without (LMM-SEP) and with check BLUP (CHK-LMM).
+(homoscedastic moments) without (LMM-SEP) and with check BLUP (CHK-LMM); post hoc (review C2-7) a parametric
+per-environment tolerance-type interval LMM-TOL from the same moments (run separately: --reps 100 --out x7_lmmtol.json).
 Output: results/simulation/x7.json (per cell: share of new environments with coverage >= 0.90, mean width).
 Usage: python scripts/simulation_x7.py [--reps 200] [--jobs 3]
 """
@@ -14,6 +15,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import numpy as np
 from scipy.stats import norm
+from scipy.optimize import brentq
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src")); sys.path.insert(0, str(ROOT / "scripts"))
 OUT = ROOT / "results/simulation"
@@ -83,6 +85,12 @@ def one_rep(args):
             sd0 = np.sqrt(s2E + s2e); res["LMM-SEP k=0"] = (pred_te - z * sd0, pred_te + z * sd0, np.ones(te.sum(), bool))
             sh = s2E / (s2E + s2e / K); cl = pred_te + sh * np.array([b_te[j] for j in e[te]]); sd1 = np.sqrt(s2e + s2E * (1 - sh))
             res["CHK-LMM k=5"] = (cl - z * sd1, cl + z * sd1, ~rv_te)
+            # POST HOC (review C2-7): parametric per-environment (tolerance-type) interval from the same moment
+            # estimates; half-width covers 1 - A of an environment whose offset is z_{1-D/2} * sE (no RNG used,
+            # so the other methods' results are unchanged)
+            bst = norm.ppf(1 - D / 2) * np.sqrt(s2E); swt = np.sqrt(s2e)
+            ht = brentq(lambda h: norm.cdf((h - bst) / swt) - norm.cdf((-h - bst) / swt) - (1 - A), 0.0, bst + 10 * swt)
+            res["LMM-TOL k=0"] = (pred_te - ht, pred_te + ht, np.ones(te.sum(), bool))
         for n, (lo, hi, keep) in res.items():
             cov = [np.mean((y[te][keep & (e[te] == j)] >= lo[keep & (e[te] == j)]) & (y[te][keep & (e[te] == j)] <= hi[keep & (e[te] == j)])) for j in range(n_train, nE)]
             out[n] = (float(np.mean(np.array(cov) >= 0.9 - 1e-9)), float(np.mean(hi[keep] - lo[keep])), float(np.mean(cov)))
@@ -91,6 +99,7 @@ def one_rep(args):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--reps", type=int, default=200); ap.add_argument("--jobs", type=int, default=3)
+    ap.add_argument("--out", default="x7.json")  # post hoc C2-7 run: --reps 100 --out x7_lmmtol.json
     a = ap.parse_args(); OUT.mkdir(parents=True, exist_ok=True); t = time.time()
     cells = list(itertools.product([0.0, 0.35], [0.0, 2.0], [0.25, 1.0], [20, 60]))
     tasks = [c + (r,) for c in cells for r in range(a.reps)]
@@ -105,7 +114,7 @@ def main():
                              width=float(np.mean([x[1] for x in v])), coverage=float(np.mean([x[2] for x in v])), reps=len(v))
                      for n, v in d.items()}
     json.dump(dict(cells="(tau, shift_in_sE, sGE2, n_train_envs)", K=K, n_per_env=N_PER, n_new_envs=N_NEW, sE2=SE2,
-                   sigma=SIGMA, results=res), open(OUT / "x7.json", "w"), indent=1)
+                   sigma=SIGMA, results=res), open(OUT / a.out, "w"), indent=1)
     print(f"{len(tasks)} replicates in {time.time() - t:.0f}s")
     for cell in sorted(res):
         print(cell, {n: (round(v['rate'], 2), round(v['width'], 2)) for n, v in res[cell].items()})

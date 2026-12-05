@@ -68,9 +68,28 @@ def manuscript_table(M, methods, name, caption):
             rows.append({"Dataset": label, "Method": r["Method"], "Family": r["Family"],
                          "Coverage [95% CI]": f"{r['Coverage (env mean)']} {r['95% CI']}",
                          "Env. rate [95% CI]": f"{r['Env. with cov. >= 0.90']} {r['95% CI (CP)']}",
+                         "Per-seed rate, mean [range]": seed_rate(exp, "rn_ridge", r["Method"]),
                          "Min. env. coverage": r["Min env. cov."], "Mean width": r["Mean width"],
                          "Interval score": r["Interval score"]})
     save(pd.DataFrame(rows), name, caption)
+
+
+_PS = None
+
+
+def seed_rate(exp, lr, meth, tg="absolute"):
+    """Mean [min, max] over seeds of the per-seed share of environments with coverage >= 0.90 (review C2-4);
+    '(=)' marks an identical rate in every seed."""
+    global _PS
+    if _PS is None:
+        p = RES / "per_seed_rates.json"
+        _PS = json.load(open(p)) if p.exists() else {}
+    x = _PS.get(exp, {}).get(lr, {}).get(tg, {}).get(meth)
+    if not x or x.get("mean") is None:
+        return "n/a (∞)" if x else ""
+    if x["max"] - x["min"] < 1e-12:
+        return f"{x['mean']:.2f} (=)"
+    return f"{x['mean']:.2f} [{x['min']:.2f}, {x['max']:.2f}]"
 
 
 def posthoc_table(M):
@@ -109,7 +128,19 @@ def posthoc_table(M):
                                  "Method": m, "Coverage": f(x["coverage_env_mean"]),
                                  "Env. rate [95% CI]": f"{f(x['env_guarantee_rate'], 2)} {ci(x['env_guarantee_rate_ci'], 2)}",
                                  "Mean width": f(x["width_env_mean"], 1), "Interval score": f(x["interval_score_env_mean"], 1)})
-    save(pd.DataFrame(rows), "tableS_posthoc", "Post hoc analyses (D4, D5, Amendment 4)")
+    T = RES / "posthoc_lmm_tol.json"  # post hoc C2-7: parametric per-environment interval from saved predictions
+    if T.exists():
+        Tj = json.load(open(T))
+        for lab, exp in (("G2F development CV (2014-2016)", "dev_g2f"), ("G2F 2017 (forward)", "release_g2f_forward"),
+                         ("SoyNAM (leave-one-environment-out)", "release_soynam_loeo"),
+                         ("G2F leave-one-year-out: pooled", "posthoc_g2f_loyo")):
+            x = Tj.get(exp, {}).get("pooled", {}).get("LMM-TOL")
+            if x:
+                rows.append({"Design": lab, "Centre": "REML mixed model", "Target": "absolute", "Method": "LMM-TOL (C2-7)",
+                             "Coverage": f(x["coverage_env_mean"]),
+                             "Env. rate [95% CI]": f"{f(x['env_guarantee_rate'], 2)} {ci(x['env_guarantee_rate_ci'], 2)}",
+                             "Mean width": f(x["width_env_mean"], 1), "Interval score": f(x["interval_score_env_mean"], 1)})
+    save(pd.DataFrame(rows), "tableS_posthoc", "Post hoc analyses (D4, D5, Amendment 4, C2-7)")
 
 
 def secondary_tables(SS):
@@ -152,6 +183,7 @@ def table3_check_informed(M):
         rows.append({"Design": lab, "Interval": name, "Environments": x.get("n_env", ""),
                      "Mean coverage": f(x["coverage_env_mean"]),
                      "Env. rate [95% CI]": f"{f(x['env_guarantee_rate'], 2)} {ci(x['env_guarantee_rate_ci'], 2)}",
+                     "Per-seed rate, mean [range]": x.get("_seed", ""),
                      "Mean width": f(x["width_env_mean"], 0), "Interval score": f(x["interval_score_env_mean"], 0)})
     for lab, key, exp in designs:
         P = RES / "novelty3" / f"x1_{key}_summary.json"
@@ -160,12 +192,13 @@ def table3_check_informed(M):
         S = json.load(open(P))
         for k, name in cent:
             if k in S:
-                row(lab, "E-TOL-CV: " + name, S[k])
+                row(lab, "E-TOL-CV: " + name, dict(S[k], _seed=seed_rate(f"n3_x1_{key}", "gblup_battery", k.replace("|", ":"))))
         if exp and exp in M:
             R = M[exp]["rn_ridge"]["absolute"]
             for m, name in (("LMM-SEP (k=0)", "Mixed-model SE, no revealed entries"), ("CHK-LMM", "Mixed model updated with 5 entries (BLUP)")):
                 if m in R:
                     x = dict(R[m]); x.setdefault("n_env", S.get("C3|random|k=5|m=0", {}).get("n_env", ""))
+                    x["_seed"] = seed_rate(exp, "rn_ridge", m)
                     row(lab, name, x)
     save(pd.DataFrame(rows), "table3_check_informed", "Table 3 (manuscript): check-informed intervals, alpha = delta = 0.10")
 

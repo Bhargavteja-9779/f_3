@@ -81,3 +81,7 @@ G2F leave-one-year-out: 2015,Training mean (null),absolute,E-TOL-CV,0.974,"0.90 
 G2F leave-one-year-out: 2016,Training mean (null),absolute,E-TOL-CV,0.927,"0.87 [0.66, 0.97]",188.4,219.6
 G2F leave-one-year-out: 2017,Training mean (null),absolute,E-TOL-CV,0.976,"0.95 [0.74, 1.00]",187.9,193.3
 G2F leave-one-year-out: pooled,Training mean (null),absolute,E-TOL-CV,0.961,"0.90 [0.82, 0.96]",187.7,200.6
+G2F development CV (2014-2016),REML mixed model,absolute,LMM-TOL (C2-7),0.940,"0.85 [0.74, 0.92]",173.4,192.2
+G2F 2017 (forward),REML mixed model,absolute,LMM-TOL (C2-7),0.969,"0.95 [0.74, 1.00]",176.2,184.2
+SoyNAM (leave-one-environment-out),REML mixed model,absolute,LMM-TOL (C2-7),0.961,"0.89 [0.65, 0.99]",5189.4,5443.8
+G2F leave-one-year-out: pooled,REML mixed model,absolute,LMM-TOL (C2-7),0.930,"0.81 [0.71, 0.89]",173.1,201.0

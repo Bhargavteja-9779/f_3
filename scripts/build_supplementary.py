@@ -34,36 +34,98 @@ def csv_or_pending(rel):
     return csv_table(re.match(r"(.+)", rel))  # same renderer as the main-text tables
 
 
+PREREG = {"release_g2f_forward", "release_soynam_loeo", "release_g2f_forward_reveal", "release_soynam_loeo_reveal",
+          "secondary_sens_g2f", "secondary_sens_soynam", "secondary_cv00_soynam"}
+AMEND_BEFORE = {"release_g2f_forward_lmmbase": "Registered amendment (Amendment 2, before the run; G2F part reported as post hoc)",
+                "release_soynam_loeo_lmmbase": "Registered amendment (Amendment 2, before any SoyNAM result; confirmatory)"}
+RESTART_CHANGE = {"fbdb79b": "fold-level checkpoints", "eebd805": "ridge tuning with Gram-matrix reuse, numerically equivalent",
+                  "7d845ad": "LightGBM thread count, identical predictions"}
+
+
+def status_of(ex):
+    if ex in PREREG:
+        return "Pre-registered" + (" (Amendment 1, registered before any release run)" if ex.endswith("_reveal") else "")
+    if ex in AMEND_BEFORE:
+        return AMEND_BEFORE[ex]
+    if ex.endswith("_null"):
+        return "Post hoc analysis (Deviation D4)"
+    if ex == "posthoc_g2f_loyo":
+        return "Post hoc analysis (Deviation D5)"
+    if ex.startswith("posthoc_lmm_tol"):
+        return "Post hoc analysis (review C2-7), saved predictions only"
+    if ex.startswith("posthoc_"):
+        return "Post hoc analysis (Amendment 4)"
+    if ex.startswith("amendment5_"):
+        return "Post hoc analysis (Amendment 5)"
+    if ex.startswith("amendment6_"):
+        return "Post hoc analysis (Amendment 6)"
+    return "Other"
+
+
 def table_access():
     d = pd.read_csv(ROOT / "results/test_access_log.csv", dtype=str)
     d["timestamp_utc"] = d["timestamp_utc"].str.slice(0, 19).str.replace("T", " ")
     d.insert(0, "No.", range(1, len(d) + 1))
-    seen, notes = set(), []
+    seen, status, reason, foot = set(), [], [], {}
     for _, r in d.iterrows():
-        ts, ex = r["timestamp_utc"], r["experiment"]
+        ts, ex, cm = r["timestamp_utc"], r["experiment"], r["commit"]
         if ts.startswith("2026-12-01 21:25"):
-            n = "Failed start: processed arrays missing, stopped before any data were read"
+            n = "Failed start: processed data arrays missing; stopped before any data were read (a)"
         elif ts.startswith("2026-12-03 19:32:40"):
-            n = "Post hoc (Deviation D4); reason mislabelled, stopped before any fold, relaunched"
-        elif ex.endswith("_null"):
-            n = "Post hoc (Deviation D4): predictor-free reference, after reviews"
+            n = "Logged reason mislabelled; stopped before any fold; relaunched 16 s later (b)"
+        elif ex.startswith("amendment6_") and ex.endswith("_ts") and cm == "bc4df93":
+            n = "Stopped by a programming error (KeyError) before any SoyNAM result was written (c)"
+        elif ex.startswith("amendment6_") and ex.endswith("_ts") and ex in seen:
+            n = "Rerun after the programming error; one-line fix, no change to computed quantities (c)"
+        elif ex.startswith("amendment6_") and ex.endswith("_ts"):
+            n = "First launch, with the one-line fix of (c)"
+        elif ts.startswith("2026-12-03 19:32:56"):
+            n = "Relaunch of the run of (b) with the correct reason"
+        elif ex.startswith("posthoc_lmm_tol"):
+            n = "Analysis of saved predictions; no model fitted (d)"
+        elif ex == "posthoc_soynam_forward" and ex in seen and ts.startswith("2026-12-03 20:34"):
+            n = "Second row 2 s after the first at the same commit: the job queue logged the launch twice (e)"
+        elif ex in seen and cm in RESTART_CHANGE:
+            n = f"Restarted after a compute-only change ({RESTART_CHANGE[cm]}); same experiment"
         elif ex in seen:
-            n = "Restart of the same run after an interruption; finished units and fold checkpoints reused"
+            n = "Resumed after the compute session or worker stopped; same experiment, completed units skipped, fold checkpoints reused"
         else:
-            n = "First run"
-        seen.add(ex); notes.append(n)
-    d["Note"] = notes
+            n = "First launch"
+        if not ts.startswith("2026-12-01 21:25"):
+            seen.add(ex)
+        status.append(status_of(ex)); reason.append(n)
+    d["Category"] = status; d["Reason / outcome"] = reason
     d = d.rename(columns={"timestamp_utc": "Time (UTC)", "commit": "Code commit", "method_version": "Version",
                           "experiment": "Run", "reason": "Logged reason"})
+    n_pre = sum(s.startswith("Pre-registered") or s.startswith("Registered amendment") for s in status)
+    n_post = len(d) - n_pre
+    n_first = sum(r == "First launch" for r in reason)
+    n_res = sum(r.startswith(("Resumed", "Restarted")) for r in reason)
+    n_first += sum(r.startswith("First launch,") for r in reason)
     return (f"**Table S{NUM['access_table']}.** Every logged access to locked evaluation data (G2F 2017 test year and "
-            f"SoyNAM), in time order ({len(d)} rows). A row is written before any locked data are loaded, so runs that "
-            "stopped early, and runs resumed from fold checkpoints after an interruption, each appear as separate rows; "
-            "Restarts were caused by the end of a computing session, a restart of the compute worker or an out-of-memory "
-            "stop; a restarted run skipped finished units and resumed from fold checkpoints. Code commits differ between "
-            "rows by additions registered before the corresponding runs (Amendment 2 pipeline, secondary analyses), by "
-            "two numerically equivalent speed changes (ridge tuning with Gram-matrix reuse, checked by an equivalence "
-            "test; LightGBM thread count, identical predictions) and, for the last rows, by the post hoc null "
-            "reference (Deviation D4); no method or hyper-parameter grid used by an earlier run was changed.\n\n" + md_table(d))
+            f"SoyNAM), in time order ({len(d)} rows: {n_pre} rows of pre-registered runs or of runs registered as "
+            f"amendments before they were run, and {n_post} rows of post hoc analyses). A row is written each time a "
+            "run is launched, before any locked data are loaded. The long SoyNAM runs were interrupted when a computing "
+            "session or the compute worker ended (and once by an out-of-memory stop); on relaunch the same experiment "
+            "skipped completed units and resumed from fold checkpoints, so one experiment can have several rows "
+            f"({n_first} first launches and {n_res} resumptions or restarts in total). Category: pre-registered, "
+            "registered amendment (registered before the run) or post hoc (designed after the locked results of the "
+            "pre-registered runs were known; Sections 2.7–2.9). Code commit: repository version at launch. Between the "
+            "first and the last row of the pre-registered runs, the code changed only by additions registered before the "
+            "corresponding runs (Amendment 2 pipeline, secondary-analysis code, test paths) and by compute-only changes "
+            "(fold checkpoints; ridge tuning with Gram-matrix reuse, checked by an equivalence test; LightGBM thread "
+            "count, identical predictions); the last resumption of secondary_sens_soynam (2026-12-04) ran with code that "
+            "also computes the post hoc interval LMM-SEP-het of Amendment 4, which does not affect the other methods. "
+            "Post hoc rows ran with the code of the corresponding amendment. Registration and amendment times are listed "
+            "in experiments/REGISTRATION_TIMESTAMPS.md (Supplementary Data Sheet 1). "
+            "(a) Fresh container without processed data arrays. "
+            "(b) Post hoc Deviation D4 run logged with the reason of the pre-registered runs; the log is append-only, so "
+            "the row is kept and the relaunch carries the correct reason. "
+            "(c) Amendment 6, SoyNAM part: ridge tuning was requested although the SoyNAM battery has no ridge centre. "
+            "(d) Post hoc parametric per-environment interval LMM-TOL (Section 2.7) computed from predictions saved by "
+            "earlier runs. "
+            "(e) Results of this run are still being computed at submission ([pending] values in the main text).\n\n"
+            + md_table(d))
 
 
 def table_hyper():
@@ -116,9 +178,10 @@ def table_stats():
 
 
 def table_posthoc():
-    return (f"**Table S{NUM['posthoc_table']}.** Post hoc analyses added after review (Section 2.7): predictor-free "
+    return (f"**Table S{NUM['posthoc_table']}.** Post hoc analyses added after internal review (Section 2.7): predictor-free "
             "reference (training mean), REML-based GBLUP, the heteroscedastic mixed-model interval LMM-SEP-het, the "
-            "SoyNAM forward split and G2F leave-one-year-out (by held-out year and pooled). Env. rate: share of "
+            "SoyNAM forward split, G2F leave-one-year-out (by held-out year and pooled) and the parametric per-environment "
+            "mixed-model interval LMM-TOL computed from saved predictions (review C2-7; rows marked C2-7). Env. rate: share of "
             "environments with coverage of at least 0.90, with Clopper–Pearson 95% interval; n/a (∞): interval unbounded "
             "in every environment.\n\n" + csv_or_pending("tables/tableS_posthoc.csv"))
 
@@ -140,7 +203,7 @@ FIGS = [("dev_coverage_fig", "figS1_dev_coverage", "Mean coverage of all interva
 def main():
     final = "--final" in sys.argv
     body = ["# Supplementary Material\n",
-            "Prediction intervals for yield in untested environments need calibration across environments: a pre-registered evaluation in maize and soybean.\n",
+            "How far can we trust yield predictions for new field trials? Evidence from maize and soybean breeding\n",
             "# Supplementary Tables\n", table_access(), table_hyper(), table_learner(), table_sens(), table_enviromic(),
             table_stats(), table_posthoc(), "# Supplementary Figures\n"]
     figs = sorted(FIGS, key=lambda f: NUM[f[0]])

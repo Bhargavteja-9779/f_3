@@ -239,3 +239,47 @@ alpha = delta = 0.10, k in {1, 3, 5, 10}, primary k = 5, random reveal. Comparat
 check offset (same code), and the Amendment 1 CHK-LMM / no-reveal references. Paired Wilcoxon tests of per-environment
 interval score, Hodges-Lehmann effect sizes (scripts/novelty2_summary.py). The revealed-scale variant is a
 sensitivity analysis only.
+
+## Amendment 6 (POST HOC; recorded in this protocol on 2026-12-05 UTC, AFTER the runs it describes)
+Status and timing, stated plainly: this amendment was not written into this protocol before it was run. The battery
+below was written into the project decision log and committed together with the development battery results and the
+simulation script in commit b186118 (2026-12-04T05:02:45Z). The locked-data runs started after that commit
+(amendment6_x1_tg at 2026-12-04T05:04:38Z, commit bc4df93) and ended at 2026-12-04T05:44:42Z
+(results/test_access_log.csv rows amendment6_*). The version-control history shows that the battery definition
+preceded the locked runs; it cannot show that it preceded the development runs, which were committed in the same
+commit. This entry was added to the protocol after review C2 (issue C2-2) pointed out its absence; it changes nothing
+in the analyses. See experiments/REGISTRATION_TIMESTAMPS.md.
+Questions (selected interval of Amendment 5, GBLUP + check offset without scaling, unless stated; alpha = delta = 0.10;
+explored first on G2F development designs a (environment folds, seeds 0-4) and b (leave-one-development-year-out),
+then answered in one consolidated run on the locked data: G2F 2017 (tg, seeds 0-9), SoyNAM leave-one-environment-out
+(ts, seeds 0-4) and G2F leave-one-year-out over 2014-2017 (ly, seeds 0-2); scripts/novelty3_battery.py):
+- X1 number of revealed entries k in {0, 1, 2, 3, 5, 10, 20}, centres C1 (ridge; not on SoyNAM), C2 (training mean), C3.
+- X2 choice of revealed entries: random; most-tested genotypes (proxy for checks); genomically diverse (farthest-point
+  sampling on marker PCs); genomically central.
+- X3 common shift of m SD of the training environment means, m in {-2, -1, 0, 1, 2}, added to all test yields after
+  fitting, k = 0 and k = 5 (C2, C3).
+- X4 calibration size: training environments of each development fold sub-sampled to 10, 20, 30 or all (dev only).
+- X5 coverage separately for entries of genotypes tested / never tested in training environments.
+- X6 leave-one-year-out design ly (each G2F year held out in turn; the 2017 fold reuses the locked test year).
+- X7 simulation with known truth (scripts/simulation_x7.py; G2F marker PCs only, no observed yields): 16 cells
+  (tau 0/0.35 x shift 0/2 x sGE2 0.25/1 x 20/60 training environments) x 200 replicates.
+Locked-run history: the first SoyNAM attempt (commit bc4df93, rows 05:08:20Z and 05:11:08Z) stopped with a KeyError
+(ridge tuning requested although the SoyNAM battery has no ridge centre) before any SoyNAM result was written; the
+one-line fix (skip ridge tuning when the ridge design is not loaded; no computed quantity changed) was in the working
+tree for the rerun logged at db0f7f9 and e41d388 (rows 05:15:12Z to 05:44:42Z) and was committed in e41d388.
+Descriptive analysis; no confirmatory test.
+
+## Post hoc analysis C2-7 (2026-12-05 UTC, after review C2)
+LMM-TOL: parametric per-environment (tolerance-type) mixed-model interval computed from saved predictions only
+(scripts/posthoc_lmm_tol.py; no model refitted): centre and predictive variance of LMM-SEP, REML s2ENV and s2e of
+each training fold, half-width h solving Phi((h-b)/s_w) - Phi((-h-b)/s_w) = 1 - alpha at b = z_{1-delta/2} sigma_ENV,
+s_w^2 = s2e + mean PEV of the environment. Runs analysed: dev_g2f, release_g2f_forward, release_soynam_loeo,
+posthoc_g2f_loyo (reaction-norm ridge runs, absolute yield). Logged in results/test_access_log.csv
+(posthoc_lmm_tol_saved_predictions). The same interval from moment estimates was added to the X7 simulation
+(scripts/simulation_x7.py --reps 100 --out x7_lmmtol.json; other methods unchanged). Post hoc, descriptive.
+
+## Time-zone clarification (added 2026-12-05)
+Dates in the headers above are calendar dates in the authors' local time (IST, UTC+5:30). UTC commit times of every
+registration and amendment are listed in experiments/REGISTRATION_TIMESTAMPS.md; in particular Amendment 5, dated
+2026-12-04 above, was committed at 2026-12-03T22:31:55Z, 12 minutes after its locked runs (2026-12-03T22:19:40Z and
+22:20:49Z); its selection rule had been committed to the decision log at 2026-12-03T22:19:20Z, before those runs.
