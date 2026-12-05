@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "Session 23: SoyNAM Amendment-4 post hoc queue running (posthoc_soynam_loeo_gblup 4/10 -> reveal_checks 0/2 -> soynam_forward 0/15; relaunch: REASON=posthoc_amendment4_after_R0-R13 NT=2 nohup setsid scripts/run_queue.sh \"posthoc_soynam_loeo_gblup posthoc_soynam_loeo_reveal_checks posthoc_soynam_forward\" &). Manuscript rewrite around Amendments 5-6 + simulation in progress (writer subagent; also cites Kumar et al. 2026). Then: aggregate, render SoyNAM post hoc numbers, build DOCX + supplementary, one fresh review cycle FATAL/MAJOR only (USER INSTRUCTION).",
+  "next_action": "Session 24: SoyNAM post hoc queue (gblup -> forward -> reveal_checks) running; finish manuscript rewrite; USER: authors set (Bhargav Teja + Ragavan K corresponding, VIT Vellore SCOPE), plain-language title, final submission zip without placeholders.",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -37,9 +37,9 @@
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
-  "session_seq": 23,
-  "working_branch": "claude/fervent-ramanujan-vc7wtc",
+  "session_seq": 24,
+  "working_branch": "claude/modest-lamport-wg44hw",
   "last_commit": null,
-  "updated_utc": "2026-12-04T08:39Z",
+  "updated_utc": "2026-12-05T15:25Z",
   "benchmark_gate": "passed v3_novelty1"
 }
