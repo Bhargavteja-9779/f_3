@@ -1,0 +1,11 @@
+alpha: 0.1
+config_hash: d1e12edd67
+dataset: soynam
+delta: 0.1
+design: soy_forward
+experiment: posthoc_soynam_forward
+learner: gblup
+quick: false
+seed: 0
+target: absolute
+version: 0.1.0
