@@ -63,12 +63,14 @@ def cv_plus(pred_test_by_fold, fold_of_test_cal, resid_cal, w_cal, alpha):
     pred_test_by_fold: (K, n_test) predictions of each fold model at test points.
     fold_of_test_cal: (n_cal,) fold index of each calibration row; resid_cal: |y - f_{-k(i)}(x_i)|.
     w_cal: (n_cal,) weights (rows of one environment sum to 1 for environment-level CV+), test weight 1."""
-    P = pred_test_by_fold[fold_of_test_cal]            # (n_cal, n_test)
-    lo_vals = P - resid_cal[:, None]; hi_vals = P + resid_cal[:, None]
-    lo, hi = np.empty(P.shape[1]), np.empty(P.shape[1])
-    for t in range(P.shape[1]):
-        hi[t] = weighted_upper_quantile(hi_vals[:, t], w_cal, 1.0, 1 - alpha)
-        lo[t] = -weighted_upper_quantile(-lo_vals[:, t], w_cal, 1.0, 1 - alpha)
+    # Column-wise evaluation (memory-only change, numerically identical): the (n_cal, n_test) matrix of the original
+    # implementation needed >5 GB per array on the SoyNAM forward split.
+    n_test = pred_test_by_fold.shape[1]
+    lo, hi = np.empty(n_test), np.empty(n_test)
+    for t in range(n_test):
+        p = pred_test_by_fold[fold_of_test_cal, t]     # (n_cal,)
+        hi[t] = weighted_upper_quantile(p + resid_cal, w_cal, 1.0, 1 - alpha)
+        lo[t] = -weighted_upper_quantile(-(p - resid_cal), w_cal, 1.0, 1 - alpha)
     return lo, hi
 
 
