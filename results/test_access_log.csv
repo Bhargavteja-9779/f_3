@@ -100,3 +100,4 @@ timestamp_utc,commit,method_version,experiment,reason
 2026-12-05T16:45:26.938656+00:00,aae0f91,0.1.0,posthoc_soynam_loeo_reveal_checks,"posthoc_amendment4_after_R0-R13"
 2026-12-05T20:04:09.587724+00:00,22ab3ef,0.1.0,posthoc_soynam_forward,"posthoc_amendment4_after_R0-R13"
 2026-12-05T20:06:35.068550+00:00,97cb2a7,0.1.0,posthoc_soynam_forward,"posthoc_amendment4_memory_diagnosis"
+2026-12-05T20:08:46.827354+00:00,3cc36da,0.1.0,posthoc_soynam_forward,"posthoc_amendment4_after_R0-R13"
