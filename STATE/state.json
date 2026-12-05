@@ -1,5 +1,5 @@
 {
-  "phase": "N2_novelty_iteration_2",
+  "phase": "K_final_package",
   "step": "N3_amendment6_battery_done",
   "status": "in_progress",
   "completed_steps": [
@@ -20,7 +20,7 @@
     "9.1",
     "9.3"
   ],
-  "next_action": "Session 24: SoyNAM post hoc queue (gblup -> forward -> reveal_checks) running; finish manuscript rewrite; USER: authors set (Bhargav Teja + Ragavan K corresponding, VIT Vellore SCOPE), plain-language title, final submission zip without placeholders.",
+  "next_action": "Session 24: (1) SoyNAM post hoc queue gblup->forward->reveal_checks running; (2) writer agent fixing C2 review majors (REVIEW/cycle2/review_C2.md -> response_C2.md); then make results, render, check_numbers, build_docx --pdf, build_supplementary, scripts/build_package.py -> submission/*.zip; final verifier check.",
   "target_journal": "Frontiers in Plant Science \u2014 Technical Advances in Plant Science (provisional section)",
   "topic": "Environment-level (hierarchical / enviromic-weighted) conformal prediction intervals for genomic prediction of genotype performance in untested environments (G\u00d7E, CV0)",
   "method": "Conformal prediction with environment as exchangeable unit; enviromic-similarity weighted conformal; per-environment coverage guarantees; base models GBLUP/G\u00d7E kernels, ridge, GBM",
@@ -40,6 +40,6 @@
   "session_seq": 24,
   "working_branch": "claude/modest-lamport-wg44hw",
   "last_commit": null,
-  "updated_utc": "2026-12-05T15:25Z",
+  "updated_utc": "2026-12-05T15:40Z",
   "benchmark_gate": "passed v3_novelty1"
 }
