@@ -1,12 +1,14 @@
-# Genomic prediction intervals for untested environments need calibration across environments and a few phenotyped entries from the new trial
+# Reliable yield forecasts for new field trials: measure a few varieties first
 
-Running title: Prediction intervals for untested environments
+Running title: Reliable yield forecasts for new trials
 
-P N Bhargav Teja¹, [SECOND AUTHOR NAME]¹*
+P N Bhargav Teja¹, Ragavan K¹*
 
-¹ Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India
+¹ School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology (VIT), Vellore, Tamil Nadu 632014, India
 
-\* Correspondence: [SECOND AUTHOR NAME], [CORRESPONDING AUTHOR EMAIL]
+\* Correspondence: Ragavan K, ragavan.k@vit.ac.in
+
+E-mail addresses: P N Bhargav Teja, bhargavteja.pn2023@vitstudent.ac.in; Ragavan K, ragavan.k@vit.ac.in
 
 Keywords: genomic prediction, genotype-by-environment interaction, prediction intervals, conformal prediction, multi-environment trials, sparse testing, maize, soybean
 

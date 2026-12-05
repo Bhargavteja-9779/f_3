@@ -1,6 +1,6 @@
 # Data availability statement
 
-The G2F data analysed in this study are openly available from Zenodo (record 10.5281/zenodo.6366736, CC-BY-4.0). The SoyNAM data are available from the Comprehensive R Archive Network (package SoyNAM, version 1.6.1). Weather data for SoyNAM environments were obtained from the NASA POWER project (public domain). The code, split definitions, configuration files, run logs and machine-generated results will be made available on request.
+The G2F data analysed in this study are openly available from Zenodo (record 10.5281/zenodo.6366736, CC-BY-4.0). The SoyNAM data are available from the Comprehensive R Archive Network (package SoyNAM, version 1.6.1). Weather data for SoyNAM environments were obtained from the NASA POWER project (public domain). The code, split definitions, pre-registration and amendments, configuration files, run logs and machine-generated results are provided with this article as Supplementary Data Sheet 1 (code and results archive), which reproduces every number, table and figure from the public data.
 
 # Ethics statement
 
@@ -8,7 +8,7 @@ This study used only previously published, publicly available plant phenotypic, 
 
 # Author contributions
 
-PNBT: Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Visualization, Writing – original draft. [SECOND AUTHOR INITIALS]: Supervision, Validation, Writing – review and editing. Both authors read and approved the submitted version.
+PNBT: Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Visualization, Writing – original draft. RK: Supervision, Validation, Writing – review and editing. Both authors read and approved the submitted version.
 
 # Funding
 

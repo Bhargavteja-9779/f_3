@@ -1,12 +1,14 @@
-# Genomic prediction intervals for untested environments need calibration across environments and a few phenotyped entries from the new trial
+# Reliable yield forecasts for new field trials: measure a few varieties first
 
-Running title: Prediction intervals for untested environments
+Running title: Reliable yield forecasts for new trials
 
-P N Bhargav Teja¹, [SECOND AUTHOR NAME]¹*
+P N Bhargav Teja¹, Ragavan K¹*
 
-¹ Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India
+¹ School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology (VIT), Vellore, Tamil Nadu 632014, India
 
-\* Correspondence: [SECOND AUTHOR NAME], [CORRESPONDING AUTHOR EMAIL]
+\* Correspondence: Ragavan K, ragavan.k@vit.ac.in
+
+E-mail addresses: P N Bhargav Teja, bhargavteja.pn2023@vitstudent.ac.in; Ragavan K, ragavan.k@vit.ac.in
 
 Keywords: genomic prediction, genotype-by-environment interaction, prediction intervals, conformal prediction, multi-environment trials, sparse testing, maize, soybean
 
@@ -25,7 +27,7 @@ Conformal prediction gives intervals whose coverage holds in finite samples unde
 
 A new trial is also rarely completely unobserved. Sparse-testing designs grow only part of the entries in each environment (Jarquín et al., 2020), and checks or early-harvested entries often give a few yields before predictions for the rest are needed. Mixed models use such data through best linear unbiased prediction (BLUP) of the environment effect. Distribution-free methods can use them too: few-shot conformal prediction calibrates with auxiliary tasks and a few target examples (Fisch et al., 2021), meta-learned prediction sets adapt to a new task from few labelled points (Park et al., 2022), generalized hierarchical conformal prediction handles a test group with some observed members (Mallick et al., 2026), and multi-environment predictive inference can resize intervals with limited data from the test environment (Duchi et al., 2025). Kumar et al. (2026) recalibrated on lines phenotyped in the new environment. Which of these ideas works on real trials, how many phenotyped entries are needed, whether the genomic predictor then matters, and how the result compares with the BLUP update have not been examined for multi-environment trials.
 
-Here we evaluate prediction intervals for yield in untested environments with the environment as the unit of analysis, using maize hybrids from the G2F initiative (2014–2017) and soybean recombinant inbred lines from the SoyNAM panel. Hypotheses, splits, metrics and tests were pre-registered before the locked test year and the external dataset were analysed; analyses designed later are labelled post hoc throughout. The study does not propose a new conformal method. Its contributions are: (i) pre-registered evidence of how far record-level intervals and mixed-model standard errors fall short of nominal coverage in individual untested environments, and of how environment-level tolerance calibration performs, including a non-significant primary test, a failed confirmatory test and a null result for enviromic covariates (Sections 3.1–3.7; Table 2; Figures 2–6); (ii) post hoc analyses showing that, without data from the new trial, an interval that covers individual environments must be about as wide as the spread of environment means, so that a grand-mean centre does as well as genomic ridge regression (Section 3.8); (iii) a post hoc check-informed interval, a genomic BLUP centre re-centred on the mean residual of a few phenotyped entries and calibrated with the environment-level tolerance rule, chosen by a rule fixed in advance on development data and then evaluated once on the locked data (Section 3.9; Table 3; Figure 7); (iv) evidence, on real trials and in a simulation with known truth, that this interval is invariant to a year shift common to all entries of a new environment (Section 3.10; Figures 8, 9); and (v) the number of entries needed, the choice of entries, the number of calibration environments and coverage for genotypes never tested before (Section 3.11). Code, split files and all results are available from the authors on request.
+Here we evaluate prediction intervals for yield in untested environments with the environment as the unit of analysis, using maize hybrids from the G2F initiative (2014–2017) and soybean recombinant inbred lines from the SoyNAM panel. Hypotheses, splits, metrics and tests were pre-registered before the locked test year and the external dataset were analysed; analyses designed later are labelled post hoc throughout. The study does not propose a new conformal method. Its contributions are: (i) pre-registered evidence of how far record-level intervals and mixed-model standard errors fall short of nominal coverage in individual untested environments, and of how environment-level tolerance calibration performs, including a non-significant primary test, a failed confirmatory test and a null result for enviromic covariates (Sections 3.1–3.7; Table 2; Figures 2–6); (ii) post hoc analyses showing that, without data from the new trial, an interval that covers individual environments must be about as wide as the spread of environment means, so that a grand-mean centre does as well as genomic ridge regression (Section 3.8); (iii) a post hoc check-informed interval, a genomic BLUP centre re-centred on the mean residual of a few phenotyped entries and calibrated with the environment-level tolerance rule, chosen by a rule fixed in advance on development data and then evaluated once on the locked data (Section 3.9; Table 3; Figure 7); (iv) evidence, on real trials and in a simulation with known truth, that this interval is invariant to a year shift common to all entries of a new environment (Section 3.10; Figures 8, 9); and (v) the number of entries needed, the choice of entries, the number of calibration environments and coverage for genotypes never tested before (Section 3.11). Code, split files and all results are provided as Supplementary Data Sheet 1.
 
 
 # 2 Materials and methods
@@ -42,7 +44,7 @@ As an external dataset from a different species and breeding design, we used the
 
 ## 2.2 Prediction task and splits
 
-The task is to predict the yield of tested genotypes in an environment from which no phenotypes are available (the CV0 scenario of Jarquín et al., 2017), and to attach a prediction interval to every prediction. Splits were defined at the level of environments and fixed before modelling (pre-registration time-stamped in the project's version-control history, commit 0130f09). For G2F, the ⟦65⟧ environments of 2014–2016 formed the development set and all ⟦19⟧ environments of 2017 formed a locked test set (forward prediction into a new year; ⟦18⟧ of the 2017 sites had been used in earlier years). Development analyses used five-fold cross-validation over development environments (site-year groups kept together), repeated with five seeds. SoyNAM was evaluated by leave-one-environment-out. Test environments contributed no record to training, tuning, calibration, EC standardisation or any model of residual scale. The locked G2F test set and SoyNAM were evaluated only by release runs of frozen code; an automatic log records every such access (⟦95⟧ logged accesses in total, including attempts that stopped before any data were loaded; all are listed in Supplementary Table S⟦1⟧).
+The task is to predict the yield of tested genotypes in an environment from which no phenotypes are available (the CV0 scenario of Jarquín et al., 2017), and to attach a prediction interval to every prediction. Splits were defined at the level of environments and fixed before modelling (pre-registration time-stamped in the project's version-control history, commit 0130f09). For G2F, the ⟦65⟧ environments of 2014–2016 formed the development set and all ⟦19⟧ environments of 2017 formed a locked test set (forward prediction into a new year; ⟦18⟧ of the 2017 sites had been used in earlier years). Development analyses used five-fold cross-validation over development environments (site-year groups kept together), repeated with five seeds. SoyNAM was evaluated by leave-one-environment-out. Test environments contributed no record to training, tuning, calibration, EC standardisation or any model of residual scale. The locked G2F test set and SoyNAM were evaluated only by release runs of frozen code; an automatic log records every such access (⟦96⟧ logged accesses in total, including attempts that stopped before any data were loaded; all are listed in Supplementary Table S⟦1⟧).
 
 ## 2.3 Point predictors
 
@@ -74,7 +76,7 @@ The environment was the unit of analysis. For each test environment we recorded 
 
 ## 2.6 Software and reproducibility
 
-All code is in Python (NumPy, SciPy, scikit-learn, LightGBM). A single command rebuilds the environment, downloads the data with checksum verification, and regenerates every result, table and figure; a quick mode exercises every code path in a few minutes on a CPU. The code is available from the authors on request. Experiments ran on ⟦4⟧ CPU cores and ⟦16⟧ GB RAM without a GPU.
+All code is in Python (NumPy, SciPy, scikit-learn, LightGBM). A single command rebuilds the environment, downloads the data with checksum verification, and regenerates every result, table and figure; a quick mode exercises every code path in a few minutes on a CPU. The code and results archive is provided as Supplementary Data Sheet 1. Experiments ran on ⟦4⟧ CPU cores and ⟦16⟧ GB RAM without a GPU.
 
 ## 2.7 Post hoc analyses without information from the new trial
 
@@ -278,7 +280,7 @@ For predictions in untested environments, prediction intervals should be calibra
 
 # Data availability statement
 
-The G2F data analysed in this study are openly available from Zenodo (record 10.5281/zenodo.6366736, CC-BY-4.0). The SoyNAM data are available from the Comprehensive R Archive Network (package SoyNAM, version 1.6.1). Weather data for SoyNAM environments were obtained from the NASA POWER project (public domain). The code, split definitions, configuration files, run logs and machine-generated results will be made available on request.
+The G2F data analysed in this study are openly available from Zenodo (record 10.5281/zenodo.6366736, CC-BY-4.0). The SoyNAM data are available from the Comprehensive R Archive Network (package SoyNAM, version 1.6.1). Weather data for SoyNAM environments were obtained from the NASA POWER project (public domain). The code, split definitions, pre-registration and amendments, configuration files, run logs and machine-generated results are provided with this article as Supplementary Data Sheet 1 (code and results archive), which reproduces every number, table and figure from the public data.
 
 # Ethics statement
 
@@ -286,7 +288,7 @@ This study used only previously published, publicly available plant phenotypic, 
 
 # Author contributions
 
-PNBT: Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Visualization, Writing – original draft. [SECOND AUTHOR INITIALS]: Supervision, Validation, Writing – review and editing. Both authors read and approved the submitted version.
+PNBT: Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Visualization, Writing – original draft. RK: Supervision, Validation, Writing – review and editing. Both authors read and approved the submitted version.
 
 # Funding
 

@@ -44,7 +44,7 @@ The environment was the unit of analysis. For each test environment we recorded 
 
 ## 2.6 Software and reproducibility
 
-All code is in Python (NumPy, SciPy, scikit-learn, LightGBM). A single command rebuilds the environment, downloads the data with checksum verification, and regenerates every result, table and figure; a quick mode exercises every code path in a few minutes on a CPU. The code is available from the authors on request. Experiments ran on {{env/cpu}} CPU cores and {{env/ram}} GB RAM without a GPU.
+All code is in Python (NumPy, SciPy, scikit-learn, LightGBM). A single command rebuilds the environment, downloads the data with checksum verification, and regenerates every result, table and figure; a quick mode exercises every code path in a few minutes on a CPU. The code and results archive is provided as Supplementary Data Sheet 1. Experiments ran on {{env/cpu}} CPU cores and {{env/ram}} GB RAM without a GPU.
 
 ## 2.7 Post hoc analyses without information from the new trial
 
